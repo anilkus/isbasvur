@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Senior/Staff AI Engineer - Python",
+    "company": "Doctolib",
+    "location": "Paris",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 78,
+    "verdict": "apply",
+    "strengths": [
+      "Extensive Python experience in research and teaching",
+      "AI work on trustworthy medical NLP and evaluation metrics",
+      "Experience building and evaluating LLM-based systems for health applications"
+    ],
+    "gaps": [
+      "No explicit production-grade agentic LLM deployments",
+      "No listed CI/CD or DevOps practice in professional roles"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last years building AI tools for medical text processing. My PhD research focuses on hybrid evaluation metrics for Turkish summarisation, and I have presented work on trustworthy AI for clinical systems at the ELSA workshop in Heidelberg. In a recent COST project I contributed to AI-driven dental age estimation, designing pipelines that combine data privacy safeguards with model evaluation.\n\nAt Toros University I led a team that created an LLM-powered platform for detecting disinformation in Turkish news, handling the full cycle from data collection to offline testing and user feedback. This gave me hands-on experience with prompt engineering, evaluation datasets and safety guardrails, all core to Doctolib's AI vision.\n\nI have taught Python, AI, and web development to hundreds of students, mentoring them in coding standards, testing and version control. I enjoy turning research ideas into usable software and guiding junior engineers through trade-offs between product goals and technical constraints.\n\nI look forward to bringing my background in trustworthy medical AI and my practical Python skills to Doctolib's team, helping to deliver reliable, patient-focused AI products.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop trustworthy AI for health, from research to prototype. My PhD work on hybrid evaluation metrics for medical summarisation and my LLM-based disinformation detector give me deep experience with language models, evaluation pipelines and safety checks. I also lead teaching and mentoring in Python and AI, ensuring code quality and production readiness. I am ready to help Doctolib build reliable, patient-centric AI tools.",
+  "answers": {
+    "why_this_role": "The role matches my experience designing and evaluating LLM-based systems for medical text, and my interest in moving these prototypes into production where they can directly help health professionals.",
+    "why_this_organisation": "Doctolib's focus on ethical AI in healthcare reflects my research on trustworthy clinical AI and my commitment to building tools that improve patient care.",
+    "relevant_experience": "I built an LLM-powered disinformation detection platform for Turkish news, created hybrid evaluation metrics for medical summarisation, and contributed AI components to a COST dental age estimation project, all involving Python, model evaluation and safety considerations.",
+    "research_interests": "My research centers on explainable, trustworthy AI for medical language processing, hybrid evaluation methods, and applying LLMs to improve health outcomes while ensuring privacy and reliability.",
+    "additional_information": "I have coordinated international academic activities, led department teams, and co-founded a technology centre, giving me strong project management and mentorship skills."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "form",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Senior/Staff AI Engineer - Python",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Senior/Staff AI Engineer position. I look forward to discussing how my experience in medical AI and LLM systems can contribute to Doctolib.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-11-28-doctolib-senior-staff-ai-engineer-python",
+  "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-staff-ai-engineer-python-levallois-perret-69448",
+  "apply_url": "https://jobs.ashbyhq.com/doctolib/07c51ee8-97fe-4aaf-bdcc-dd65188d599d/application",
+  "created": "2026-11-28T14:11+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
