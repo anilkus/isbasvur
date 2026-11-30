@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Postdoctoral Researcher Position Deep Learning for Functional-Oxide Growth Video-to-Spectrum Prediction by RHEED/XRD Fusion",
+    "company": "Centrale Lyon",
+    "location": "Ecully, Auvergne-Rhône-Alpes, France",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 68,
+    "verdict": "maybe",
+    "strengths": [
+      "Extensive experience developing deep learning models for NLP and medical AI",
+      "Led interdisciplinary projects and coordinated international research activities",
+      "Published work on trustworthy AI and evaluation metrics, demonstrating ability to create calibrated metrics"
+    ],
+    "gaps": [
+      "No direct experience with RHEED or XRD data",
+      "Limited background in materials physics and thin-film growth"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer with a PhD track in AI, currently at Yozgat Bozok University. Over the past years I have built deep learning pipelines for medical text summarisation and trustworthy AI evaluation, including self-supervised video encoders for health-care applications. My work on hybrid evaluation metrics required aligning heterogeneous data streams and quantifying uncertainty, which matches the need to pair RHEED videos with XRD spectra.\n\nAt Toros University I co-founded SmartLab Technology Center, where I managed interdisciplinary teams and delivered AI prototypes that moved from research to real-world use. I also coordinated international academic activities, giving me experience in cross-disciplinary collaboration similar to the partnership between INL and LIRIS.\n\nI have contributed to COST research networks on AI-driven image processing and data privacy, showing I can work within large, multi-institution projects. While I have not worked directly with oxide thin-films, my background in video-based deep models and probabilistic regression prepares me to quickly learn the domain specifics.\n\nI look forward to discussing how my AI expertise can help create the first video-to-spectrum predictor for oxide growth.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "AI researcher with deep learning, video encoding, and uncertainty modelling experience, ready to apply these skills to predict XRD spectra from RHEED videos.",
+  "answers": {
+    "why_this_role": "The role combines deep learning with experimental physics, a perfect match for my experience building video-based AI models and calibrated evaluation metrics.",
+    "why_this_organisation": "Centrale Lyon's OXYD-IA project sits at the frontier of AI-driven materials science, aligning with my interest in interdisciplinary AI applications.",
+    "relevant_experience": "Developed self-supervised video encoders for medical AI, led interdisciplinary AI projects at SmartLab, and published on trustworthy AI metrics that require uncertainty quantification.",
+    "research_interests": "I focus on trustworthy AI, multimodal data integration, and applying deep learning to real-world scientific problems.",
+    "additional_information": "I have coordinated international research networks (COST) and mentored diverse teams, demonstrating strong collaborative skills."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Postdoctoral Researcher, Deep Learning for Functional-Oxide Growth",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Postdoctoral Researcher position on the OXYD-IA project. I look forward to the possibility of contributing my deep learning and AI evaluation expertise to your team.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-11-30-centrale-lyon-postdoctoral-researcher-position-deep-learning",
+  "url": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-postdoctoral-researcher-position-deep-learning-for-functional-oxide-growth-video-to-spectrum-prediction-by-rheed-xrd-fusion-ecully-23799",
+  "apply_url": "https://recruitee.com/",
+  "created": "2026-11-30T16:53+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
