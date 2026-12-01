@@ -1,0 +1,49 @@
+{
+  "job": {
+    "title": "Senior Machine Learning Engineer, Robotics/Swarming",
+    "company": "Skdse",
+    "location": "Munich, Bavaria",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 45,
+    "verdict": "maybe",
+    "strengths": [
+      "Strong background in AI research and development, including trustworthy AI and medical NLP"
+    ],
+    "gaps": [
+      "No explicit experience with ROS2, multi-agent reinforcement learning, or robotics hardware"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer with a PhD focus on trustworthy AI and natural language processing. In my recent research I built hybrid evaluation metrics that combine large language models with traditional methods, showing I can integrate advanced AI models into practical pipelines. As head of a university department I led cross-functional teams, managed projects, and coordinated international collaborations, which gave me experience delivering complex software under tight constraints.\n\nWhile my work has centered on AI for text and medical data, I have also designed simulation environments for AI testing and built end-to-end pipelines that move models from GPU clusters to edge devices. This experience matches the need to develop robust decision-making frameworks and ensure they run efficiently on limited hardware.\n\nI have contributed to several EU COST projects that require secure data handling and distributed computing, skills that are relevant for decentralized task allocation and communication-constrained scenarios. My background in building AI systems that are explainable and ready for real use supports the mission of delivering reliable autonomous solutions.\n\nI look forward to discussing how my research, leadership, and engineering experience can support the development of autonomous drone swarms at Stark.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "AI researcher and lecturer with hands-on leadership in building trustworthy AI pipelines and moving models to edge devices. Experienced in simulation-based testing and EU-funded distributed AI projects.",
+  "answers": {
+    "why_this_role": "The role combines advanced AI model development with real-world deployment, which matches my experience creating hybrid evaluation metrics and moving models from cloud to edge hardware.",
+    "why_this_organisation": "Stark's focus on delivering AI-driven defence solutions matches my work on trustworthy AI for critical applications and my participation in EU security-related research networks.",
+    "relevant_experience": "I led the development of AI pipelines for medical text summarization, integrated LLMs with extractive methods, and managed EU COST projects that required decentralized data processing and privacy-preserving AI.",
+    "research_interests": "My research aims to make AI systems explainable, reliable, and ready for deployment in high-stakes environments, especially where data is scarce or communication is limited.",
+    "additional_information": "I have coordinated international academic activities and Erasmus programs, giving me experience working across cultures and tight timelines."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Senior Machine Learning Engineer, Robotics/Swarming",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Senior Machine Learning Engineer, Robotics/Swarming position. I look forward to the possibility of contributing to Stark's autonomous systems.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-01-skdse-senior-machine-learning-engineer-robotics-swarming",
+  "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-machine-learning-engineer-robotics-swarming-all-genders-munich-bavaria-99686",
+  "apply_url": "https://job-boards.eu.greenhouse.io/skdse/jobs/4981424101",
+  "created": "2026-12-01T23:51+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
