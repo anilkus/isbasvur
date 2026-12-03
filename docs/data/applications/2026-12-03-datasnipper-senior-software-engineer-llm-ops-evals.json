@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Senior Software Engineer - LLM Ops & Evals",
+    "company": "Datasnipper",
+    "location": "Amsterdam",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 68,
+    "verdict": "maybe",
+    "strengths": [
+      "Experience with trustworthy AI evaluation metrics and LLM-based research",
+      "Hands-on leadership building AI prototypes and managing AI-related projects",
+      "Background in building AI systems for medical and text summarisation tasks"
+    ],
+    "gaps": [
+      "No documented 5+ years of production backend engineering in Python",
+      "No explicit experience with cloud infrastructure as code or on-call rotation"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI have spent the last few years developing AI systems that need to be explainable and reliable. My PhD work on hybrid evaluation metrics for Turkish summarisation required building a custom evaluation pipeline, versioning datasets and tracking model performance, the same kind of rigor you need for your LLM evaluation platform.\n\nAt Toros University I co-founded SmartLab Technology Center and led a team that built an LLM-powered workplace reporting tool. I designed the inference workflow, handled provider failover, and added cost monitoring to keep the service affordable for users. The project gave me practical experience with routing, retries and usage tracking, all in Python.\n\nI also contributed to several COST research networks where I managed data pipelines and privacy-preserving AI services across multiple institutions. Those roles taught me how to write clean integration contracts and work with diverse product teams, which matches the collaboration focus of this role.\n\nI look forward to bringing my research-driven mindset and hands-on AI engineering experience to Datasnipper, helping to make AI outputs trustworthy for auditors and finance professionals.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I build AI systems that are explainable and production-ready, from research pipelines to LLM-powered tools, and I am ready to own the LLM gateway and evaluation platform at Datasnipper.",
+  "answers": {
+    "why_this_role": "The role combines two challenges I enjoy: building a reliable LLM gateway and creating robust evaluation infrastructure. My work on hybrid evaluation metrics and LLM-driven applications gave me the exact skills needed.",
+    "why_this_organisation": "Datasnipper's focus on trustworthy AI for audit matches my research on explainable and trustworthy AI for medical and legal texts.",
+    "relevant_experience": "I led the development of an LLM-based reporting platform, designed routing and cost monitoring, and built evaluation pipelines for summarisation models during my PhD and SmartLab projects.",
+    "research_interests": "I am interested in how AI systems can be evaluated reliably, how to integrate privacy-preserving data pipelines, and how to make model outputs traceable for high-stakes domains.",
+    "additional_information": "I have experience coordinating international research projects and mentoring junior engineers, which helps me work across teams and guide best practices."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "form",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Senior Software Engineer - LLM Ops & Evals",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Senior Software Engineer - LLM Ops & Evals position. I look forward to discussing how my background in trustworthy AI and LLM infrastructure can contribute to Datasnipper.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-03-datasnipper-senior-software-engineer-llm-ops-evals",
+  "url": "https://www.arbeitnow.nl/jobs/companies/datasnipper/senior-software-engineer-llm-ops-evals-amsterdam-263360",
+  "apply_url": "https://jobs.ashbyhq.com/datasnipper/854c61d9-185f-46ef-9c8a-b62970b10be0/application",
+  "created": "2026-12-03T05:00+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

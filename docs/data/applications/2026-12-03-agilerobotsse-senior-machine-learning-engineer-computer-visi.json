@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Senior Machine Learning Engineer (Computer Vision for Robotics)",
+    "company": "Agilerobotsse",
+    "location": "Munich, Bavaria",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 65,
+    "verdict": "maybe",
+    "strengths": [
+      "Hands-on deep-learning research and model development in Python",
+      "Experience leading AI projects and integrating models into real-world applications"
+    ],
+    "gaps": [
+      "No explicit experience with computer vision or 2D/3D perception",
+      "No proven work with C++ or real-time deployment tools such as ONNX, TensorRT, CUDA",
+      "Limited background in robot control or ROS"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last few years building AI systems that move from research to practice. In my PhD work I designed hybrid evaluation metrics for Turkish text summarisation, training large language models end-to-end in PyTorch and fine-tuning them for specific tasks. As project manager of SmartLab Technology Center I led a team that delivered AI-driven solutions for medical and industrial use, turning research prototypes into usable software.\n\nMy recent publications on trustworthy AI and LLM-based evaluation show that I can adapt existing models to new domains and evaluate them rigorously. I have built full-stack pipelines in Python, and I am comfortable writing production-grade code and collaborating with engineers to meet performance targets.\n\nWhile I have not yet worked directly on robot vision, I have a strong background in computer-vision concepts from my work on image-based AI for insect monitoring and dental age estimation. I look forward to applying my deep-learning expertise to visual servoing and learning the robotics side on the job.\n\nThank you for considering my application.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "Deep-learning researcher with proven end-to-end model development in PyTorch, leadership of AI projects, and experience turning prototypes into real-world tools. I look forward to applying my expertise to visual servoing and learning robotics on the job.",
+  "answers": {
+    "why_this_role": "The role combines deep-learning model development with real-time deployment, which matches my experience building end-to-end AI pipelines and optimizing them for practical use.",
+    "why_this_organisation": "Agilerobotsse's focus on high-precision robotics matches my interest in applying trustworthy AI to tangible, impact-driven systems.",
+    "relevant_experience": "I have led AI research projects, trained large language models in PyTorch, and delivered AI solutions for medical and industrial domains, handling data pipelines, model fine-tuning, and performance evaluation.",
+    "research_interests": "My research centers on trustworthy AI, explainable models, and hybrid approaches that combine classic methods with deep learning, especially for text and image data.",
+    "additional_information": "I have co-founded a technology center, coordinated international academic activities, and hold a registered utility model and patent, demonstrating strong innovation and leadership."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Senior Machine Learning Engineer (Computer Vision for Robotics)",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Senior Machine Learning Engineer position. I look forward to discussing how my deep-learning background and project leadership can contribute to your team.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-03-agilerobotsse-senior-machine-learning-engineer-computer-visi",
+  "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-machine-learning-engineer-computer-vision-for-robotics-munich-bavaria-408475",
+  "apply_url": "https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/4998200101",
+  "created": "2026-12-03T04:59+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
