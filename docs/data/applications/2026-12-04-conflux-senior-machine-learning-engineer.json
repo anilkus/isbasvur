@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Senior Machine Learning Engineer",
+    "company": "Conflux",
+    "location": "Utrecht, Utrecht, Nederland",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": "70",
+    "verdict": "maybe",
+    "strengths": [
+      "Hands-on experience with Python and AI research",
+      "Leadership in academic and startup settings",
+      "Experience in AI projects with medical and trustworthiness focus"
+    ],
+    "gaps": [
+      "No explicit record of production-grade ML deployments in a commercial setting",
+      "Limited documented experience with MLOps tools such as Docker, Kubernetes or cloud platforms"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has built AI systems from research prototypes to usable tools. In my PhD work I created hybrid evaluation metrics for Turkish summarisation, combining extractive methods with large language models. This required designing pipelines, writing Python code, and testing models on real data.\n\nAt Toros University I led the SmartLab Technology Center, where I managed projects that turned research ideas into software prototypes, such as an LLM-powered workplace reporting platform. I coordinated interdisciplinary teams, defined architecture, and delivered functional code that users could interact with.\n\nMy recent participation in the CISPA-ELLIS Summer School on Trustworthy AI gave me practical exposure to MLOps concepts, model monitoring and reproducibility. I also contributed to several COST research networks, where I handled data-management and privacy tasks for AI-driven applications.\n\nI enjoy analysing complex problems, choosing the right tools, and guiding others toward reliable AI solutions. I look forward to bringing my research background and practical engineering experience to Conflux's consultancy projects.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop AI systems that move from research to real-world use. My work on hybrid summarisation with LLMs and leading a university tech centre shows I can design, build and deliver reliable machine-learning solutions.",
+  "answers": {
+    "why_this_role": "The role blends deep technical work with consulting, matching my experience of leading AI projects, advising stakeholders, and turning research prototypes into usable tools.",
+    "why_this_organisation": "Conflux's focus on production-grade AI and knowledge sharing matches my interest in trustworthy AI and my habit of organising academic sessions and mentoring.",
+    "relevant_experience": "I have built AI pipelines in Python, led a tech centre that delivered an LLM-powered platform, and participated in a Trustworthy AI summer school that covered model monitoring and deployment.",
+    "research_interests": "My research centres on explainable and trustworthy NLP, especially for medical texts, and on integrating LLMs with classic methods for summarisation.",
+    "additional_information": "I have co-founded a startup, coordinated international academic activities, and hold utility model and patent registrations that demonstrate practical innovation."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "form",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Senior Machine Learning Engineer",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Senior Machine Learning Engineer position. I look forward to discussing how my background in AI research, project leadership, and practical engineering can support Conflux's clients.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-04-conflux-senior-machine-learning-engineer",
+  "url": "https://www.arbeitnow.nl/jobs/companies/conflux/senior-machine-learning-engineer-utrecht-473004",
+  "apply_url": "https://conflux.recruitee.com/o/senior-machine-learning-engineer",
+  "created": "2026-12-04T05:58+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

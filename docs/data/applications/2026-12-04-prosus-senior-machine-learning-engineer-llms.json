@@ -1,0 +1,51 @@
+{
+  "job": {
+    "title": "Senior Machine Learning Engineer, LLMs",
+    "company": "Prosus",
+    "location": "Amsterdam",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 70,
+    "verdict": "apply",
+    "strengths": [
+      "Hands-on work with large language models for evaluation and trustworthiness",
+      "Project leadership in AI research labs and startups",
+      "Experience coordinating multi-institutional AI projects and data handling"
+    ],
+    "gaps": [
+      "No explicit experience with multi-node GPU clusters or frameworks such as Megatron-LM, DeepSpeed, FSDP or Axolotl"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last few years building AI systems that are explainable and ready for real use. My PhD work on hybrid evaluation metrics for Turkish summarisation and my publications on trustworthy NLP show I can design rigorous experiments and analyse model performance. At Toros University I co-founded SmartLab Technology Center, where I led a team that built LLM-powered tools for academic summarisation and disinformation detection. This required end-to-end data preparation, model fine-tuning and deployment in production environments.\n\nIn my recent role as Acting Head of the Computer Technologies Department I managed cross-functional projects, coordinated international collaborations and mentored students on AI research. I have also contributed to EU-funded COST projects that involve large-scale data management and privacy-aware AI development. These experiences give me a solid foundation for owning parts of a training stack, curating domain data and working closely with product teams.\n\nI look forward to bringing my practical AI expertise and research mindset to Prosus, helping LCM learn from diverse data and deliver reliable models to millions of users.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "Computer engineer and PhD candidate with hands-on experience in LLM evaluation, trustworthy AI research, and leading AI-focused labs. Proven ability to manage data pipelines, fine-tune models and deliver production-ready AI solutions.",
+  "answers": {
+    "why_this_role": "I enjoy turning research ideas into production models. This role lets me own training infrastructure, work with applied scientists and see my work deployed to millions, which fits my background in building trustworthy AI systems.",
+    "why_this_organisation": "Prosus operates at massive scale across many consumer platforms. My experience with multi-institutional AI projects and data-centric research matches the need to handle diverse, high-volume data and deliver impact across businesses.",
+    "relevant_experience": "I led SmartLab Technology Center, developing LLM-based summarisation tools and evaluating model trustworthiness. I have published on LLM evaluation, managed large datasets for medical AI, and coordinated EU COST projects that involve data privacy and large-scale AI engineering.",
+    "research_interests": "My research focuses on explainable and trustworthy NLP, especially for low-resource languages and medical texts. I am interested in how domain-specific data and evaluation metrics improve LLM performance and safety.",
+    "additional_information": "I have experience mentoring diverse teams, organizing international AI workshops, and filing patents for AI-enabled hardware. I am comfortable working in fast-moving, cross-functional environments."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Senior Machine Learning Engineer, LLMs",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Senior Machine Learning Engineer, LLMs position at Prosus. I look forward to discussing how my experience with LLM evaluation, AI research leadership, and large-scale data projects can contribute to your team.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-04-prosus-senior-machine-learning-engineer-llms",
+  "url": "https://www.arbeitnow.nl/jobs/companies/prosus/senior-machine-learning-engineer-llms-amsterdam-394348",
+  "apply_url": "https://jobs.ashbyhq.com/prosus/62b6f958-713f-4313-b73c-3b8202d9bbc8/application",
+  "created": "2026-12-04T05:57+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

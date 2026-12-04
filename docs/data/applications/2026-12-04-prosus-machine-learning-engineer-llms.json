@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Machine Learning Engineer - LLMs",
+    "company": "Prosus",
+    "location": "Amsterdam",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 70,
+    "verdict": "apply",
+    "strengths": [
+      "Hands-on work with LLM evaluation and trustworthiness metrics",
+      "Experience leading AI projects and building production pipelines",
+      "Strong background in NLP and medical AI"
+    ],
+    "gaps": [
+      "No documented experience with large-scale distributed training frameworks such as DeepSpeed or Megatron-LM",
+      "No proven record of training LLMs at 100B-token scale"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last few years building trustworthy AI systems for Turkish text summarisation and medical applications. In my PhD work I designed hybrid evaluation metrics that combine extractive methods with large language models, and I presented those results at the ELSA Trustworthy AI workshop in Heidelberg. This required me to fine-tune LLMs on domain-specific data, evaluate them rigorously, and turn research prototypes into usable tools for clinicians.\n\nAt Toros University I co-founded the SmartLab Technology Center, where I led a team that built end-to-end AI pipelines, from data cleaning and deduplication to model deployment. I managed large text corpora, created synthetic instruction data, and wrote production-grade code that integrated with university services used by thousands of students.\n\nMy recent participation in the CISPA-ELLIS Summer School on Trustworthy AI gave me practical experience with distributed training concepts and reinforcement-learning-from-human-feedback techniques. While I have not yet run multi-node GPU jobs with DeepSpeed, I am comfortable learning new frameworks quickly and have a solid foundation in Python, PyTorch and scalable data engineering.\n\nI look forward to bringing my research-driven mindset and hands-on engineering experience to Prosus, helping to build domain-specific LLMs that serve millions of users.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop trustworthy NLP systems, have fine-tuned LLMs for domain-specific tasks, and built production pipelines for large text corpora. I'm ready to scale these skills to train and deploy LLMs at Prosus.",
+  "answers": {
+    "why_this_role": "I enjoy turning research ideas into production-ready AI. The role's focus on full-stack LLM training matches my work on hybrid summarisation metrics and trustworthy AI evaluation.",
+    "why_this_organisation": "Prosus operates at global scale and values experimentation. My experience leading AI projects in academic settings prepares me to contribute to a fast-moving, impact-driven environment.",
+    "relevant_experience": "I fine-tuned LLMs for Turkish summarisation, built data pipelines with filtering and deduplication, and led a technology centre that delivered AI tools to thousands of users.",
+    "research_interests": "My research centres on explainable NLP, trustworthy AI for medical texts, and hybrid evaluation methods that combine extractive techniques with large language models.",
+    "additional_information": "I have presented at international AI workshops, hold a utility model and a patent, and have experience mentoring diverse teams."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Machine Learning Engineer - LLMs",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Machine Learning Engineer - LLMs position. I look forward to discussing how my experience with trustworthy NLP and AI pipelines can benefit Prosus.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-04-prosus-machine-learning-engineer-llms",
+  "url": "https://www.arbeitnow.nl/jobs/companies/prosus/machine-learning-engineer-llms-amsterdam-257527",
+  "apply_url": "https://jobs.ashbyhq.com/prosus/82974fe4-b803-40ed-b916-b057b753ab37/application",
+  "created": "2026-12-04T05:56+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

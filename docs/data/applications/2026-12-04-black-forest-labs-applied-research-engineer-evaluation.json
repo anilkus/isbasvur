@@ -1,0 +1,50 @@
+{
+  "job": {
+    "title": "Applied Research Engineer, Evaluation",
+    "company": "Black Forest Labs",
+    "location": "Freiburg, Germany",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 75,
+    "verdict": "apply",
+    "strengths": [
+      "Hands-on work building LLM-as-judge pipelines for text summarization evaluation",
+      "Experience designing human-in-the-loop evaluation panels and checking agreement with automated metrics"
+    ],
+    "gaps": [
+      "No documented experience with image or video diffusion models"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and PhD candidate who has spent the last few years building evaluation pipelines for AI systems. At Toros University I created an LLM-as-judge framework to assess Turkish text summarisation, and I ran human panels to validate the automated scores. The work taught me how to spot regressions, measure judge agreement, and keep metrics robust over time.\n\nMy recent research on trustworthy AI for clinical applications required me to design metrics that capture safety, consistency, and user perception. I built Python scripts that pull model outputs, run statistical analyses, and generate dashboards for product teams. Those tools are now used by the department to decide which model updates to ship.\n\nBeyond the technical side, I have led an academic department and coordinated international projects, so I understand how to translate evaluation results into actionable guidance for engineers and researchers. I am comfortable collaborating across data-science, legal, and product groups to define new signals and prevent metric gaming.\n\nI am excited to bring my experience in rigorous, human-centered evaluation to the FLUX stack and help Black Forest Labs keep its models ahead of the frontier.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I design and run human-in-the-loop evaluation pipelines for AI, turning metric gaps into concrete improvement targets. My LLM-as-judge work and hands-on Python tooling align with Black Forest Labs' need for robust, multimodal model benchmarking.",
+  "answers": {
+    "why_this_role": "The role focuses on building and validating evaluation stacks for generative models. My experience creating LLM-as-judge pipelines and running human panels directly matches that need.",
+    "why_this_organisation": "Black Forest Labs is pushing the boundaries of multimodal generation. My research on trustworthy AI and metric stability fits well with a lab that values rigorous evaluation.",
+    "relevant_experience": "Developed an LLM-as-judge framework for Turkish summarisation, led human evaluation panels, and built Python tools to monitor metric drift and judge agreement.",
+    "research_interests": "I am interested in trustworthy AI, evaluation methodology, and how metrics can guide model improvement across modalities.",
+    "additional_information": ""
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Applied Research Engineer, Evaluation",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Applied Research Engineer, Evaluation position. I look forward to discussing how my experience building evaluation pipelines can support Black Forest Labs.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-04-black-forest-labs-applied-research-engineer-evaluation",
+  "url": "https://www.arbeitnow.com/jobs/companies/black-forest-labs/applied-research-engineer-evaluation-freiburg-450509",
+  "apply_url": "https://jobs.ashbyhq.com/black-forest-labs/e7935ad1-7b9a-4c85-8b40-09cafedf7d63/application",
+  "created": "2026-12-04T05:57+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

@@ -1,5 +1,49 @@
 [
   {
+    "id": "2026-12-04-conflux-senior-machine-learning-engineer",
+    "url": "https://www.arbeitnow.nl/jobs/companies/conflux/senior-machine-learning-engineer-utrecht-473004",
+    "title": "Senior Machine Learning Engineer",
+    "company": "Conflux",
+    "score": "70",
+    "verdict": "maybe",
+    "created": "2026-12-04T05:58+00:00",
+    "status": "ready",
+    "method": "form"
+  },
+  {
+    "id": "2026-12-04-black-forest-labs-applied-research-engineer-evaluation",
+    "url": "https://www.arbeitnow.com/jobs/companies/black-forest-labs/applied-research-engineer-evaluation-freiburg-450509",
+    "title": "Applied Research Engineer, Evaluation",
+    "company": "Black Forest Labs",
+    "score": 75,
+    "verdict": "apply",
+    "created": "2026-12-04T05:57+00:00",
+    "status": "ready",
+    "method": "unknown"
+  },
+  {
+    "id": "2026-12-04-prosus-senior-machine-learning-engineer-llms",
+    "url": "https://www.arbeitnow.nl/jobs/companies/prosus/senior-machine-learning-engineer-llms-amsterdam-394348",
+    "title": "Senior Machine Learning Engineer, LLMs",
+    "company": "Prosus",
+    "score": 70,
+    "verdict": "apply",
+    "created": "2026-12-04T05:57+00:00",
+    "status": "ready",
+    "method": "unknown"
+  },
+  {
+    "id": "2026-12-04-prosus-machine-learning-engineer-llms",
+    "url": "https://www.arbeitnow.nl/jobs/companies/prosus/machine-learning-engineer-llms-amsterdam-257527",
+    "title": "Machine Learning Engineer - LLMs",
+    "company": "Prosus",
+    "score": 70,
+    "verdict": "apply",
+    "created": "2026-12-04T05:56+00:00",
+    "status": "ready",
+    "method": "unknown"
+  },
+  {
     "id": "2026-12-03-datasnipper-senior-software-engineer-llm-ops-evals",
     "url": "https://www.arbeitnow.nl/jobs/companies/datasnipper/senior-software-engineer-llm-ops-evals-amsterdam-263360",
     "title": "Senior Software Engineer - LLM Ops & Evals",
