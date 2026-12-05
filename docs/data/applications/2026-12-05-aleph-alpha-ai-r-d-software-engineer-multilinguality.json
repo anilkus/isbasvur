@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "AI R&D Software Engineer, Multilinguality",
+    "company": "Aleph Alpha",
+    "location": "Heidelberg",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 78,
+    "verdict": "apply",
+    "strengths": [
+      "Python development and solid software engineering practice",
+      "Experience with PyTorch and large language model research",
+      "Research on multilingual NLP and trustworthy AI"
+    ],
+    "gaps": [
+      "No documented experience with Ray, Flyte or Polars",
+      "German language proficiency is elementary"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last few years building NLP systems for Turkish and medical texts. My PhD work focuses on hybrid evaluation metrics for summarisation, which required designing data pipelines, language-specific preprocessing, and large-scale model evaluation. At Toros University I led the department and co-founded a technology centre where we built end-to-end AI services, from data collection to deployment, using Python and PyTorch.\n\nI have created multilingual datasets for Turkish news and clinical reports, and I built tools to filter, deduplicate and label text across scripts. My recent publications on trustworthy AI and LLM-as-judge evaluation show that I can turn research ideas into production-ready code and evaluation harnesses. I also contributed to COST projects that manage data privacy and integration for AI, giving me experience in collaborative, cross-national research environments.\n\nAlthough I have not used Ray or Flyte, I have built scalable pipelines with Python libraries and cloud resources, and I am ready to learn the specific stack at Aleph Alpha. I am fluent in English and have basic German skills, which I am improving. I look forward to helping your team deliver reliable multilingual foundation models.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop multilingual NLP pipelines and evaluation tools, with Python, PyTorch and large-scale data handling experience from academic research and a technology centre.",
+  "answers": {
+    "why_this_role": "The role matches my experience building multilingual data pipelines and evaluation infrastructure for Turkish NLP, and my interest in scaling those systems for broader European languages.",
+    "why_this_organisation": "Aleph Alpha's focus on trustworthy, high-impact foundation models matches my research on explainable AI and reliable evaluation metrics.",
+    "relevant_experience": "I designed pipelines for Turkish summarisation data, built quality classifiers, and created evaluation harnesses for LLMs, all using Python and PyTorch in a research-driven environment.",
+    "research_interests": "My research centres on trustworthy AI, multilingual NLP, and hybrid evaluation methods that combine extractive techniques with large language models.",
+    "additional_information": "I have led academic departments, co-founded a tech centre, and participated in international COST projects, giving me strong project management and collaboration skills."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for AI R&D Software Engineer, Multilinguality",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the AI R&D Software Engineer, Multilinguality position. I look forward to the possibility of contributing to Aleph Alpha's multilingual foundation models.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-05-aleph-alpha-ai-r-d-software-engineer-multilinguality",
+  "url": "https://www.arbeitnow.com/jobs/companies/alephalpha/ai-rd-software-engineer-multilinguality-heidelberg-165524",
+  "apply_url": "https://jobs.ashbyhq.com/AlephAlpha/09c49a02-8923-447c-ba08-816b571a57cd/application",
+  "created": "2026-12-05T14:21+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

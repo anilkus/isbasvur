@@ -1,0 +1,50 @@
+{
+  "job": {
+    "title": "Senior AI Researcher: LLM post-training for hallucination reduction",
+    "company": "Aleph Alpha",
+    "location": "Heidelberg",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": "70",
+    "verdict": "apply",
+    "strengths": [
+      "Experience with trustworthy AI and LLM evaluation",
+      "Publications on human-centered metrics for clinical AI and LLM-as-judge evaluation"
+    ],
+    "gaps": [
+      "No explicit mention of PyTorch or large-scale distributed fine-tuning experience"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and PhD candidate working on trustworthy AI and natural language processing. In my recent work I evaluated large language models as judges for Turkish summarisation, a project that required designing prompts, measuring truthfulness and analysing failure modes. This directly matches your focus on hallucination reduction and rigorous benchmarking.\n\nAt Toros University I co-founded the SmartLab Technology Center and led projects that integrated AI with real-world applications, such as an LLM-powered anonymous reporting platform. Managing those initiatives gave me hands-on experience building end-to-end pipelines, from data preparation to model deployment, and coordinating multi-disciplinary teams.\n\nMy participation in the CISPA-ELLIS Summer School on Trustworthy AI and contributions to COST networks on AI for medical imaging have deepened my knowledge of uncertainty estimation and out-of-distribution detection. I am comfortable writing production-grade Python code and have used deep-learning frameworks in research settings.\n\nI look forward to bringing my research background and practical AI engineering skills to Aleph Alpha's hallucination reduction team. Thank you for considering my application.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "Researcher in trustworthy AI with hands-on LLM evaluation, pipeline development, and uncertainty estimation, ready to tackle hallucination reduction at Aleph Alpha.",
+  "answers": {
+    "why_this_role": "The role combines post-training research, uncertainty estimation and rigorous evaluation, areas I have addressed in my PhD work on trustworthy NLP and in recent publications on LLM-as-judge evaluation.",
+    "why_this_organisation": "Aleph Alpha's focus on human-centric, trustworthy AI matches my commitment to building systems that are transparent, reliable and ready for real-world use.",
+    "relevant_experience": "I designed and executed human-centered evaluation metrics for clinical AI, co-authored a paper on LLM-as-judge summarisation, and led AI projects that required building scalable pipelines and integrating uncertainty measures.",
+    "research_interests": "My interests lie in reducing AI hallucinations, improving model grounding, and developing uncertainty-aware systems that can signal when they do not know an answer.",
+    "additional_information": "I have participated in the CISPA-ELLIS Summer School on Trustworthy AI and contributed to COST projects on AI for medical imaging, giving me experience with collaborative, multi-institution research."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Senior AI Researcher, Hallucination Reduction",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Senior AI Researcher position. I look forward to the possibility of contributing to Aleph Alpha's hallucination reduction work.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-05-aleph-alpha-senior-ai-researcher-llm-post-training-for-hallu",
+  "url": "https://www.arbeitnow.com/jobs/companies/alephalpha/senior-ai-researcher-llm-post-training-for-hallucination-reduction-heidelberg-240041",
+  "apply_url": "https://jobs.ashbyhq.com/AlephAlpha/fce0b58f-e95a-45bc-9ca5-b47b1c3cbabd/application",
+  "created": "2026-12-05T14:20+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

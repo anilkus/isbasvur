@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Data Selection and Quality Evaluation for Biological Foundation Models",
+    "company": "Inceptive",
+    "location": "Berlin, Germany or Palo Alto, CA or Zurich",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 68,
+    "verdict": "maybe",
+    "strengths": [
+      "Experience designing and evaluating AI systems for medical and scientific text data",
+      "Strong background in statistical analysis and Python programming",
+      "Proven record of coordinating interdisciplinary projects and communicating results"
+    ],
+    "gaps": [
+      "No post-PhD experience in computational biology or direct work with biological assay data",
+      "No explicit experience with large-scale biological experiment design"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last few years building AI tools for medical text and trustworthy NLP. My PhD work on hybrid evaluation metrics for Turkish summarization required me to create statistical pipelines that compare model outputs with human judgments, a process similar to assessing assay quality and bias. In the COST InsectAI project I helped design data-management workflows and evaluate image-based AI, which gave me practical experience spotting measurement artifacts and batch effects.\n\nAt Toros University I led a department and co-founded a technology centre where I managed interdisciplinary teams of engineers, clinicians and data scientists. I regularly translated computational findings into experimental protocols, for example developing a radiomics model for sarcoma risk prediction that required close collaboration with radiologists and validation on new scans.\n\nI program in Python daily and use libraries such as NumPy, pandas and scikit-learn for data cleaning, statistical testing and visualisation. My teaching of AI and programming has sharpened my ability to explain complex methods to diverse audiences, a skill I will bring to your cross-functional meetings.\n\nI am ready to work across time zones, travel for retreats and contribute to Inceptive's mission of building better drug-design models.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop AI systems for medical text, design statistical pipelines to assess model quality, and lead interdisciplinary projects that turn computational insights into experimental validation.",
+  "answers": {
+    "why_this_role": "The role combines statistical analysis of experimental data with AI model development, exactly the mix I have practiced in my PhD and COST projects.",
+    "why_this_organisation": "Inceptive's focus on AI-driven drug discovery matches my work on trustworthy AI for health applications and my interest in translating models into real-world impact.",
+    "relevant_experience": "My PhD created hybrid metrics for summarisation, requiring rigorous data quality checks. In COST InsectAI I built pipelines to detect image artefacts and manage large datasets. I also led a tech centre where I coordinated engineers and clinicians on data-driven projects.",
+    "research_interests": "I am interested in trustworthy AI, data quality assessment and applying statistical methods to improve experimental design, especially in health-related domains.",
+    "additional_information": "I have a solid record of publishing in AI and health conferences, hold a utility model patent, and have taught AI and programming to diverse student groups."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Data Selection and Quality Evaluation for Biological Foundation Models",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Data Selection and Quality Evaluation role at Inceptive. I look forward to discussing how my background in AI, statistical analysis and interdisciplinary project leadership can contribute to your team.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-05-inceptive-data-selection-and-quality-evaluation-for-biologic",
+  "url": "https://www.arbeitnow.ch/jobs/companies/inceptive/data-selection-and-quality-evaluation-for-biological-foundation-models-berlin-germany-or-palo-alto-ca-or-zurich-206461",
+  "apply_url": "https://job-boards.greenhouse.io/inceptive/jobs/5182394007",
+  "created": "2026-12-05T14:22+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

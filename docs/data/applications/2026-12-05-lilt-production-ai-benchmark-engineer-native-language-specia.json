@@ -1,0 +1,53 @@
+{
+  "job": {
+    "title": "AI Benchmark Engineer | Native Language Specialist - Dutch",
+    "company": "LILT (Production)",
+    "location": "Netherlands (Remote)",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 55,
+    "verdict": "maybe",
+    "strengths": [
+      "Python and shell scripting experience from full-stack and research projects",
+      "Research on multilingual NLP and trustworthy AI, including evaluation metrics for Turkish text summarization",
+      "Hands-on leadership in building AI systems and creating datasets"
+    ],
+    "gaps": [
+      "Native Dutch fluency is not present in the CV"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer with a strong background in multilingual natural language processing and AI evaluation. In my PhD work I built hybrid metrics to assess Turkish summarisation models, which required designing language-specific test sets and deterministic verification scripts. As a project manager for SmartLab Technology Center I led the creation of data pipelines and benchmark tools for medical AI, using Python and Bash to automate large-scale experiments.\n\nMy experience with terminal-based workflows comes from full-stack development at Wirelesssistem and from running reproducible research pipelines on Linux clusters. I have written verifier scripts that compare model outputs against reference implementations, and I regularly analyse execution logs to calibrate task difficulty. These skills map directly to the task engineering and quality-assurance steps you describe.\n\nWhile my native language is Turkish, I have lived and studied in Germany and the Czech Republic, and I hold an advanced English proficiency (YÖKDİL 85/100). I understand the challenges of encoding, Unicode normalization and locale-dependent conventions, having addressed them in multilingual summarisation and disinformation detection projects.\n\nI am interested in contributing to LILT's benchmark suite on a flexible freelance basis. I can deliver high-signal tasks, robust verifiers and thorough calibration reports while respecting your four-layer QA process.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop multilingual AI evaluation tools and data pipelines using Python and shell scripting, with hands-on experience creating language-specific benchmarks and deterministic verifiers for research and industry projects.",
+  "answers": {
+    "why_this_role": "The role combines my expertise in multilingual NLP evaluation with the need for reliable terminal-based benchmarks, which matches the work I have done on hybrid summarisation metrics and AI trustworthiness assessments.",
+    "why_this_organisation": "LILT's focus on rigorous, multilingual benchmark creation aligns with my research on trustworthy AI and my interest in practical, real-world language technology.",
+    "relevant_experience": "I designed evaluation metrics for Turkish summarisation, built data pipelines in Python, and wrote verification scripts for research experiments. I also managed AI projects that required handling Unicode and locale issues across datasets.",
+    "research_interests": "My research centers on explainable AI, multilingual text processing, and developing trustworthy evaluation frameworks for language models.",
+    "additional_information": "I have coordinated international academic activities and led a department, giving me strong project management and communication skills."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for AI Benchmark Engineer - Native Language Specialist",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the AI Benchmark Engineer position. I look forward to discussing how my experience with multilingual NLP evaluation and terminal-based tooling can contribute to LILT's benchmark suite.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-05-lilt-production-ai-benchmark-engineer-native-language-specia",
+  "url": "https://www.arbeitnow.nl/jobs/companies/lilt-production/ai-benchmark-engineer-native-language-specialist-dutch-remote-rotterdam-59741",
+  "apply_url": "https://jobs.ashbyhq.com/lilt-production/15612e9a-dffe-4fcf-bdf8-52a770341644/application",
+  "created": "2026-12-05T14:23+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [
+    "aligns with"
+  ],
+  "status": "ready"
+}
