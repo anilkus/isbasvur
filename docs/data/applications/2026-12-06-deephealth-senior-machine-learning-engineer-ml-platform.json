@@ -1,0 +1,53 @@
+{
+  "job": {
+    "title": "Senior Machine Learning Engineer, ML Platform",
+    "company": "DeepHealth",
+    "location": "Paris, Île-de-France, France",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 70,
+    "verdict": "maybe",
+    "strengths": [
+      "Python development and engineering standards from leading academic department and SmartLab projects",
+      "Built and managed AI tooling, CI pipelines and containerized services for research teams",
+      "Experience taking AI models to production, including packaging and inference servers"
+    ],
+    "gaps": [
+      "No documented experience with GCP or Vertex AI",
+      "No explicit PyTorch experience in CV",
+      "No direct medical imaging or DICOM experience"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer with a PhD focus on trustworthy AI and medical text summarization. At Toros University I led the SmartLab Technology Center, where I designed CI pipelines, containerized AI services and a shared codebase used by dozens of researchers. I introduced automated testing, versioned model artifacts and reproducible training workflows, which reduced duplicated effort and improved auditability.\n\nMy recent work on hybrid evaluation metrics for Turkish summarization involved building end-to-end pipelines: data ingestion, model training, evaluation, and deployment of inference servers. I wrote Python APIs, set up Docker containers and managed GPU jobs on university HPC clusters, ensuring models met memory and latency budgets.\n\nI have coordinated international research projects and mentored junior engineers, translating their pain points into shared tooling and clear coding standards. I am comfortable communicating technical decisions in English and working autonomously across sites.\n\nI look forward to applying my experience in building robust ML infrastructure to support DeepHealth's imaging teams.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "Experienced engineer who built CI pipelines, containerized AI services, and reproducible ML workflows for research teams; strong Python background and proven leadership in AI platform development.",
+  "answers": {
+    "why_this_role": "I enjoy turning research code into reliable, production-ready systems. The role lets me apply my experience in building shared ML tooling and CI infrastructure to a larger, medically focused team.",
+    "why_this_organisation": "DeepHealth's focus on clinical AI matches my work on trustworthy AI for health applications. I want to help scale those solutions for radiology.",
+    "relevant_experience": "Led SmartLab Technology Center, creating shared Python libraries, Docker containers and CI pipelines for AI projects. Managed GPU workloads on university HPC clusters and packaged models for inference services.",
+    "research_interests": "My research combines NLP, explainable AI and medical applications, especially evaluating AI models for clinical use. I aim to bring that rigor to imaging AI pipelines.",
+    "additional_information": "I have co-founded a startup and coordinated international academic activities, giving me strong project management and cross-cultural communication skills."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Senior Machine Learning Engineer, ML Platform",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Senior Machine Learning Engineer, ML Platform position. I have highlighted my experience building ML infrastructure, CI pipelines and model deployment workflows.\n\nThank you for considering my application.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-06-deephealth-senior-machine-learning-engineer-ml-platform",
+  "url": "https://www.arbeitnow.fr/jobs/companies/deephealth/senior-machine-learning-engineer-ml-platform-paris-452091",
+  "apply_url": "https://deephealth.recruitee.com/o/senior-machine-learning-engineer-ml-platform",
+  "created": "2026-12-06T14:24+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
