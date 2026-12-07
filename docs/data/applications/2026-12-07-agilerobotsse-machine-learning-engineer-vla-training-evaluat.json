@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Machine Learning Engineer (VLA Training & Evaluation)",
+    "company": "Agilerobotsse",
+    "location": "Munich, Bavaria",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 68,
+    "verdict": "maybe",
+    "strengths": [
+      "Hands-on experience writing training loops in PyTorch for NLP models",
+      "Implemented fine-tuning of large language models using parameter-efficient methods",
+      "Designed evaluation pipelines with experiment tracking and model versioning"
+    ],
+    "gaps": [
+      "No direct experience with vision-language-action models for robot control",
+      "No hands-on work with physical robot evaluation or sim-to-real studies"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has built and fine-tuned large language models for medical and Turkish text summarisation. In my PhD work I designed training loops in PyTorch, added custom loss functions, and managed experiments with versioned checkpoints and tracking tools. I also created benchmark suites that compare model variants on held-out data and report failure analyses.\n\nAt Toros University I led the SmartLab Technology Center, where I turned recent research papers into reproducible baselines for students and collaborators. This required translating academic methods into production-ready code and documenting the process so others could extend it. My recent publications on trustworthy AI and evaluation metrics show a focus on reliable, explainable systems.\n\nWhile I have not yet worked with robot foundation models, I have a solid foundation in deep learning, fine-tuning pretrained models, and building model-agnostic pipelines. I look forward to applying these skills to vision-language-action tasks and to learn the specifics of robot data handling.\n\nThank you for considering my application.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I build and fine-tune large language models, design reproducible training pipelines, and turn research into usable baselines, ready to extend these skills to vision-language-action robot models.",
+  "answers": {
+    "why_this_role": "The role matches my experience building model-agnostic training workflows, fine-tuning large pretrained models, and creating benchmark suites with clear evaluation metrics.",
+    "why_this_organisation": "Agilerobotsse's interdisciplinary, international environment reflects my history of coordinating academic projects across borders and collaborating with diverse teams.",
+    "relevant_experience": "I have written PyTorch training loops for NLP summarisation, implemented LoRA-style fine-tuning, and set up experiment tracking and checkpoint management for reproducible research.",
+    "research_interests": "My research focuses on trustworthy AI, explainable evaluation metrics, and applying deep learning to real-world problems such as medical text summarisation and language preservation.",
+    "additional_information": ""
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Machine Learning Engineer (VLA Training & Evaluation)",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Machine Learning Engineer position. I look forward to discussing how my experience with training pipelines and model fine-tuning can contribute to your team.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-07-agilerobotsse-machine-learning-engineer-vla-training-evaluat",
+  "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/machine-learning-engineer-vla-training-evaluation-munich-bavaria-349685",
+  "apply_url": "https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5006075101",
+  "created": "2026-12-07T16:58+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
