@@ -1,0 +1,53 @@
+{
+  "job": {
+    "title": "Machine Learning Engineer, Cloud | MLOps | GenAI",
+    "company": "Wypoon Technologies",
+    "location": "Amsterdam",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 70,
+    "verdict": "maybe",
+    "strengths": [
+      "Experience with NLP, explainable AI and LLM evaluation",
+      "Hands-on leadership in academic tech projects and startup co-founder",
+      "Solid Python background and cloud-related research"
+    ],
+    "gaps": [
+      "No documented experience with Azure cloud services",
+      "No explicit use of MLflow, Airflow, or similar MLOps tooling",
+      "Professional experience under 5 years in pure industry ML engineering"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last few years building NLP systems that are both explainable and ready for real use. My PhD work on hybrid evaluation metrics for Turkish summarisation required designing data pipelines, fine-tuning large language models and measuring their performance with custom metrics. At Toros University I led a tech centre, managed projects and coordinated international collaborations, which gave me practical experience in deploying AI tools for diverse users.\n\nIn 2025 I co-founded a startup that created an LLM-powered platform for anonymous workplace reporting. I built the backend, containerised the services with Docker and set up automated testing and deployment scripts. This hands-on work mirrors the MLOps cycle you describe, from model versioning to CI/CD and monitoring.\n\nI have a strong Python foundation, using scikit-learn, PyTorch and HuggingFace Transformers in my research. My recent publications on trustworthy AI and LLM-as-judge evaluation show I stay current with generative AI methods and responsible AI practices. While I have not yet worked directly with Azure, I have experience with cloud-native tools and am ready to apply that knowledge in a production setting.\n\nI look forward to contributing to Wypoon's client projects and learning from your team.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop explainable NLP systems and have led tech projects from research to production, including an LLM-powered startup where I built Dockerised services and automated pipelines. My Python and AI expertise, combined with hands-on leadership, fit the MLOps and GenAI focus at Wypoon.",
+  "answers": {
+    "why_this_role": "The role blends model development, cloud deployment and MLOps, which matches my experience building NLP pipelines, containerising AI services and managing end-to-end projects in academic and startup settings.",
+    "why_this_organisation": "Wypoon's focus on real-world AI solutions for large enterprises matches my goal to move trustworthy AI from research labs into production systems that impact users.",
+    "relevant_experience": "I designed hybrid evaluation metrics for Turkish summarisation, co-founded an LLM-based reporting platform, and led a technology centre where I oversaw model deployment, containerisation and CI/CD workflows.",
+    "research_interests": "My research centers on trustworthy AI, explainable NLP and the integration of large language models into domain-specific tasks such as medical text summarisation.",
+    "additional_information": "I have presented work at international AI workshops, hold a utility model for a smart-fridge system and have experience coordinating cross-border academic projects."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Machine Learning Engineer, Cloud | MLOps | GenAI",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Machine Learning Engineer, Cloud position at Wypoon Technologies. I look forward to discussing how my background in NLP, explainable AI and hands-on project leadership can contribute to your team.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-08-wypoon-technologies-machine-learning-engineer-cloud-mlops-ge",
+  "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/machine-learning-engineer-cloud-mlops-genai-relocation-provided-amsterdam-126520",
+  "apply_url": "https://jobs.eu.lever.co/wypoon/aa414308-a028-4174-a649-af7f1370ea01/apply",
+  "created": "2026-12-08T16:41+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

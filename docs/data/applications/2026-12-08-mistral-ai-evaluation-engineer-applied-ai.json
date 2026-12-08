@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Evaluation Engineer, Applied AI",
+    "company": "Mistral.ai",
+    "location": "Paris",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 78,
+    "verdict": "apply",
+    "strengths": [
+      "PhD research on LLM evaluation metrics",
+      "Hands-on Python coding and data handling",
+      "Experience running workshops and coordinating academic projects with industry partners"
+    ],
+    "gaps": [
+      "No explicit product-level LLM deployment experience",
+      "No recent full-time industry role in AI engineering"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and PhD candidate who has spent the last few years building evaluation methods for large language models in Turkish NLP. In my recent work I designed human-centered metrics for clinical AI systems and co-authored a paper on using LLMs as judges for text summarisation. Those projects required me to collect data, write Python pipelines that others could reuse, and present the results to both researchers and industry collaborators.\n\nAt Toros University I led the Computer Technologies Department and coordinated international projects, which involved running discovery workshops with partners from industry and academia. I translated their needs into concrete research tasks, similar to how your team works with customers to define benchmark use cases. My experience with COST research networks also gave me practice in sourcing data from multiple vendors and handling privacy constraints.\n\nI have built full-stack web tools and written production-grade Python code for data cleaning and model evaluation. My teaching of AI and programming courses shows I can explain complex ideas clearly, and I have presented my work at workshops such as the Trustworthy AI Summer School.\n\nI look forward to bringing my research background and practical coding skills to help Mistral create the next generation of LLM benchmarks.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop LLM evaluation metrics and run interdisciplinary workshops, turning research needs into practical benchmarks.",
+  "answers": {
+    "why_this_role": "The role combines two of my strengths: designing evaluation metrics for LLMs and working directly with stakeholders to shape useful benchmarks. My recent papers on LLM-as-judge evaluation and trustworthy NLP show I can build and assess novel evaluation pipelines.",
+    "why_this_organisation": "Mistral's focus on full-stack AI solutions and its collaborative, low-ego culture match my experience leading academic teams and co-founding a tech centre where I worked across disciplines.",
+    "relevant_experience": "I created human-centered evaluation metrics for clinical AI, built Python data pipelines for large text corpora, and coordinated international research projects that required data sourcing, privacy handling, and clear reporting to senior partners.",
+    "research_interests": "My research aims to make AI systems transparent and reliable, especially in high-stakes domains like healthcare. I am interested in extending that work to industry-focused benchmarks that test real-world capabilities of LLMs.",
+    "additional_information": "I have organized workshops at the CISPA Trustworthy AI Summer School and led department-wide curriculum redesigns, demonstrating my ability to manage complex projects and communicate results effectively."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Evaluation Engineer, Applied AI",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Evaluation Engineer position at Mistral.ai. I have highlighted my experience in LLM evaluation, Python development, and stakeholder workshops.\n\nThank you for considering my application.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-08-mistral-ai-evaluation-engineer-applied-ai",
+  "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/evaluation-engineer-applied-ai-paris-91045",
+  "apply_url": "https://jobs.ashbyhq.com/mistral.ai/5e6f3efd-36a5-48ab-8643-843edaeee578/application",
+  "created": "2026-12-08T16:41+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
