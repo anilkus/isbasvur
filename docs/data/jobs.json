@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:41+00:00",
+  "updated": "2026-12-09T18:56+00:00",
   "count": 6,
   "errors": [],
   "jobs": [
@@ -40,25 +40,6 @@
       ],
       "status": "prepared",
       "apply_url": "https://job-boards.greenhouse.io/inceptive/jobs/5182394007"
-    },
-    {
-      "title": "AI Benchmark Engineer | Native Language Specialist - Dutch - Remote",
-      "company": "LILT (Production)",
-      "location": "Netherlands (Remote)",
-      "url": "https://www.arbeitnow.nl/jobs/companies/lilt-production/ai-benchmark-engineer-native-language-specialist-dutch-remote-rotterdam-59741",
-      "description": "About The Opportunity \n We are building a rigorous, verifiable evaluation suite of Terminal-Bench tasks designed to test the limits of large language models on multilingual software challenges. Our goal is to measure multilingual robustness across prompt language effects, non-English data processing, and complex locale/encoding edge cases in terminal workflows.\n We are seeking experienced native-speaking software engineers to design, build, and validate these benchmarks. You will create high-signal, high-quality tasks that genuinely test a model's ability to handle multilingual environments without relying on English translation crutches.\n Note this is a remote, freelance opportunity \n\n What You’ll Deliver \n Task Engineering: Evaluating Coding Agents.\n\n Asset Creation: Build realistic task environments using datasets and files in your native language. Crucially, these assets must remain in the target language to genuinely measure multilingual handling. \n\n Prompting & Translation: finding failure points where AI does not work, in your native language\n\n Implementation & Verification: Support the development of robust solutions (reference implementations) and write highly reliable, deterministic verifier scripts (using rubric-based judging only when strictly necessary).\n\n Calibration & Execution: Analyze execution logs and calibrate task difficulty (Easy to Very Hard) using standard Terminal-Bench run configurations against various model tiers (Haiku, Sonnet, Opus).\n\n Quality Assurance: Participate in a rigorous, 4-layer human quality control process (creation, human review, calibration review, and audit) alongside automated LLM-based checks to ensure fairness, grammatical accuracy, and benchmark integrity.\n\n Qualifications \n Experience: 1+ years of industry experience in software engineering \n\n Background: Proven track record at leading technology companies and/or graduation from top-tier engineering universities.\n\n Language: Native or near-native fluency, with a deep understanding of its grammar, register, and phrasing rules. High English proficiency.\n\n Technical Stack: Strong proficiency in Python, standard shell scripting, and data processing.\n\n Workflow: Extensive experience with Terminal/CLI-based development workflows and a working familiarity with coding agents.\n\n Domain Expertise: Deep technical understanding of multilingual text processing pitfalls, including:\n Encoding/decoding robustness and Unicode normalization.\n\n Locale-dependent conventions (collation, casing, non-Gregorian dates).\n\n Text I/O, toolchain interoperability, and safe string operations.\n\n (For specific languages) Bidirectional/RTL handling, font fallbacks, and rendering/typography in UI or artifacts.\n\n Why Collaborate with Lilt? \n Your schedule, your rules. As an independent contractor, work when you want, as much or as little as you want. No fixed hours, no check-ins, no micromanaging.\n\n Get paid quickly and fairly. We respect your time and your expertise. Competitive rates, prompt payments, no chasing invoices.\n\n Work on projects that actually matter . Contribute to cutting-edge AI and language technology that is shaping how humans and machines communicate.\n\n Be part of something bigger. Join a global community of linguists, subject matter experts, and language professionals who are advancing human knowledge together.\n\n Grow without limits. As a Lilt contractor you get access to diverse, innovative projects that expand your portfolio and sharpen your skills across industries and domains.\n\n Have fun doing what you love. Bring your language skills to life on projects that are as interesting as they are impactful.We are building a rigorous, verifiable evaluation suite of Terminal-Bench tasks designed to test the limits of large language models on multilingual software challenges. Our goal is to measure multilingual robustness across prompt language effects, non-English data processing, and complex locale/encoding edge cases in terminal workflows.\n\n What",
-      "posted": "2026-12-04",
-      "source": "Arbeitnow",
-      "score": 44,
-      "matched": [
-        "llm",
-        "evaluation",
-        "multilingual",
-        "python",
-        "robustness"
-      ],
-      "status": "prepared",
-      "apply_url": "https://jobs.ashbyhq.com/lilt-production/15612e9a-dffe-4fcf-bdf8-52a770341644/application"
     },
     {
       "title": "Evaluation Engineer, Applied AI",
@@ -113,6 +94,26 @@
       ],
       "status": "new",
       "apply_url": "https://jobs.ashbyhq.com/harmattan-ai/8aeeb96f-70b1-4bb1-a03a-05611683d7a9/application"
+    },
+    {
+      "title": "Machine Learning Research Engineer – Visual Navigation",
+      "company": "Harmattan Ai",
+      "location": "Lausanne",
+      "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/machine-learning-research-engineer-visual-navigation-lausanne-86040",
+      "description": "About Us \n Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver mission-critical systems to allied forces.\n Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges. We operate in a demanding environment where rigor, ownership, and execution are expected.\n\n As an ML Research Engineer in the Visual Navigation team , you will join us at an early stage to heavily influence our technical direction. Operating out of Paris, Lausanne or Zurich, you will focus on developing Machine Learning models to enable our drones to navigate on the battlefield, with responsibilities ranging from data curation and model architecture definition to onboard inference on our drones.\n Responsibilities \n DL Algorithm Development: Design deep learning models to analyze a drone's environment in multiple modalities and enable its localization through time and space.\n\n Edge AI Optimization: Embed models on heterogeneous platforms with limited shared compute. Optimize trade-offs between model speed and accuracy to minimize pipeline latency.\n\n Cross-Team Collaboration: Partner with the VIO, Navigation, and Embedded Software teams to build a robust, real-time localization pipeline, communicating trade-offs clearly to stakeholders.\n\n Research & Innovation : Stay at the absolute forefront of scientific trends in Deep Learning to introduce cutting-edge methodologies to the team.\n\n Pipeline Management & MLOps : Build, heavily modify, and manage training, evaluation, and MLOps pipelines while ensuring reproducibility, robust logging, and version control.\n\n Validation & Field Testing: Actively participate in real-world flight tests. Analyze in-field failures to continuously iterate and improve deployed models.\n\n Candidate Requirements \n Educational Background: Strong academic record with a STEM degree (e.g., Computer Science, Machine Learning, Robotics, Mathematics).\n\n Deep Learning & Computer Vision Expertise: Proven track record of researching and productizing Deep Learning models for Computer Vision in the industry (Drones, Robotics, Autonomous Vehicles, etc.) \n\n Technical Competence: Proficiency in Python and DL frameworks (PyTorch/Lightning). Experience with MLOps and edge deployment optimization.\n\n Professional Attributes: \n Highly structured, analytical, and research-oriented.\n\n Excellent communicator able to translate complex algorithmic benchmarking to downstream users and stakeholders.\n\n Thrives in a fast-paced environment with a hands-on, “no-task-is-too-small” mentality.\n\n Commitment: 100% dedication to Harmattan AI’s mission, vision, and growth plans, ready to go the extra mile for operational excellence.\n\n We look forward to hearing how you can help shape the future of autonomous defense systems at Harmattan AI.\n Find Jobs in Switzerland on Arbeitnow",
+      "posted": "2026-12-08",
+      "source": "Arbeitnow",
+      "score": 36,
+      "matched": [
+        "evaluation",
+        "machine learning",
+        "deep learning",
+        "pytorch",
+        "python",
+        "research"
+      ],
+      "status": "new",
+      "apply_url": "https://jobs.ashbyhq.com/harmattan-ai/87b1afe9-d23e-47e8-bab4-91ed61152276/application"
     }
   ]
 }
