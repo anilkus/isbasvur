@@ -1,0 +1,53 @@
+{
+  "job": {
+    "title": "AI Scientist, Safety",
+    "company": "Mistral.ai",
+    "location": "Paris/London",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": "78",
+    "verdict": "apply",
+    "strengths": [
+      "Experience with trustworthy AI and evaluation metrics for medical and Turkish NLP",
+      "Leadership in research projects and coordination of international safety-related COST networks",
+      "Hands-on work developing AI systems and defending them against misuse"
+    ],
+    "gaps": [
+      "No explicit experience with jailbreak detection, RLHF, or large-scale frontier model training"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last few years building AI systems that are explainable and safe for real-world use. My PhD work on hybrid evaluation metrics for Turkish summarisation directly tackles how we measure model behaviour, a skill that matches your need for robust safety evaluation pipelines. At Toros University I led the SmartLab Technology Center, where we created AI tools for medical text analysis and defended them against bias and hallucination, giving me practical experience in building guardrails.\n\nI have contributed to three EU COST projects on AI for dental age estimation, brain-cancer modelling and insect monitoring. In these consortia I handled data privacy, model robustness and cross-disciplinary testing, which matches your focus on adversarial testing and privacy protection. My recent publications on human-centered evaluation metrics for clinical AI and trustworthy Turkish NLP show a commitment to measurable safety improvements.\n\nWhile I have not yet worked on jailbreak detection for frontier LLMs, my background in designing evaluation frameworks and my recent training at CISPA-ELLIS on trustworthy AI give me a solid foundation to quickly contribute to your safety stack.\n\nI am eager to discuss how my experience in trustworthy AI, project leadership and hands-on system development can help Mistral deliver safe, reliable models.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop trustworthy AI systems and evaluation metrics, led a university AI centre, and contributed to EU safety-focused AI projects. Ready to bring my hands-on experience in robust model evaluation and guardrail design to Mistral's Safety team.",
+  "answers": {
+    "why_this_role": "The role combines research, evaluation and guardrail development for AI safety, which matches my work on trustworthy NLP metrics and my leadership in AI safety projects.",
+    "why_this_organisation": "Mistral's focus on full-stack, open-weight models and its commitment to real-world safety matches my goal of building AI that can be trusted in high-stakes domains.",
+    "relevant_experience": "My PhD research created hybrid metrics for summarisation, my publications address trustworthiness in clinical AI, and I led the SmartLab centre where we built and defended AI tools for medical texts.",
+    "research_interests": "I am interested in measurable safety evaluation, privacy-preserving AI, and developing defence-in-depth mechanisms for large language models.",
+    "additional_information": "I have coordinated international academic activities and served as head of a computer technologies department, giving me strong teamwork and project management skills."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for AI Scientist, Safety",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the AI Scientist, Safety position at Mistral.ai. I am eager to discuss how my background in trustworthy AI and safety evaluation can contribute to your team.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-10-mistral-ai-ai-scientist-safety",
+  "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-safety-paris-london-123542",
+  "apply_url": "https://jobs.ashbyhq.com/mistral.ai/f20d30c4-28bd-445c-bd43-b9ddb65cbb24/application",
+  "created": "2026-12-10T20:52+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [
+    "eager to"
+  ],
+  "status": "ready"
+}

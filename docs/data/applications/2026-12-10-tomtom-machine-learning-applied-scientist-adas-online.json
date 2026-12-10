@@ -1,0 +1,51 @@
+{
+  "job": {
+    "title": "Machine Learning Applied Scientist - ADAS Online",
+    "company": "TomTom",
+    "location": "Amsterdam, The Netherlands",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 68,
+    "verdict": "maybe",
+    "strengths": [
+      "Hands-on experience with modern deep learning and transformer models from my PhD work on hybrid evaluation metrics for Turkish summarization",
+      "Published research on trustworthy AI and LLM-based evaluation, showing ability to design and benchmark novel ML pipelines"
+    ],
+    "gaps": [
+      "No documented work with 3D sensor data, LiDAR or radar, which are core to the ADAS stack",
+      "Limited explicit experience deploying large-scale vision models in production environments"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last few years building and evaluating transformer-based models for natural language tasks. In my PhD I created hybrid metrics that combine extractive summarisation with large language models, and I regularly run large-scale experiments in PyTorch, documenting results and reproducibility. This experience matches the need for rigorous evaluation and code quality in your ADAS team.\n\nAt Toros University I led a department while managing research projects that required rapid prototyping, data handling, and cross-disciplinary collaboration. I co-founded a technology centre where we built AI prototypes for medical and industrial use, translating research ideas into working software. These roles sharpened my ownership mindset and ability to deliver under tight timelines.\n\nMy recent publications on trustworthy AI and LLM-as-judge evaluation demonstrate a strong background in modern deep learning architectures and a data-driven approach to model assessment. While I have not yet worked directly with 3D point clouds, I look to apply my expertise in transformer models to the spatial-awareness challenges you describe.\n\nI look forward to discussing how my background in research, teaching, and project leadership can contribute to TomTom's vision of safer, smarter navigation.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "Researcher and lecturer with deep-learning expertise, hands-on PyTorch experience, and a track record of turning transformer-based models into reproducible, evaluated solutions.",
+  "answers": {
+    "why_this_role": "The role combines model development, rigorous experimentation, and translation of research into production, exactly the mix of activities I have performed throughout my PhD and academic career.",
+    "why_this_organisation": "TomTom's focus on real-world mapping and navigation matches my interest in AI systems that have tangible impact, and the collaborative, fast-moving environment reflects how I have worked in university labs and technology centres.",
+    "relevant_experience": "I built and benchmarked transformer-based evaluation metrics for Turkish summarisation, ran extensive PyTorch experiments, and led a technology centre that delivered AI prototypes for medical and industrial use.",
+    "research_interests": "My research centers on trustworthy AI, hybrid models that combine classic methods with large language models, and applying AI to health-related text data. I am keen to extend these ideas to perception and spatial awareness.",
+    "additional_information": ""
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "form",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Machine Learning Applied Scientist - ADAS Online",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Machine Learning Applied Scientist - ADAS Online position at TomTom. I have highlighted relevant experience with transformer models, rigorous evaluation, and project leadership.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-10-tomtom-machine-learning-applied-scientist-adas-online",
+  "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/machine-learning-applied-scientist-adas-online-amsterdam-the-netherlands-298072",
+  "apply_url": "https://jobs.eu.lever.co/tomtom/5904e41d-797d-482f-81a8-f4c09a86851f/apply",
+  "created": "2026-12-10T20:52+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
