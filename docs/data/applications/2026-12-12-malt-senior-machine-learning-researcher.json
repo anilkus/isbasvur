@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Senior Machine Learning Researcher",
+    "company": "Malt",
+    "location": "Paris",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 78,
+    "verdict": "apply",
+    "strengths": [
+      "Applied NLP research on LLMs and summarization",
+      "Experience building prototypes and leading projects",
+      "Strong publication record and conference presentations"
+    ],
+    "gaps": [
+      "No explicit experience with production cloud warehouses like BigQuery",
+      "No listed experience in recommender systems"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer with a PhD focus on trustworthy NLP and medical AI. My recent work on hybrid evaluation metrics for Turkish text summarization combines LLMs with extractive methods, and I have built end-to-end prototypes that were tested with real users. At Toros University I led the Computer Technologies department, managed research projects, and co-founded a technology centre where we turned research ideas into working software, including a LLM-powered disinformation detection tool.\n\nI have presented my findings at international venues such as the CISPA Trustworthy AI Summer School and the ELSA Workshop at EMBL Heidelberg, and I regularly mentor junior researchers. My experience spans full-stack development, Python, PyTorch, and data handling, and I am comfortable translating scientific results into product features.\n\nMalt's focus on applying advanced NLP to a two-sided marketplace matches my background in building AI systems that are both explainable and ready for real use. I look forward to shaping research roadmaps, creating robust evaluation frameworks, and helping the team turn prototypes into scalable services.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop trustworthy NLP systems that combine LLMs with extractive methods, have led research projects from idea to prototype, and regularly publish and present at international conferences.",
+  "answers": {
+    "why_this_role": "The role blends applied research on LLMs, NLP and product impact, which matches my PhD work on hybrid summarization metrics and my experience turning research prototypes into usable tools.",
+    "why_this_organisation": "Malt's mission to reshape work through AI resonates with my goal of building explainable AI that serves real users, and the collaborative research environment fits my leadership and mentorship background.",
+    "relevant_experience": "I led a department and a tech centre, built a LLM-based disinformation detector, and authored papers on trustworthy NLP, demonstrating both research depth and prototype delivery.",
+    "research_interests": "My interests lie in trustworthy NLP, evaluation of LLMs, and applying AI to health and language preservation, all of which can enhance Malt's marketplace AI.",
+    "additional_information": ""
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Senior Machine Learning Researcher",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Senior Machine Learning Researcher position. I look forward to discussing how my research and prototype experience can contribute to Malt's AI goals.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-12-malt-senior-machine-learning-researcher",
+  "url": "https://www.arbeitnow.fr/jobs/companies/malt/senior-machine-learning-researcher-paris-323831",
+  "apply_url": "https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0/apply",
+  "created": "2026-12-12T20:43+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
