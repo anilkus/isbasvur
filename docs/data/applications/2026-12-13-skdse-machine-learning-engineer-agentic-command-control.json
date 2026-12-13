@@ -1,0 +1,50 @@
+{
+  "job": {
+    "title": "Machine Learning Engineer, Agentic Command & Control",
+    "company": "Skdse",
+    "location": "Berlin; Munich, Bavaria",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 55,
+    "verdict": "maybe",
+    "strengths": [
+      "Hands-on research in trustworthy AI and LLM evaluation",
+      "Experience leading AI projects and coordinating international teams"
+    ],
+    "gaps": [
+      "No explicit experience with multi-agent reinforcement learning or defence-grade real-time systems"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer with a PhD focus on trustworthy AI and natural language processing. In my recent work I built evaluation metrics for LLM-generated summaries and explored explainable AI for clinical systems. Those projects required designing hybrid models, managing data pipelines, and ensuring robust performance under varied conditions.\n\nAt Toros University I led the Computer Technologies Department and co-founded a technology centre where I oversaw AI-driven prototypes, including an autonomous harvesting machine that reached the Teknofest finals. Managing that project gave me practical experience in integrating perception modules with control logic and deploying them on embedded hardware.\n\nMy participation in COST research networks on AI for medical imaging and dental age estimation has sharpened my skills in collaborative, cross-disciplinary development and in handling privacy-sensitive data. I am comfortable working in dynamic, multi-national teams and can translate high-level requirements into reproducible code and reliable inference services.\n\nI am keen to bring my background in trustworthy AI, LLM evaluation, and project leadership to the Agentic Command & Control team, and to learn the specific defence-domain challenges you address.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop trustworthy AI systems and have led AI-driven projects from research to prototype, including an autonomous harvesting machine. My experience with LLM evaluation, multi-disciplinary teams, and real-world deployments prepares me to build robust decision engines for autonomous defence platforms.",
+  "answers": {
+    "why_this_role": "The role blends advanced machine learning with real-time decision making, which matches my work on hybrid AI evaluation and autonomous system prototypes.",
+    "why_this_organisation": "Stark's focus on defence-grade AI matches my interest in applying trustworthy AI to high-impact, safety-critical domains.",
+    "relevant_experience": "I designed LLM-based evaluation metrics for Turkish summarisation, led AI projects in a technology centre, and built an autonomous harvesting prototype that required end-to-end AI integration.",
+    "research_interests": "My research centers on explainable, trustworthy AI for language and medical applications, and I am keen to extend this to multi-agent decision systems.",
+    "additional_information": "I have coordinated international research networks (COST) and hold patents on AI-enabled hardware, demonstrating both technical depth and innovation."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "form",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Machine Learning Engineer, Agentic Command & Control",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Machine Learning Engineer, Agentic Command & Control position. I would be happy to discuss how my background in trustworthy AI and project leadership can contribute to your team.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-13-skdse-machine-learning-engineer-agentic-command-control",
+  "url": "https://www.arbeitnow.com/jobs/companies/skdse/machine-learning-engineer-agentic-command-control-all-genders-berlin-munich-bavaria-227323",
+  "apply_url": "https://job-boards.eu.greenhouse.io/skdse/jobs/5075793101",
+  "created": "2026-12-13T19:55+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
