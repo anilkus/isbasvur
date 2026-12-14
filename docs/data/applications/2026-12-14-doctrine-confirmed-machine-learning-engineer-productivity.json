@@ -1,0 +1,51 @@
+{
+  "job": {
+    "title": "Confirmed Machine Learning Engineer (Productivity)",
+    "company": "Doctrine",
+    "location": "Paris",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 78,
+    "verdict": "apply",
+    "strengths": [
+      "Extensive research on NLP summarization and evaluation metrics for Turkish text",
+      "Hands-on experience building and deploying deep-learning models in Python",
+      "Proven ability to turn research prototypes into usable tools, e.g., LLM-as-judge evaluation"
+    ],
+    "gaps": [
+      "French language proficiency is elementary, not at the required professional level"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last few years building NLP systems that turn large bodies of text into concise, trustworthy summaries. My PhD work on hybrid automatic evaluation metrics for Turkish summarization required me to design, train and evaluate deep-learning models, and to integrate them into a usable pipeline for researchers. At Toros University I led the development of a summarisation tool for medical papers, delivering a prototype that reduced manual editing time by half.\n\nIn addition to research, I have managed full-stack projects from code to production. I wrote Python modules for data preprocessing, model training and inference, and set up monitoring to keep models reliable in real use. My recent participation in the CISPA-ELLIS Summer School on Trustworthy AI sharpened my ability to assess model behavior and to communicate findings to mixed technical audiences.\n\nI will bring this blend of research rigor and product focus to Doctrine's Productivity squad. I anticipate collaborating with engineers, product managers and designers to create NLP tools that help lawyers work faster and more accurately.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "NLP researcher and lecturer with hands-on Python experience building summarisation and evaluation models, ready to turn research prototypes into production-ready tools for legal productivity.",
+  "answers": {
+    "why_this_role": "The role asks for rapid prototyping of NLP models that improve productivity. My work on automatic summarisation of medical texts and LLM-as-judge evaluation shows I can build and iterate such models quickly.",
+    "why_this_organisation": "Doctrine's focus on AI-augmented legal work matches my interest in trustworthy, real-world AI. I want to help lawyers benefit from reliable NLP tools.",
+    "relevant_experience": "Developed a hybrid summarisation system for Turkish texts during my MSc, led a project creating an LLM-based evaluation framework for summaries, and built Python pipelines that moved from research to deployment.",
+    "research_interests": "I am interested in explainable NLP, evaluation metrics for generated text, and applying large language models to domain-specific tasks such as legal document analysis.",
+    "additional_information": "I have coordinated international academic activities and mentored junior engineers, which prepares me to share knowledge within Doctrine's Data Science chapter."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Confirmed Machine Learning Engineer (Productivity)",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Confirmed Machine Learning Engineer (Productivity) position at Doctrine. I am available to discuss how my NLP research and product experience can contribute to your team.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-14-doctrine-confirmed-machine-learning-engineer-productivity",
+  "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/confirmed-machine-learning-engineer-productivity-paris-217228",
+  "apply_url": "https://jobs.lever.co/doctrine/6ec36f1e-471a-4cb0-bcc5-6f5d2e7540fd/apply",
+  "created": "2026-12-14T22:35+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

@@ -1,8 +1,27 @@
 {
-  "updated": "2026-12-13T19:55+00:00",
-  "count": 4,
+  "updated": "2026-12-14T22:35+00:00",
+  "count": 5,
   "errors": [],
   "jobs": [
+    {
+      "title": "Confirmed Machine Learning Engineer (Productivity)",
+      "company": "Doctrine",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/confirmed-machine-learning-engineer-productivity-paris-217228",
+      "description": "Notre mission ⚖️ \n\n Chez Doctrine, nous construisons le leader de l’IA juridique en Europe.\n\n Notre conviction ? Le droit ne doit pas être ralenti par des tâches répétitives. Il doit être augmenté par une IA spécialisée, conçue pour comprendre, analyser et produire du raisonnement juridique avec un haut niveau d’exigence.\n\n Notre ambition ? Permettre aux professionnels du droit de gagner en fiabilité, en efficacité et en sérénité, grâce à une plateforme unique, exhaustive et sécurisée.\n\n Aujourd’hui, 27 000 professionnels du droit, répartis dans cinq pays (France, Italie, Allemagne, Espagne, Luxembourg), nous font confiance.\n\n Notre développement est guidé par une approche claire : une vision globale, ancrée dans une compréhension fine des spécificités locales.\n\n Derrière cette ambition, une équipe d’environ 250 personnes, réunies autour d’un même objectif : accompagner les juristes et avocats à toutes les étapes de leur travail, de l’analyse à la rédaction.\n\n Et nous n’en sommes qu’au début.\n\n Le contexte \n\n La squad Productivity est au cœur de la transformation produit autour de la gestion des affaires contentieuses de bout en bout. \n Le scope de la squad s'est considérablement enrichi, au-delà du seul gain de productivité, en allant vers l'accompagnement de la réflexion et de l'argumentation juridique, à travers plusieurs langues. \n\n Aujourd’hui, elle est responsable de toute la chaîne de valeur : \n 1. Analyse de documents \n 2. Rédaction automatisée des conclusions et documents juridiques \n 3. Réflexion stratégique sur l’argumentation \n\n C’est le cœur de notre IA appliquée au raisonnement juridique : travail avancé sur les modèles LLM, le machine learning et la structuration de documents complexes.1. \n\n Tu peux trouver des détails sur l’ensemble de la stack  sur Github ! \n\n A savoir : il n’est pas nécessaire d’avoir une expérience professionnelle dans le domaine du droit, cependant l’envie de s’investir et de monter en compétence dans la compréhension des documents juridique est importante :) \n Les missions 🛠 \n\n Développer des modèles NLP (basé sur le Machine Learning ou non) pour aider aider nos clients à être plus productif. Cela peut inclure l’aide à la recherche documentaire, l’aide à la génération de documents etc…\n\n Maintenir et monitorer ces modèles en production\n\n Collaborer avec différents types de profils, notamment ingénieurs, product managers, product designers, pour identifier de nouveaux axes de développement produit\n\n Participer à la diffusion interne et à la consolidation de nos bonnes pratiques dans le chapter ML; contribuer à l’élaboration de notre stratégie Engineering\n\n Faire monter en compétence les autres ingénieurs de l’équipe\n\n Le profil idéal 👀 \n\n Une expérience significative en terme de construction de produit reposée sur le NLP, tel quel la reconnaissance d’entités nommées, la classification de texte, le résumé de texte, la modélisation de topic, la génération de contenu etc…\n\n Une bonne connaissance du machine learning et en particuliers des modèles de deep learning\n\n Une capacité à délivrer rapidement des prototypes dans un environnement product-centric\n\n Un fort intérêt pour les sujets d’intelligence artificielle\n\n L’envie d’identifier, d'analyser, et d'intégrer en production les dernières avancées scientifiques dans le domaine\n\n Une bonne maitrise du développement Python, avec un focus sur la construction d’algorithmes\n\n La maîtrise de la langue française et anglaise\n\n Les à côtés du poste 👁 \n\n Comme tous les ingénieurs de Doctrine, tu participeras à un de nos chapters transverse, en l’espèce le chapter Data Science. Au sein de ce chapter, tu contribueras à des projets internes pour améliorer nos process et notre vision long-terme. Le chapter se réunit toutes les semaines pour :\n\n 🤝  Partager des connaissances  : suivit de l’état de l’art, revue de papiers scientifiques, amélioration continue, bonnes pratiques,…\n\n 🎯  Proposer des évolutions  : nouveaux outils à expérimenter, nouveaux process à",
+      "posted": "2026-12-14",
+      "source": "Arbeitnow",
+      "score": 51,
+      "matched": [
+        "nlp",
+        "llm",
+        "machine learning",
+        "deep learning",
+        "python"
+      ],
+      "status": "prepared",
+      "apply_url": "https://jobs.lever.co/doctrine/6ec36f1e-471a-4cb0-bcc5-6f5d2e7540fd/apply"
+    },
     {
       "title": "Senior Machine Learning Researcher",
       "company": "Malt",
@@ -25,26 +44,6 @@
       "apply_url": "https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0/apply"
     },
     {
-      "title": "Machine Learning Applied Scientist - ADAS Online",
-      "company": "Tomtom",
-      "location": "Amsterdam, The Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/machine-learning-applied-scientist-adas-online-amsterdam-the-netherlands-298072",
-      "description": "We are building a high-performance ADAS Online team focused on advancing state-of-the-art machine learning and AI algorithms for scene understanding and environmental awareness.\n\nAs a machine learning applied scientist, you will contribute to the development and improvement of models within the in-vehicle spatial awareness stack. Work hands-on across data, experimentation, and evaluation pipelines, and grow your ability to tackle increasingly complex engineering challenges in a fast-moving team.\n\nThis spatial awareness stack will leverage modern transformer and end-to-end architectures to transform vehicle sensor data along with real-time 3D map data from the cloud into a 3D, semantically defined environment identifying all static and dynamic objects.  \n What You’ll Do \n\n Develop a solid understanding of the team's physical AI roadmap and contribute ideas that improve algorithms within your area of ownership;\n\n Implement and improve ML / vision transformer models for 3D awareness;\n\n Produce instance detections and segmentation masks, instance tracking, and occupancy modelling;\n\n Contribute to multi-modal fusion pipelines (camera, LiDAR, RADAR), building and validating components against defined requirements;\n\n Apply Transformer-based and representation learning techniques within established frameworks, building confidence in large-scale model development;\n\n Run experiments and benchmarks with guidance, producing clear results and contributing to the team's evaluation practices;\n\n Participate in translating research into production, learning what makes ML solutions reliable and scalable;\n\n Actively seek feedback from senior engineers and apply it to continuously improve the quality of your work.\n\n What You'll Need \n\n 3+ years of experience in machine learning, vision transformers, diffusion, or computer vision;\n\n Expertise in modern deep learning architectures;\n\n Hands-on experience with PyTorch (or equivalent frameworks);\n\n Understanding of what is needed to build and deploy large-scale ML models;\n\n Strong ownership and bias toward execution;\n\n Data-driven mindset with rigorous evaluation practices;\n\n Ability to operate effectively in fast-paced environments;\n\n Clear communication of technical trade-offs;\n\n High standards for code quality and reproducibility;\n\n Comfortable navigating ambiguity in complex technical domains.\n\n Nice to Have \n\n Experience in autonomous systems or robotics perception;\n\n Publications or patents in machine learning or perception;\n\n Experience with 3D data representations (meshes, point clouds, BEV, voxel grids).\n\n What we offer \n A competitive compensation package, of course.   \n Time and resources to grow and develop, including a personal development budget and paid leave for learning days, as well as paid access to e-learning resources such as O’Reilly and LinkedIn Learning.  \n Time to support life outside of work, with enhanced parental leave plus paid leave to care for loved ones and volunteer in local communities.   \n Work flexibility, where TomTom’ers, in agreement with their manager and team, use both the office and home to focus, collaborate, learn and socialize. It’s all about getting the best out of both worlds – we ask TomTom’ers to come to the office two days a week, and the remaining three are free to be worked in either location. \n Improve your home office with a setup budget and get extra support with a monthly allowance.  \n Enjoy options to work from your home country and abroad for a set number of days each year, to visit family and friends, or to simply explore the world we’re mapping.   \n Take the holidays you want with a competitive holiday plan, plus an extra day off to celebrate your birthday.  \n Join annual events like our Hackathon and DevDays to bring your ideas to life with talented teammates from around the world.  \n Become a part of our inclusive global culture and have the chance to collaborate with a diverse community – we have over 80 nationalities at TomTom!  \n Find ou",
-      "posted": "2026-12-10",
-      "source": "Arbeitnow",
-      "score": 42,
-      "matched": [
-        "evaluation",
-        "machine learning",
-        "deep learning",
-        "pytorch",
-        "transformers",
-        "research"
-      ],
-      "status": "prepared",
-      "apply_url": "https://jobs.eu.lever.co/tomtom/5904e41d-797d-482f-81a8-f4c09a86851f/apply"
-    },
-    {
       "title": "Machine Learning Engineer – Agentic Command & Control (All genders)",
       "company": "Skdse",
       "location": "Berlin; Munich, Bavaria",
@@ -61,6 +60,28 @@
       ],
       "status": "prepared",
       "apply_url": "https://job-boards.eu.greenhouse.io/skdse/jobs/5075793101"
+    },
+    {
+      "title": "Senior AI Engineer - H/F/X",
+      "company": "Veepee",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/veepee/senior-ai-engineer-paris-318736",
+      "description": "Pioneer of online flash sales since 2001 and key player in European e-commerce, Veepee collaborates with over 7,000 brands to offer highly discounted products available for a limited time. Operating across various sectors, including fashion, home, wine, travel or beauty... Veepee achieved a turnover of 3.3 billion euros incl. VAT in 2024 and employs 5,000 staff members across 10 countries. \n\n 🔭 Job Description \n\n Veepee is seeking a Senior AI Engineer to join its Core AI team and build the Generative AI solutions that power user experience (hyper-personalization, search), sales and operational efficiency (pricing mechanics, fraud detection, sales and media production, …).\n\n You will deliver end-to-end GenAI projects, from requirement qualification and solution design to production deployment and monitoring, working closely with product managers, developers, architects, data scientists and DevOps.\n\n We are looking for a seasoned software engineer who has moved into Generative AI: 6+ years building production-grade systems, and recent hands-on experience shipping LLM-based applications to production (LLM API integration, agents, RAG). We value strong engineering craft — architecture, code quality, testing, scalability — over a research or data science background.\n\n 🎯 TASKS \n 🧑‍💻 Build, scale and optimize AI systems \n\n Work with business stakeholders (product, marketing, operations, commerce, logistics) to turn business challenges into well-scoped GenAI solutions\n\n Design, build and run production-grade GenAI applications and services: LLM integrations, agents, RAG, tool calling\n\n Own engineering quality: architecture, APIs, testing, CI/CD, security, scalability\n\n Set up evaluation and monitoring of GenAI systems in production (quality, latency, cost)\n\n Fine-tune open-source LLMs when relevant, for cost and performance\n\n Partner with PMs, UX/UI designers and frontend/backend engineers to embed AI capabilities into Veepee's information system\n\n 📒 Mentorship, Advocacy & Continuous Learning \n\n Be a go-to expert on GenAI engineering for developers, product managers and business stakeholders\n\n Champion GenAI initiatives internally: present business cases and pilot results, drive adoption of proven solutions\n\n Keep up with the GenAI ecosystem (new models, frameworks, inference libraries, open-source tools) and evaluate what is worth adopting\n\n Mentor during cross-team hack days and help turn high-impact ideas into roadmap items\n\n Run GenAI workshops and trainings for tech and non-tech colleagues\n\n 👉 Must Have skills \n\n Software development: 6+ years in software engineering, with strong practices in code quality and collaboration\n\n Academic background: engineering degree or Master's in Computer Science\n\n Programming: strong Python (NumPy, Pandas, scikit-learn) and C#/.NET Core (backend services or microservices), Git, code reviews, containerization\n\n LLM specialization: hands-on with OpenAI GPT APIs (or competitors), Hugging Face Transformers or Meta's LLaMA models\n\n English and French, professional level\n\n 👉 Nice-to-Have skills \n\n Frontend: React or VueJS, to integrate AI features into user interfaces\n\n MLOps tooling: MLflow, Kubeflow or TFX for experiment tracking, model registry and serving\n\n ML background: experience with deep learning, NLP or model fine-tuning\n\n 🚀 Benefits \n\n Direct access to leadership initiatives: work closely with Veepee's top management on strategic AI programs and help steer the company's innovation roadmap\n\n Performance-based variable bonus: a competitive variable bonus tied to key milestones and measurable outcomes of your AI projects\n\n Solutions at massive scale: high-impact projects that shape the shopping experience of millions of Veepee members across Europe\n\n Flexible work model: hybrid setup with up to 2 days of remote work per week\n\n A thriving AI ecosystem: dedicated AI labs, collaboration with leading hyper-scalers, and direct exchanges with major players and startups\n\n ❓ WHO WE ARE \n Veepeeᵀᵉᶜʰ is ",
+      "posted": "2026-12-14",
+      "source": "Arbeitnow",
+      "score": 38,
+      "matched": [
+        "nlp",
+        "llm",
+        "evaluation",
+        "deep learning",
+        "transformers",
+        "hugging face",
+        "python",
+        "research"
+      ],
+      "status": "new",
+      "apply_url": "https://jobs.lever.co/veepee/b0b72975-cfd3-4e75-abd7-49f7e9e042fc/apply"
     },
     {
       "title": "Machine Learning Research Engineer – Visual Navigation",
