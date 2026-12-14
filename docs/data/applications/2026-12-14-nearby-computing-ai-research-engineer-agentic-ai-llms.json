@@ -1,0 +1,54 @@
+{
+  "job": {
+    "title": "AI Research Engineer (Agentic AI & LLMs)",
+    "company": "Nearby Computing",
+    "location": "Barcelona, Spain (hybrid)",
+    "deadline": "Open until filled",
+    "language": "en"
+  },
+  "fit": {
+    "score": 68,
+    "verdict": "apply",
+    "strengths": [
+      "Hands-on LLM work: hybrid extractive plus LLM summarization (ASYU 2024) and the LLM-powered Zorbalama platform",
+      "Evaluation focus: LLM-as-a-judge paper (HCI-E 2026) and PhD on automatic evaluation metrics, matching the safe and reliable agents part",
+      "Research output and project leadership (SmartLab, COST Actions) fit the Horizon Europe project work"
+    ],
+    "gaps": [
+      "No Docker, Kubernetes, CI/CD or REST API experience shown in the CV",
+      "No agent framework (LangGraph, AutoGen, CrewAI) or MCP experience shown",
+      "No 5G, 6G or edge networking background",
+      "Currently based in Türkiye, relocation needed"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am applying for the AI Research Engineer role on agentic AI and LLMs. What caught my attention is the part about making agent-driven orchestration safe and reliable. Evaluation is the thread through most of my research, and I would like to apply it to systems that take real actions.\n\nI am a PhD candidate in Computer Engineering at Mersin University. My thesis builds hybrid automatic evaluation metrics for text summarization. With Manuel Suarez-Roman I wrote a paper on LLM-as-a-judge evaluation of Turkish summaries, accepted at HCI-E 2026. I also built a hybrid pipeline that combines extractive methods with LLMs (ASYU 2024), and I co-founded Zorbalama, an LLM-powered platform for anonymous reporting of workplace mobbing. So I have built LLM systems end to end and spent a lot of time asking when their output can be trusted.\n\nI also know how research projects run. At Toros University I co-founded and managed SmartLab Technology Center, which filed 26 patent and utility model applications in 2023. I take part in three COST Actions, so working with partners across Europe and writing for shared deliverables is normal for me.\n\nTo be honest about gaps: I have not yet worked with Kubernetes, agent frameworks like LangGraph, or 5G networks. I learn tooling quickly, and I would rather bring a solid evaluation mindset and pick up the infrastructure on the job.\n\nI would be glad to talk about how I could help on your Horizon Europe projects.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "NLP researcher and PhD candidate working on LLM evaluation and trustworthy AI, with hands-on LLM system building and European research project experience.",
+  "answers": {
+    "why_this_role": "The role sits where I want to work: building LLM agents and checking that they behave safely before they act. My research is about evaluating LLM output, including LLM-as-a-judge methods, and I want to apply that to agents that orchestrate real networks.",
+    "why_this_organisation": "Nearby Computing works on applied problems inside European research projects with operators and universities. That mix of research and real deployment fits how I like to work, and I already collaborate with partners across Europe through COST Actions.",
+    "relevant_experience": "I built a hybrid summarization pipeline combining extractive methods with LLMs (ASYU 2024), co-founded the LLM-powered Zorbalama platform, and co-authored an LLM-as-a-judge evaluation paper accepted at HCI-E 2026. I also managed SmartLab Technology Center at Toros University.",
+    "research_interests": "LLM evaluation, trustworthy and explainable AI, hallucination and robustness. For agents, I am interested in how to evaluate decisions before execution and where a human should approve an action.",
+    "additional_information": "I am based in Türkiye and open to relocating to Barcelona. Two academic referees are available."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "email",
+    "email": "careers@nearbycomputing.com",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter",
+      "references"
+    ]
+  },
+  "email": {
+    "subject": "AI Research Engineer",
+    "body": "Dear Nearby Computing team,\n\nI would like to apply for the AI Research Engineer position on agentic AI and LLMs.\n\nI am a PhD candidate in Computer Engineering working on LLM evaluation and trustworthy AI. I have built LLM-based systems, including a hybrid summarization pipeline and an LLM-powered reporting platform, and I co-authored an LLM-as-a-judge paper accepted at HCI-E 2026. The work on safe and reliable agent orchestration is what drew me to this role.\n\nPlease find attached my CV, a short cover letter and the contact details of two referees. I am based in Türkiye and open to relocating to Barcelona.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-14-nearby-computing-ai-research-engineer-agentic-ai-llms",
+  "url": "https://freehire.me/jobs/ai-research-engineer-agentic-ai-llms-nearby-computing-zbuwcvry",
+  "created": "2026-12-14T18:05+00:00",
+  "model": "claude-chat",
+  "style_flags": [],
+  "status": "ready"
+}

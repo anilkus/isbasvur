@@ -1,0 +1,53 @@
+{
+  "job": {
+    "title": "AI Ethics & Evaluation Associate (R&D Projects)",
+    "company": "Eticas.ai",
+    "location": "Remote, EU (Spain preferred)",
+    "deadline": "Open until filled",
+    "language": "en"
+  },
+  "fit": {
+    "score": 62,
+    "verdict": "maybe",
+    "strengths": [
+      "Core research is AI evaluation: PhD on evaluation metrics and an LLM-as-a-judge paper (HCI-E 2026)",
+      "Work on human-centered evaluation of clinical AI (ELSA TrustworthyAI4Health 2026) and explainable AI for disinformation detection",
+      "Trustworthy AI training (CISPA-ELLIS Summer School 2025) and European research network experience through COST Actions"
+    ],
+    "gaps": [
+      "Posting requires being based in the EU with the right to work there; he is based in Türkiye",
+      "No direct EU AI Act, GDPR or socio-technical auditing work shown in the CV",
+      "No Horizon Europe project participation listed, only COST Actions"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am applying for the AI Ethics & Evaluation Associate role. Most of my research asks one question: how do we know an AI system can be trusted? Your role turns that question into audits and evaluation tools inside real projects, which is the kind of work I want to do next.\n\nI am a PhD candidate in Computer Engineering at Mersin University, building hybrid automatic evaluation metrics for text summarization. With Manuel Suarez-Roman I wrote a paper on LLM-as-a-judge evaluation, accepted at HCI-E 2026. This year I presented a flash talk and poster on human-centered evaluation metrics for clinical AI at the ELSA TrustworthyAI4Health workshop at EMBL Heidelberg. I have also worked on explainable AI for detecting disinformation in Turkish news.\n\nI am comfortable between technical and non-technical people. I have headed an academic department, managed SmartLab Technology Center at Toros University, and I take part in three COST Actions, including a working group on data management and privacy. I attended the CISPA-ELLIS Summer School on Trustworthy AI in 2025.\n\nTwo things I should be clear about. My knowledge of the EU AI Act and GDPR comes from study rather than audit work, and I am currently based in Türkiye. I am ready to relocate to Spain and would be glad to discuss how that could work.\n\nI have attached two work samples that show how I approach evaluation.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "PhD candidate in AI evaluation and trustworthy AI, with work on LLM-as-a-judge methods and human-centered evaluation of clinical AI.",
+  "answers": {
+    "why_this_role": "My research is about evaluating AI systems and asking when their output can be trusted. This role applies that to real R&D projects and connects it to legal and social requirements, which is the step I want to take from academic evaluation work.",
+    "why_this_organisation": "Eticas works on AI auditing in practice, across multi-partner research consortia. I want my evaluation work to shape how systems are built and checked, not only appear in papers.",
+    "relevant_experience": "PhD research on automatic evaluation metrics, an LLM-as-a-judge paper accepted at HCI-E 2026, a talk on human-centered evaluation metrics for clinical AI at EMBL Heidelberg (2026), and explainable AI work on Turkish disinformation detection.",
+    "research_interests": "AI evaluation and auditing, LLM-as-a-judge reliability, trustworthy and explainable AI, and evaluation of clinical AI systems with people in the loop.",
+    "additional_information": "Currently based in Türkiye and willing to relocate to Spain. Two academic referees are available on request."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "email",
+    "email": "careers@eticas.ai",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter",
+      "publications"
+    ]
+  },
+  "email": {
+    "subject": "Application: AI Ethics & Evaluation Associate (R&D Projects)",
+    "body": "Dear Eticas team,\n\nI would like to apply for the AI Ethics & Evaluation Associate role.\n\nI am a PhD candidate in Computer Engineering, and my research is on AI evaluation and trustworthy AI. I co-authored an LLM-as-a-judge evaluation paper accepted at HCI-E 2026, and this year I presented work on human-centered evaluation metrics for clinical AI at EMBL Heidelberg.\n\nAs requested, I have attached two work samples, together with my CV and a cover letter. I am currently based in Türkiye and ready to relocate to Spain.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-14-eticas-ai-ai-ethics-evaluation-associate-r-d-projects",
+  "url": "https://www.eticas.ai/careers/eticas-ai-open-position-communications-manager-2026-6xyel",
+  "created": "2026-12-14T18:05+00:00",
+  "model": "claude-chat",
+  "style_flags": [],
+  "status": "ready"
+}
