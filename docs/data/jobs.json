@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-14T22:35+00:00",
-  "count": 5,
+  "updated": "2026-12-16T01:08+00:00",
+  "count": 3,
   "errors": [],
   "jobs": [
+    {
+      "title": "Research Scientist",
+      "company": "Lilt Corporate",
+      "location": "Remote (remote)",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-corporate/remote-research-scientist-120472",
+      "description": "About LILT \n AI is changing how the world communicates — and LILT is leading that transformation. \n We're on a mission to make the world's information accessible to everyone , regardless of the language they speak. We use cutting-edge AI, machine translation, and human-in-the-loop expertise to translate content faster, more accurately, and more cost-effectively without compromising on brand, voice, or quality.\n At LILT, we empower our teammates with leading tools, global collaboration, and growth opportunities to do their best work. Our company virtues— Work together, win together; Find a way or make one; Dance in the customer's shoes; Quicker than they expect; Quality is Job 1 —guide everything we do. We are trusted by Intel Corporation , Canva , the United States Department of Defense , the United States Air Force , ASICS , and hundreds of global Enterprises. Backed by Sequoia, Intel Capital, and Redpoint, we’re building a category-defining company in a $50B+ global translation market being redefined by AI.\n\n The Research Team at LILT \n The Research team at LILT is responsible for the scientific backbone of two separate product lines: Applied AI and Translation. \n\n In Applied AI, the Research team owns the development of cutting-edge multilingual AI benchmarks that are challenging to solve for the latest frontier models, collaborating closely with local subject matter experts and linguists to create high quality data, tasks, rubrics, and graders.\n The mission of LILT’s Translation Research team is to conceive of, design, build, maintain and improve state-of-the-art AI technology that multiplies the efficiency and output quality of LILT’s professional linguists and platform users through best-in-class adapted language models and agentic workflows.\n\n What You’ll Do \n As Research Scientist at LILT you will work with a highly qualified team at the forefront of AI Research, leveraging both open- and closed-weights LLMs. We perform research on many specialized AI applications like Machine Translation, Automatic Speech Recognition, Optical Character Recognition, Agentic Systems, AI Benchmarking, Supervised Training and Reinforcement Learning, inter alia.\n\n Key Responsibilities: \n Open-ended Research: Own or collaborate on the entire life-cycle of long-term research projects, from idea, over implementation, experimentation, publication, to production deployment and maintenance.\n\n Eval Architecture & Benchmarking: Design and implement automated and human-in-the-loop evaluation frameworks to measure model performance across multiple modalities (text, code, image, etc.).\n\n Model Training: Train, fine-tune or apply RLHF techniques on LLMs for optimal performance on specific use cases\n\n Engineering: Collaborate with the ML Engineering team to productize Research ideas efficiently\n\n Annotator training: Collaborate with the Production team and human subject matter experts to define workflows and supervise expert-driven generation of new benchmarks and training data to further the state of the art in AI\n\n Drive thought leadership through scientific publications, technical reports, and blog posts, and provide scientific guidance in cross-functional projects and customer communications.\n\n Skills and Experience: \n PhD, Master’s or equivalent in Computer Science, Machine Learning, Computational Linguistics or related field, or equivalent industry experience.\n\n 3+ years of experience as Researcher or Applied AI Engineer\n\n Deep Technical Proficiency: Expert-level Python skills and hands-on experience with modern AI frameworks (PyTorch, Transformers, LangChain/LlamaIndex, Claude Code).\n\n Domain Expertise: Deep understanding of Deep Learning, AI, RAG architectures, and agentic workflows. Experience with RLHF/RLAIF environments and the mechanics of preference signaling/reward modeling.\n\n One or more scientific publication submission(s) for conferences, journals, or public repositories.\n\n Experience in leveraging AI agents for automating workflows, a",
+      "posted": "2026-12-15",
+      "source": "Arbeitnow",
+      "score": 59,
+      "matched": [
+        "evaluation",
+        "multilingual",
+        "machine learning",
+        "deep learning",
+        "pytorch",
+        "transformers",
+        "python",
+        "research"
+      ],
+      "status": "prepared",
+      "apply_url": "https://jobs.ashbyhq.com/lilt-corporate/6641ce07-3f79-4179-885f-f17446203281/application"
+    },
     {
       "title": "Confirmed Machine Learning Engineer (Productivity)",
       "company": "Doctrine",
@@ -21,45 +43,6 @@
       ],
       "status": "prepared",
       "apply_url": "https://jobs.lever.co/doctrine/6ec36f1e-471a-4cb0-bcc5-6f5d2e7540fd/apply"
-    },
-    {
-      "title": "Senior Machine Learning Researcher",
-      "company": "Malt",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/malt/senior-machine-learning-researcher-paris-323831",
-      "description": "🪐 Discover our galaxy \n\n Join the Future of Work ! Malt is Europe's leading freelance marketplace, connecting over 1,000,000 talented freelancers with 100,000+ companies. Founded in 2013, we're transforming how work gets done through our tech-powered, human-centered platform. What makes us different: \n\n - A diverse team of 600 Malters across 6 European countries \n - A culture that champions equality (50% of our Comex are women) and inclusive growth \n - Backed by top investors including ISAI, Serena Capital, Eurazeo Growth, Goldman Sachs, and BPI \n - A mission to give everyone the freedom to work differently \n\n Ready to help shape the future of work? Your next chapter starts here! 🪐 \n Explore your future career 🔭 \n\n Join our core Research team within Malt's Data organization, reporting directly to Marc Palyart, Director of Machine Learning. You will work alongside dedicated ML and Data Science researchers at the intersection of scientific innovation and two-sided marketplace dynamics. \n\n Your mission is to tackle Malt's hardest AI challenges—spanning Large Language Models (LLMs), NLP, semantic search, recommender systems and much more—to build a lasting technological advantage that competitors cannot easily replicate. \n\n Operating with high autonomy, you will bridge state-of-the-art science and business impact, partnering with Product and Engineering tribes to enable bold research prototypes into real features used by hundreds of thousands of freelancers and clients. \n\n Key responsibilities ✨ \n\n Shape and drive an ambitious applied research roadmap aligned with Malt's product strategy, two-sided marketplace mechanics, and highest-leverage business priorities. \n\n Explore, adapt, and pioneer state-of-the-art machine learning methodologies in NLP (including LLMs), search, and recommender systems, focusing pragmatically on approaches that deliver measurable value. \n\n Architect and build end-to-end research prototypes, collaborating hand-in-hand with Machine Learning Engineers and Product Managers to transition validated breakthroughs into scalable production features. \n\n Design and execute rigorous evaluation frameworks and offline benchmarks \n\n Elevate and scale Malt's AI craft by mentoring colleagues, providing in-depth technical guidance and reviews, leading internal knowledge-sharing sessions, and contributing to hiring top talent. \n\n Grow and represent Malt's external scientific reputation by publishing original research, speaking at international conferences, and fostering academic partnerships. \n\n About you 🧑‍🚀 \n\n Applied Research Experience: 5+ years of hands-on experience in machine learning and applied scientific research (including PhD research and industry experience), with a proven ability to frame ambiguous problems autonomously and ship impactful solutions. \n\n Educational Background: Ideally educated to a high level (Master's or PhD) in Machine Learning, Computer Science, Applied Mathematics, or a related quantitative discipline, with a track record of reading, adapting, and leading scientific work. \n\n Core ML & Technical Mastery: Deep expertise in Natural Language Processing (including LLMs), search, and recommender systems, paired with strong programming proficiency in Python, modern ML/DL frameworks (such as PyTorch), and SQL on cloud data warehouses (such as BigQuery). \n\n Impact & Marketplace Mindset: Strong product and business judgment—knowing when to move fast and be pragmatic to validate ideas quickly, and when to dive profoundly into complex, high-impact topics where deep scientific rigor builds a real technological edge. \n\n Communication & Leadership: Full professional proficiency in English. Ability to distill complex AI concepts clearly to both technical peers and non-technical leaders, influence roadmaps, and mentor teammates. \n\n How to join the mission? 🚀 \n\n First call with Luke our Tech Talent Acquisition Manager, to better understand your background, aspirations and explore a few technical topics (45 ",
-      "posted": "2026-12-12",
-      "source": "Arbeitnow",
-      "score": 46,
-      "matched": [
-        "nlp",
-        "natural language processing",
-        "evaluation",
-        "machine learning",
-        "pytorch",
-        "python",
-        "research"
-      ],
-      "status": "prepared",
-      "apply_url": "https://jobs.lever.co/malt/0fbb04fd-2896-4228-b723-dc4b251540d0/apply"
-    },
-    {
-      "title": "Machine Learning Engineer – Agentic Command & Control (All genders)",
-      "company": "Skdse",
-      "location": "Berlin; Munich, Bavaria",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/machine-learning-engineer-agentic-command-control-all-genders-berlin-munich-bavaria-227323",
-      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span style=\"font-family: helvetica, arial, sans-serif;\">WHY JOIN US</span></strong></span></p>\n<ul>\n<li style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\"><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">The software and systems you work on directly protect personnel and defend European and national sovereignty.</span></li>\n<li style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\"><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">You will work alongside industry-leading minds on autonomous systems, advanced propulsion, and secure cyber platforms.</span></li>\n<li style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\"><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We foster a fast-paced, collaborative environment where bold ideas are supported by serious R&amp;D backing.</span></li>\n</ul></div><p><strong>ABOUT THE TEAM</strong></p>\n<p>Our <strong>Agentic Command &amp; Control Team</strong> engineers next-generation multi-agent autonomous platforms designed to direct joint tactical operations within highly contested operational theaters. Positioned at the intersection of advanced machine learning, scalable distributed architectures, and mission-critical software development, we focus on delivering resilient, field-tested decision engines that drastically shorten target engagement timelines while ensuring decisive tactical superiority.</p>\n<p><strong>YOUR MISSION</strong></p>\n<p>In the role of <strong>Senior Machine Learning Engineer – Agentic Command &amp; Control</strong>, you will design, train, and field resilient decision systems that drive Stark’s advanced multi-domain platforms. You will integrate cutting-edge multi-agent technologies—combining targeted language frameworks, rule-based tactical engines, and MARL models— and deploy them across ruggedized tactical compute and distributed operational hardware. By enabling uncrewed assets to interpret tactical directives independently, reconfigure during electronic signal disruption, and orchestrate joint tactical operations, your work accelerates target engagement timelines while maintaining absolute deterministic safety and governance constraints.</p>\n<p><strong>WHAT YOU WILL DO AT STARK</strong></p>\n<ul>\n<li>Architecting and training hybrid decision-making networks that integrate multi-agent reinforcement learning (MARL) with domain-tailored language frameworks to enable real-time target engagement pairing, tactical course-of-action generation, and autonomous platform orchestration.</li>\n<li>Building end-to-end mission-critical autonomous decision pipelines that seamlessly convert operator directives into deterministic tactical tasking and field-validated mission execution.</li>\n<li>Deploying low-latency model inference across distributed tactical C2 architectures, including robust serving infrastructure, real-time drift monitoring, and continuous telemetry pipelines engineered for heavily contested RF and DDIL operational environments.</li>\n<li>Developing scalable tactical simulat",
-      "posted": "2026-12-12",
-      "source": "Arbeitnow",
-      "score": 41,
-      "matched": [
-        "machine learning",
-        "deep learning",
-        "pytorch",
-        "python"
-      ],
-      "status": "prepared",
-      "apply_url": "https://job-boards.eu.greenhouse.io/skdse/jobs/5075793101"
     },
     {
       "title": "Senior AI Engineer - H/F/X",
@@ -82,26 +65,6 @@
       ],
       "status": "new",
       "apply_url": "https://jobs.lever.co/veepee/b0b72975-cfd3-4e75-abd7-49f7e9e042fc/apply"
-    },
-    {
-      "title": "Machine Learning Research Engineer – Visual Navigation",
-      "company": "Harmattan Ai",
-      "location": "Lausanne",
-      "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/machine-learning-research-engineer-visual-navigation-lausanne-86040",
-      "description": "About Us \n Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver mission-critical systems to allied forces.\n Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges. We operate in a demanding environment where rigor, ownership, and execution are expected.\n\n As an ML Research Engineer in the Visual Navigation team , you will join us at an early stage to heavily influence our technical direction. Operating out of Paris, Lausanne or Zurich, you will focus on developing Machine Learning models to enable our drones to navigate on the battlefield, with responsibilities ranging from data curation and model architecture definition to onboard inference on our drones.\n Responsibilities \n DL Algorithm Development: Design deep learning models to analyze a drone's environment in multiple modalities and enable its localization through time and space.\n\n Edge AI Optimization: Embed models on heterogeneous platforms with limited shared compute. Optimize trade-offs between model speed and accuracy to minimize pipeline latency.\n\n Cross-Team Collaboration: Partner with the VIO, Navigation, and Embedded Software teams to build a robust, real-time localization pipeline, communicating trade-offs clearly to stakeholders.\n\n Research & Innovation : Stay at the absolute forefront of scientific trends in Deep Learning to introduce cutting-edge methodologies to the team.\n\n Pipeline Management & MLOps : Build, heavily modify, and manage training, evaluation, and MLOps pipelines while ensuring reproducibility, robust logging, and version control.\n\n Validation & Field Testing: Actively participate in real-world flight tests. Analyze in-field failures to continuously iterate and improve deployed models.\n\n Candidate Requirements \n Educational Background: Strong academic record with a STEM degree (e.g., Computer Science, Machine Learning, Robotics, Mathematics).\n\n Deep Learning & Computer Vision Expertise: Proven track record of researching and productizing Deep Learning models for Computer Vision in the industry (Drones, Robotics, Autonomous Vehicles, etc.) \n\n Technical Competence: Proficiency in Python and DL frameworks (PyTorch/Lightning). Experience with MLOps and edge deployment optimization.\n\n Professional Attributes: \n Highly structured, analytical, and research-oriented.\n\n Excellent communicator able to translate complex algorithmic benchmarking to downstream users and stakeholders.\n\n Thrives in a fast-paced environment with a hands-on, “no-task-is-too-small” mentality.\n\n Commitment: 100% dedication to Harmattan AI’s mission, vision, and growth plans, ready to go the extra mile for operational excellence.\n\n We look forward to hearing how you can help shape the future of autonomous defense systems at Harmattan AI.\n Find more English Speaking Jobs in Switzerland on Arbeitnow",
-      "posted": "2026-12-08",
-      "source": "Arbeitnow",
-      "score": 36,
-      "matched": [
-        "evaluation",
-        "machine learning",
-        "deep learning",
-        "pytorch",
-        "python",
-        "research"
-      ],
-      "status": "new",
-      "apply_url": "https://jobs.ashbyhq.com/harmattan-ai/87b1afe9-d23e-47e8-bab4-91ed61152276/application"
     }
   ]
 }

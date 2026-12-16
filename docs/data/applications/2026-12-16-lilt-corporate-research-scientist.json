@@ -1,0 +1,51 @@
+{
+  "job": {
+    "title": "Research Scientist",
+    "company": "Lilt Corporate",
+    "location": "Remote",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 85,
+    "verdict": "apply",
+    "strengths": [
+      "Experience designing human-in-the-loop evaluation frameworks for NLP models",
+      "Publications on trustworthy AI and evaluation metrics",
+      "Hands-on work with LLMs and multilingual summarization"
+    ],
+    "gaps": [
+      "No explicit experience with RLHF or LangChain/LlamaIndex"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last five years developing and evaluating NLP systems for Turkish and medical texts. In my PhD work I created hybrid automatic evaluation metrics that combine extractive methods with large language models, a concrete example of building human-in-the-loop benchmarks. At Toros University I led a department and co-founded a technology centre where we built AI-driven tools, including a LLM-powered platform for anonymous workplace reporting. My recent publications on trustworthy AI and model evaluation were presented at ELSA Workshop TrustworthyAI4Health and CISPA Trustworthy AI Summer School, showing my ability to produce scientific output and share findings.\n\nI have strong Python skills and extensive experience with PyTorch and Transformer models from my research on summarization and disinformation detection. I have also coordinated international academic projects and managed data-annotation workflows with subject-matter experts, matching LILT's need for annotator training and benchmark creation.\n\nI look forward to bringing my research background, practical AI engineering, and collaborative mindset to LILT's Applied AI and Translation teams. Thank you for considering my application.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I design human-in-the-loop evaluation frameworks for multilingual NLP, have published on trustworthy AI, and built LLM-based tools in academia and startups.",
+  "answers": {
+    "why_this_role": "The role combines open research, benchmark design, and LLM fine-tuning, all areas I have worked on in my PhD and at SmartLab Technology Center.",
+    "why_this_organisation": "LILT's focus on making information accessible through AI matches my work on trustworthy multilingual systems and real-world AI deployment.",
+    "relevant_experience": "I created hybrid evaluation metrics for Turkish summarization, led a department that built AI products, and published on human-centered AI evaluation at international venues.",
+    "research_interests": "My interests lie in trustworthy AI, multilingual evaluation, and integrating LLMs with domain-specific data to improve translation and summarization quality.",
+    "additional_information": "I have coordinated Erasmus and other international projects, giving me experience collaborating across cultures and institutions."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Research Scientist",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Research Scientist position at Lilt Corporate. I look forward to the possibility of contributing to your team.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-16-lilt-corporate-research-scientist",
+  "url": "https://www.arbeitnow.com/jobs/companies/lilt-corporate/remote-research-scientist-120472",
+  "apply_url": "https://jobs.ashbyhq.com/lilt-corporate/6641ce07-3f79-4179-885f-f17446203281/application",
+  "created": "2026-12-16T01:08+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
