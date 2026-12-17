@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Senior Machine Learning Engineer",
+    "company": "Finom",
+    "location": "",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 70,
+    "verdict": "apply",
+    "strengths": [
+      "Hands-on production ML for trustworthy AI",
+      "End-to-end model lifecycle experience",
+      "Leadership in academic AI projects"
+    ],
+    "gaps": [
+      "Specific experience in financial fraud detection and credit scoring",
+      "Direct work with banking APIs"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and PhD candidate with a focus on trustworthy AI and real-world NLP systems. At Toros University I led a department while managing the SmartLab Technology Center, where I built and deployed AI services that evaluated clinical models and detected disinformation. Those projects required full-stack model development, continuous monitoring and clear impact on users, similar to Finom's DRS product.\n\nMy recent research on hybrid evaluation metrics for Turkish summarisation combines extractive methods with large language models, and I presented this work at the ELSA Trustworthy AI workshop. The experience taught me how to design metrics that keep models honest in production, a skill directly relevant to maintaining model integrity for financial crime prevention.\n\nBeyond research, I have coordinated international academic activities and Erasmus programs, which sharpened my ability to work across borders and cultures, useful for Finom's expansion across EU markets. I am comfortable taking ownership of a product from development through deployment and monitoring.\n\nI look forward to bringing my AI expertise and practical engineering mindset to Finom's mission of simplifying financial management for entrepreneurs.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop trustworthy AI systems from research to production. At SmartLab I built end-to-end models for clinical evaluation and disinformation detection, handling deployment, monitoring and continuous improvement. I am ready to own Finom's DRS pipeline and keep its decisions reliable in live traffic.",
+  "answers": {
+    "why_this_role": "The role offers full-stack ML ownership, which matches my experience building, deploying and monitoring trustworthy AI models for clinical and media applications. I enjoy ensuring models stay honest in production, exactly what Finom needs for its DRS product.",
+    "why_this_organisation": "Finom's focus on AI-enabled accounting and its European reach align with my background in cross-border academic projects and my interest in applying AI to real-world problems that affect many users.",
+    "relevant_experience": "I led the SmartLab Technology Center, developing AI services that evaluated clinical models and detected disinformation. I also co-founded a startup using LLMs for workplace reporting, handling the full model lifecycle from research to deployment.",
+    "research_interests": "My research centers on explainable, trustworthy AI and hybrid evaluation metrics that combine traditional methods with large language models, especially for Turkish text and medical domains.",
+    "additional_information": "I have coordinated international academic activities, managed Erasmus exchanges, and hold patents in AI-driven smart devices, demonstrating both technical depth and leadership."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Senior Machine Learning Engineer",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Senior Machine Learning Engineer position. I look forward to discussing how my experience with trustworthy AI and end-to-end model deployment can benefit Finom.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-17-finom-senior-machine-learning-engineer",
+  "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-machine-learning-engineer-220832",
+  "apply_url": "https://job-boards.eu.greenhouse.io/finom/jobs/5078979101",
+  "created": "2026-12-17T11:41+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

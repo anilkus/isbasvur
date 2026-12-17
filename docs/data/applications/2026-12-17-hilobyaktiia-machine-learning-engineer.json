@@ -1,0 +1,51 @@
+{
+  "job": {
+    "title": "Machine Learning Engineer",
+    "company": "Hilobyaktiia",
+    "location": "Germany (remote)",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": "85",
+    "verdict": "apply",
+    "strengths": [
+      "PhD work on trustworthy AI and medical NLP",
+      "Experience building end-to-end ML pipelines and signal-processing projects",
+      "Leadership in academic labs and startup gives strong software engineering practice"
+    ],
+    "gaps": [
+      "No explicit industry experience with biomedical time-series data"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and PhD candidate whose research focuses on trustworthy AI for medical applications. In my MSc project I built an automatic summarisation system for health-related papers using deep learning, and my current PhD work extends this to hybrid evaluation metrics for Turkish text summarisation. Both projects required designing reproducible pipelines, extensive data cleaning, model training, and rigorous testing, skills that match the core responsibilities at Hilo.\n\nAt Toros University I led the SmartLab Technology Center, where I coordinated interdisciplinary teams to develop AI prototypes, wrote production-ready code, and documented the entire development process. As head of the Computer Technologies Department I introduced unit testing and version control standards that improved code reliability across the faculty.\n\nMy publications on explainable AI for clinical systems and participation in COST projects on AI-driven health analytics give me a strong background in biomedical signal processing and statistical modelling. I have hands-on experience with Python, PyTorch and scikit-learn, and I routinely translate research findings into deployable software.\n\nI look forward to bringing my blend of research rigor and practical engineering to Hilo's Algorithm Team and help deliver robust, non-invasive blood-pressure monitoring solutions.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "PhD researcher in trustworthy medical AI with hands-on experience building reproducible ML pipelines, leading interdisciplinary labs, and publishing on AI for clinical use. Ready to apply strong Python and signal-processing skills to Hilo's cardiovascular monitoring algorithms.",
+  "answers": {
+    "why_this_role": "I enjoy turning research into reliable products. This role lets me apply my experience designing end-to-end ML pipelines and signal-processing methods for health data, while working on a device that can save lives.",
+    "why_this_organisation": "Hilo's focus on cuffless blood-pressure monitoring matches my work on AI for medical texts and explainable models. The remote-first, impact-driven culture fits my collaborative, outcome-oriented approach.",
+    "relevant_experience": "My PhD project builds hybrid evaluation metrics for medical summarisation, requiring data pipelines, statistical analysis, and reproducible code. Leading SmartLab, I delivered AI prototypes from research to deployment, using Python, PyTorch and rigorous testing.",
+    "research_interests": "I investigate trustworthy AI for clinical applications, especially how explainable models can improve decision-making in health monitoring. I aim to extend this to real-time physiological signal analysis.",
+    "additional_information": "I have presented work at the ELSA Trustworthy AI for Health workshop and participated in COST projects on AI for medical imaging, giving me exposure to interdisciplinary teams and regulatory considerations."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Machine Learning Engineer",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Machine Learning Engineer position. I look forward to discussing how my background in medical AI and pipeline development can contribute to Hilo.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-17-hilobyaktiia-machine-learning-engineer",
+  "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-germany-122102",
+  "apply_url": "https://apply.workable.com/hilobyaktiia/j/07F4673182/",
+  "created": "2026-12-17T11:40+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

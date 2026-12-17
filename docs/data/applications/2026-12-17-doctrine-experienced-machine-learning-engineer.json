@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Experienced Machine Learning Engineer",
+    "company": "Doctrine",
+    "location": "Paris, France (remote option)",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 70,
+    "verdict": "maybe",
+    "strengths": [
+      "NLP research and applications",
+      "Python development and algorithm design",
+      "Experience with LLMs and bringing research to production"
+    ],
+    "gaps": [
+      "Fluent Dutch language",
+      "Explicit experience with Elasticsearch"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer with a strong focus on natural language processing and trustworthy AI. In my PhD work I develop hybrid evaluation metrics for Turkish text summarisation, combining extractive methods with large language models. This experience gave me deep practical knowledge of building, testing and deploying NLP pipelines.\n\nAt Toros University I led the Computer Technologies Department and co-founded a technology centre where I managed projects that turned research prototypes into usable software. I have built end-to-end AI systems, from data preparation to model serving, and I regularly use Python for algorithm design and experimentation.\n\nMy recent publications on explainable AI for clinical systems and on LLM-based evaluation show that I keep up with the latest advances and can translate them into concrete tools. I am comfortable working in interdisciplinary teams and I enjoy sharing best practices to improve overall engineering quality.\n\nI look forward to applying my NLP and LLM background to legal documents, learn the specifics of Dutch law, and help Doctrine deliver reliable AI assistance to lawyers.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I build NLP systems that combine classic methods with LLMs, turn research into production, and lead technical teams. Ready to apply this expertise to legal AI at Doctrine.",
+  "answers": {
+    "why_this_role": "The role matches my experience in building and deploying NLP models and my interest in moving research into production. I enjoy creating pipelines that serve real users, which matches the job's focus on legal document processing.",
+    "why_this_organisation": "Doctrine's goal of augmenting legal work with AI resonates with my work on trustworthy AI for clinical applications. I appreciate the emphasis on learning and iterative development.",
+    "relevant_experience": "I developed hybrid summarisation metrics using LLMs for Turkish texts during my PhD, and I led AI projects at SmartLab Technology Center that moved prototypes to production. I also mentor Kaggle participants, reinforcing my practical ML skills.",
+    "research_interests": "My research explores explainable and trustworthy AI, especially in language models applied to specialized domains like medicine. I aim to extend this to legal texts, ensuring models are transparent and reliable.",
+    "additional_information": "I have solid Python skills, experience with algorithm design, and a record of publishing on AI evaluation. I am fluent in English and have basic knowledge of German; I am motivated to learn Dutch quickly."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Experienced Machine Learning Engineer",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Experienced Machine Learning Engineer position. I look forward to discussing how my NLP and AI background can contribute to Doctrine.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-17-doctrine-experienced-machine-learning-engineer",
+  "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/experienced-machine-learning-engineer-netherlands-dutch-speaking-paris-349457",
+  "apply_url": "https://jobs.lever.co/doctrine/e48968d0-b736-4d2c-8f51-bdfa831bcfa6/apply",
+  "created": "2026-12-17T11:41+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
