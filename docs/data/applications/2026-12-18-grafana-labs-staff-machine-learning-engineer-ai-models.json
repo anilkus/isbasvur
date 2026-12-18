@@ -1,0 +1,50 @@
+{
+  "job": {
+    "title": "Staff Machine Learning Engineer - AI Models",
+    "company": "Grafana Labs",
+    "location": "Germany (Remote)",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 70,
+    "verdict": "apply",
+    "strengths": [
+      "Hands-on model training and fine-tuning in NLP projects",
+      "Experience building AI pipelines and synthetic data for evaluation"
+    ],
+    "gaps": [
+      "No direct experience with observability data or Grafana-specific tooling"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer with a PhD focus on natural language processing and trustworthy AI. In my recent work I trained and fine-tuned large language models for Turkish text summarisation and for evaluating clinical AI systems, designing data pipelines that generate synthetic evaluation sets and using model failures to improve metrics. This mirrors the need at Grafana to build specialised models and curate training data for observability tasks.\n\nAt Toros University I led the SmartLab Technology Center, where I managed cross-functional projects that combined AI research with product-ready prototypes, including a utility-model for smart refrigerators that uses AI to detect food spoilage. The project required end-to-end development from data collection to deployment, similar to the full-stack AI workflow you describe.\n\nI have coordinated international research networks such as COST projects on AI-driven medical imaging and AI for insect monitoring, giving me experience collaborating across teams and cultures. I am comfortable working autonomously, iterating quickly, and delivering reproducible results.\n\nI look forward to bringing my research-driven engineering mindset to Grafana's AI team.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop and fine-tune NLP models, build data pipelines for synthetic evaluation, and lead AI-focused projects from research to deployment, ready to apply this expertise to Grafana's observability AI.",
+  "answers": {
+    "why_this_role": "The role combines model training, data pipeline creation, and rapid experimentation, all areas I have practiced in my PhD and SmartLab projects.",
+    "why_this_organisation": "Grafana's open-source culture and focus on turning AI experiments into usable products align with my experience delivering research-driven solutions that reach real users.",
+    "relevant_experience": "I fine-tuned LLMs for Turkish summarisation, built synthetic evaluation datasets, and led AI projects that moved from prototype to utility-model patents, showing end-to-end competence.",
+    "research_interests": "My research centres on trustworthy AI, explainable NLP, and medical AI, aiming to create models that are both accurate and transparent for critical applications.",
+    "additional_information": "I have coordinated international COST research networks and mentored diverse student groups, demonstrating strong collaboration and leadership skills."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Staff Machine Learning Engineer - AI Models",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Staff Machine Learning Engineer - AI Models position. I look forward to discussing how my experience with model fine-tuning and AI pipelines can contribute to Grafana.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-18-grafana-labs-staff-machine-learning-engineer-ai-models",
+  "url": "https://www.arbeitnow.com/jobs/companies/grafanalabs/staff-machine-learning-engineer-ai-models-grafana-ai-ml-germany-remote-350041",
+  "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004",
+  "created": "2026-12-18T11:17+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

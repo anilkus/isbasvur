@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-17T11:40+00:00",
-  "count": 4,
+  "updated": "2026-12-18T11:17+00:00",
+  "count": 8,
   "errors": [],
   "jobs": [
+    {
+      "title": "Machine Learning Engineer (m/f/d)",
+      "company": "Hilobyaktiia",
+      "location": "Switzerland (remote)",
+      "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
+      "description": "About Hilo by Aktiia \n High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of their health.\n We're a venture-backed scale-up with $96M raised from investors in Europe and the US. Rooted in 18 years of research at the Swiss Center for Electronics and Microtechnology (CSEM), our device is the world's only medically accurate, cuffless, continuous blood pressure monitor for daily use, clinically validated and CE Marked as a Class IIa medical device, now available in 12 countries. In July 2026, we launched in the US.\n We're a remote-first company headquartered in Neuchâtel, Switzerland, united by our passion for impact and innovation. Applicants must already hold a valid visa or work permit for their country of residence, as Hilo is not able to provide visa sponsorship. \n\n Role overview \n We are looking for a Machine Learning Engineer to join the Algorithm Team at Hilo and contribute to the development of next-generation algorithms for continuous, non-invasive cardiovascular monitoring.\n The successful candidate will work at the intersection of machine learning, biomedical signal processing, and statistical modelling. The role involves designing scalable data processing and machine learning pipelines, supporting on the advancement of robust algorithms, and translating scientific research into reliable solutions for real-world healthcare applications.\n We are looking for someone with strong scientific curiosity, analytical thinking, and software development skills who is comfortable working with complex physiological data and solving challenging engineering problems.\n\n Core responsibilities \n Design, implement, and maintain end-to-end data processing and machine learning pipelines.\n Translate scientific research and experimental findings into reliable, maintainable, and production-ready solutions.\n Own the testing, deployment, and monitoring of algorithms in production environments.\n Design, develop, train, optimise, and validate machine learning and statistical models for biomedical and physiological applications.\n Develop signal processing, feature extraction, and signal quality assessment methods for physiological time-series data.\n Investigate new scientific and algorithmic approaches to improve model accuracy, robustness, reliability, and generalisation across diverse populations.\n Perform exploratory data analysis, statistical analysis, and systematic evaluation of algorithm performance.\n Ensure code quality, computational efficiency, reproducibility, testing, and technical documentation.\n Collaborate with algorithm engineers, software engineers, data engineers, and clinical scientists.\n Requirements \n Required Skills and Qualifications \n A completed Master's degree or PhD in a quantitative discipline (e.g. machine learning, statistics, mathematics, computer science, engineering, physics, biomedical engineering).\n At least 3 years work experience post-doctorate or at least 5 years post-master's degree in a relevant position, preferably in industry.\n Advanced Python for scientific computing, data processing, visualisation, and machine learning, with strong software engineering practice: modular architecture, object-oriented programming, Git, unit and integration testing, technical documentation.\n Strong knowledge of machine learning, deep learning, signal processing, and time-series analysis, with hands-on experience in libraries such as PyTorch, TensorFlow, scikit-learn, XGBoost.\n Experience designing, developing, and maintaining reproducible, scalable data processing and machine learning pipelines.\n Statistical modelling and inference (quantifying uncertainty, accounting for variability, engineering features, interpreting experimental results), and the ability to formulate scientific and engineering challenges as mathematical problems with robust computational solut",
+      "posted": "2026-12-18",
+      "source": "Arbeitnow",
+      "score": 55,
+      "matched": [
+        "evaluation",
+        "machine learning",
+        "deep learning",
+        "pytorch",
+        "python",
+        "research",
+        "robustness"
+      ],
+      "status": "prepared",
+      "apply_url": "https://apply.workable.com/hilobyaktiia/j/07F4673182/"
+    },
     {
       "title": "Machine Learning Engineer (m/f/d)",
       "company": "Hilobyaktiia",
@@ -66,6 +87,25 @@
       "apply_url": "https://jobs.lever.co/doctrine/e48968d0-b736-4d2c-8f51-bdfa831bcfa6/apply"
     },
     {
+      "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",
+      "company": "grafanalabs",
+      "location": "",
+      "url": "https://www.arbeitnow.com/jobs/companies/grafanalabs/staff-machine-learning-engineer-ai-models-grafana-ai-ml-germany-remote-350041",
+      "description": "<div class=\"content-intro\"><p>Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at <u><span><a href=\"http://grafana.com\" target=\"_blank\">grafana.com</a></span></u> and follow us on <u><span><a href=\"https://www.linkedin.com/company/grafana-labs/\" target=\"_blank\">LinkedIn</a></span></u> and <u><span><a href=\"https://twitter.com/grafana\" target=\"_blank\">X</a></span></u><u>.</u></p>\n<p>We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do.</p>\n<p>You may not meet every requirement, and that’s okay. If this role excites you, we’d love you to raise your hand for what could be a truly career-defining opportunity.</p></div><p><strong>This is a remote opportunity and we would be interested in applicants from Germany.&nbsp;</strong></p>\n<h2>Staff Machine Learning Engineer - AI Models&nbsp;</h2>\n<p><strong>The Opportunity:&nbsp;</strong></p>\n<p>At Grafana, we build observability tools that help users understand, respond to, and improve their systems – regardless of scale, complexity, or tech stack. The Grafana AI team plays a key role in this mission. We’re building specialized models, including Grafana O11y Qwen and Gavel, to help agents work with observability data and help teams evaluate whether those agents did what users asked.<br><br>What makes our team different is how we work: we operate with a high degree of autonomy and ownership, both as individuals and as a team. Engineers are empowered to make decisions, move quickly, and validate ideas early – while being supported by a deeply collaborative culture that values curiosity, feedback, and cross-functional partnership.<br><br>We’re looking for a Staff Machine Learning Engineer with hands-on experience training and fine-tuning models, strong engineering skills, and a passion for experimentation. You’ll work across training data, model development, evaluation, and deployment, partnering with our AI product and engineering teams to turn experiments into useful models. Our focus is adapting capable models to specific problems our products and users face. You’ll help shape this work as we invest in models for our products and open-weight releases for our community.</p>\n<p>Curious about what it's like to build AI at Grafana? Learn more about the team's philosophy, culture, and approach <a href=\"https://medium.com/grafana-labs/how-we-build-ai-at-grafana-labs-small-steps-that-add-up-to-actually-useful-ai-2dcd7b2b3184\">here</a>.</p>\n<p><strong>What You’ll Be Doing:</strong></p>\n<ul>\n<li><strong>Train and fine-tune models:</strong> Develop specialized models for observability tasks and agent evaluation. Select base models, run training experiments, and improve capabilities such as tool use, telemetry querying, dashboard creation, and incident investigation.</li>\n<li><strong>Build better training data:</strong> Develop pipelines to generate, curate, and validate synthetic datasets, including multi-step agent sessions with tool calls and results. Use model failures to id",
+      "posted": "2026-12-18",
+      "source": "Arbeitnow",
+      "score": 45,
+      "matched": [
+        "evaluation",
+        "machine learning",
+        "pytorch",
+        "hugging face",
+        "python"
+      ],
+      "status": "prepared",
+      "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004"
+    },
+    {
       "title": "Senior Machine Learning Engineer",
       "company": "Finom",
       "location": "",
@@ -82,6 +122,42 @@
       ],
       "status": "prepared",
       "apply_url": "https://job-boards.eu.greenhouse.io/finom/jobs/5078979101"
+    },
+    {
+      "title": "Senior Machine Learning Engineer, AI Platform",
+      "company": "Smartly",
+      "location": "Berliini, Berliini, Saksa",
+      "url": "https://www.arbeitnow.com/jobs/companies/smartly/senior-machine-learning-engineer-ai-platform-berliini-208339",
+      "description": "We are looking for a Senior Machine Learning Engineer to join the AI Platform Team at Smartly! Our team works on helping marketers make the most of their ad creatives (images, video, text) and campaigns (product and performance data). We build and experiment with AI-based solutions across the media and creative workflows.You will have the opportunity to take ownership of and work on high impact projects.\n\n Join us in building high impact ML-based solutions to help our customers to build better and more effective advertising experiences for their consumers. If you're a growth minded individual who has a passion for ML and the marketing space, this team is for you!\n\n As a Senior Machine Learning Engineer, you'll: \n\n Build ML-based software systems that enable our users to craft great advertising experiences and campaigns \n\n Work with a large span of datasets from image to video to audio to text to structured performance data.\n\n Contribute to and strengthen Smartly's MLOps + data platform. You'll work alongside our stellar senior machine learning engineers, data scientists, and software engineers to enable us to productionize AI/ML applications more robustly and efficiently.\n\n Be a core contributor of our team and our ways of working to build high impact products. You'll actively be involved in work planning, retrospectives, and overall team improvement.\n\n Impact the daily life of the staff of the hundreds of advertisers using Smartly \n\n Work with our stakeholders - be them product, engineering, infrastructure - to ensure we meet customers where they are. As with most ML-related roles, being able to translate business/product needs to viable solutions is a must.\n\n Apply and enhance your soft skills through working closely with your colleagues and our customers. Doing knowledge shares, running productive meetings, and pair programming/debugging are just some ways we grow our soft skills.\n\n Keep up to date with the latest ML innovations, especially in areas such as generative AI, computer vision, natural language processing and explainability.\n\n What we are looking for: \n\n 5+ years of experience developing and deploying production-quality software\n\n 2+ years of experience delivering software services powered by machine learning\n\n 2+ years of experience working with cloud infrastructure such as AWS or GCP\n\n Fluent in Python; experience with C++ or Java is a plus\n\n Hands-on experience with modern ML frameworks (e.g., PyTorch, TensorFlow)\n\n Knowledge of MLOps concepts and tools (e.g., MLflow, Kubeflow)\n\n Experience in feature engineering, model evaluation, diagnostics, and monitoring\n\n Strong foundation in linear algebra, statistics, and calculus\n\n Experience building scalable data pipelines for ML-based data processing\n\n Experience developing and maintaining services under SLA\n\n Analytical mindset with a problem-solving approach\n\n Passion for solving customer challenges quickly while making thoughtful architectural decisions\n\n Adaptability and resilience when facing new or ambiguous challenges\n\n Strong written and verbal communication skills in English\n\n M.Sc. in a relevant field is preferred\n\n Ability and willingness to work in a hybrid capacity from our office 3 days a week\n\n What We Offer You\n\n At Smartly, we offer a place where you can advance your career. Here, you'll find:\n\n An Inclusive Global Culture: Join a team of over 750 Smartlies, representing more than 60 nationalities across 24 locations in 13 countries. We cultivate a culture built on trust, transparency, and open feedback, where diverse perspectives are valued and encouraged. \n\n Global Impact: Contribute to a company making a global impact, directly influencing our customers' success and business growth.\n\n Focus on Wellbeing: We prioritize your health with healthcare packages, mental health services, and a commitment to work-life balance through paid holidays and family leave.\n\n Comprehensive Rewards: Benefit from equity options, performance-based rewards, competitiv",
+      "posted": "2026-12-17",
+      "source": "Arbeitnow",
+      "score": 39,
+      "matched": [
+        "natural language processing",
+        "evaluation",
+        "machine learning",
+        "pytorch",
+        "python"
+      ],
+      "status": "new",
+      "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6020669004?gh_src=niaa6j794us"
+    },
+    {
+      "title": "Machine Learning Engineer for AI Engines",
+      "company": "Qonto",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/qonto/machine-learning-engineer-for-ai-engines-paris-498538",
+      "description": "[OUR MISSION AND CUSTOMERS] We are creating the freedom for SMEs to succeed by delivering Europe's leading finance workspace with banking at its core, augmented by financial tools. We are proud to be rated 4.7 on Trustpilot, based on 60,000 reviews. Our culture puts customer satisfaction at the core of what we do (more about our culture here ). \n   [OUR JOURNEY] Founded in 2016 and launched in 2017 by Alexandre and Steve , Qonto has grown to 1,700 Qontoers serving over 750,000 customers across 8 European countries. We have been profitable since 2023, and we are just getting started.\n   [OUR BELIEFS] We hire for skills and potential. With 80+ nationalities, 45% women, and 56% of women in our leadership team, diversity isn't a program; It's who we are. We've built a discrimination-free hiring process because the best teams are built on merit.\n   [AI AT QONTO] AI is deeply embedded in how we work ( here ) - Every Qontoer gets unlimited access to the best AI tools. We want people who experiment without waiting for permission, push AI beyond the obvious, know when to trust it, and when to question it.\n Join AI Engines, the team building the AI behind Qonto for 750,000 businesses. You’ll help automate financial workflows, from reading and matching documents to categorising spending and supporting accounting.\n\n ➡️ What you'll do \n Own models end to end: frame the customer problem with your PM, explore the data, pick the right approach (classical ML, fine-tuned model or LLM), then train, deploy and monitor it in production.\n\n Move customer metrics: our north star is the automation rate, the share of work done with no human touch. You measure your models on it, per segment, not only offline.\n\n Ship with rigour: validation on future data, monitoring, drift detection, rollback. Customer-facing AI in finance can't fail silently.\n\n Build with agents: we work agentic-first. You use and build agents to move faster without lowering quality.\n\n Talk to customers: every engineer meets customers each quarter, to see the problems behind the metrics.\n\n ➡️ What we're looking for \n Production ML experience: 3+ years shipping ML in production, including at least one customer-facing model you built end to end. Your job title can be ML Engineer, Data Scientist or similar.\n\n Sound validation: you test on unseen data, compare against a baseline and understand the limitations of your metrics.\n\n Strong Python and MLOps: you write clean, tested code and have hands-on experience with MLflow, SageMaker, Kubeflow or similar tools for training, tracking, deployment and monitoring.\n\n Classical ML and GenAI: you’ve used both and know when each is appropriate.\n\n Agentic engineering: you use agents every day and know where they fail.\n\n Clear communication: you collaborate with PMs, backend and data engineers, and speak fluent English.\n\n Nice to have: document understanding, transformer fine-tuning, real-time systems, fintech or accounting experience.\n\n ➡️ What we can offer you \n Customer-facing impact: build AI used by hundreds of thousands of businesses and see its adoption and impact beyond offline scores.\n\n A team at the core of the product: join 16 ML and data engineers across Document Intelligence and Financial Intelligence, building shared engines for product teams.\n\n A real stack: Python, FastAPI, AWS (SageMaker, Bedrock), MLflow, Airflow, Kafka, Kubernetes, Snowflake, PostgreSQL, Prometheus, ArgoCD, GitHub and Claude Code, with room to test new tools.\n\n Room to grow: a clear individual-contributor track towards Staff and a tailor-made career path.\n\n Flexibility and support: full remote or hybrid working, meal vouchers, transport reimbursement, health insurance depending on country, mental health and wellness initiatives, parenthood and childcare benefits, and monthly team events.\n\n ➡️ Your future manager \n Depending on the team, your future manager will be Marianne Ducournau or Benjamin Wolter .\n Marianne Ducournau, Head of AI Engines, Financial Intelligence",
+      "posted": "2026-12-17",
+      "source": "Arbeitnow",
+      "score": 37,
+      "matched": [
+        "llm",
+        "machine learning",
+        "python"
+      ],
+      "status": "new",
+      "apply_url": "https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809/application"
     }
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "job": {
+    "title": "Machine Learning Engineer",
+    "company": "Hilobyaktiia",
+    "location": "Switzerland (remote)",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 78,
+    "verdict": "apply",
+    "strengths": [
+      "Experience with medical AI and trustworthy AI research",
+      "Hands-on Python development and pipeline building",
+      "Background in signal processing and time-series analysis for health data"
+    ],
+    "gaps": [
+      "No industry experience of 5 years post-master's; most experience is academic"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer with a PhD focus on trustworthy AI for medical applications. My recent work on automatic summarisation of health-related texts and on explainable AI for clinical systems gave me solid experience turning research into usable tools. At Toros University I led a department while managing projects that built end-to-end data pipelines, from raw signal collection to model deployment, using Python, Git and unit testing. I also co-founded a technology centre where we prototyped AI-driven medical devices, including a smart refrigerator system that evaluated food quality with sensor data.\n\nIn the COST projects I contributed to AI development for biomedical imaging and data privacy, which required robust statistical modelling and reproducible workflows. My publications on trustworthy Turkish NLP and on LLM-based evaluation show my ability to design, train and validate models for complex language and signal data. I enjoy writing clear documentation and ensuring code is modular and testable.\n\nI look forward to bringing my research background and software engineering practice to Hilo's algorithm team, helping to create reliable, scalable models for continuous blood-pressure monitoring.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I combine academic research in trustworthy medical AI with hands-on Python development of scalable pipelines, having led projects that turned complex physiological data into production-ready models.",
+  "answers": {
+    "why_this_role": "The role blends machine learning, signal processing and biomedical data, exactly the mix I have worked on in my PhD and in COST projects on AI for health imaging.",
+    "why_this_organisation": "Hilo's focus on non-invasive blood-pressure monitoring matches my interest in real-world health AI that is explainable and reliable.",
+    "relevant_experience": "I built end-to-end AI pipelines for medical text summarisation, led a tech centre developing AI-driven health devices, and contributed to AI modules in COST biomedical projects.",
+    "research_interests": "My research centers on trustworthy AI for clinical use, explainable models for health data, and integrating large language models with domain-specific signals.",
+    "additional_information": "I have experience coordinating international academic activities and mentoring junior researchers, which supports collaborative work across algorithm, software and clinical teams."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Machine Learning Engineer",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Machine Learning Engineer position. I look forward to discussing how my background in medical AI and pipeline development can contribute to Hilo.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-18-hilobyaktiia-machine-learning-engineer",
+  "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
+  "apply_url": "https://apply.workable.com/hilobyaktiia/j/07F4673182/",
+  "created": "2026-12-18T11:17+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
