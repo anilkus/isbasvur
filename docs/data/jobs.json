@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T11:17+00:00",
-  "count": 8,
+  "updated": "2026-12-19T10:45+00:00",
+  "count": 3,
   "errors": [],
   "jobs": [
     {
@@ -25,68 +25,6 @@
       "apply_url": "https://apply.workable.com/hilobyaktiia/j/07F4673182/"
     },
     {
-      "title": "Machine Learning Engineer (m/f/d)",
-      "company": "Hilobyaktiia",
-      "location": "France (remote)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-france-472805",
-      "description": "About Hilo by Aktiia \n High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of their health.\n We're a venture-backed scale-up with $96M raised from investors in Europe and the US. Rooted in 18 years of research at the Swiss Center for Electronics and Microtechnology (CSEM), our device is the world's only medically accurate, cuffless, continuous blood pressure monitor for daily use, clinically validated and CE Marked as a Class IIa medical device, now available in 12 countries. In July 2026, we launched in the US.\n We're a remote-first company headquartered in Neuchâtel, Switzerland, united by our passion for impact and innovation. Applicants must already hold a valid visa or work permit for their country of residence, as Hilo is not able to provide visa sponsorship. \n\n Role overview \n We are looking for a Machine Learning Engineer to join the Algorithm Team at Hilo and contribute to the development of next-generation algorithms for continuous, non-invasive cardiovascular monitoring.\n The successful candidate will work at the intersection of machine learning, biomedical signal processing, and statistical modelling. The role involves designing scalable data processing and machine learning pipelines, supporting on the advancement of robust algorithms, and translating scientific research into reliable solutions for real-world healthcare applications.\n We are looking for someone with strong scientific curiosity, analytical thinking, and software development skills who is comfortable working with complex physiological data and solving challenging engineering problems.\n\n Core responsibilities \n Design, implement, and maintain end-to-end data processing and machine learning pipelines.\n Translate scientific research and experimental findings into reliable, maintainable, and production-ready solutions.\n Own the testing, deployment, and monitoring of algorithms in production environments.\n Design, develop, train, optimise, and validate machine learning and statistical models for biomedical and physiological applications.\n Develop signal processing, feature extraction, and signal quality assessment methods for physiological time-series data.\n Investigate new scientific and algorithmic approaches to improve model accuracy, robustness, reliability, and generalisation across diverse populations.\n Perform exploratory data analysis, statistical analysis, and systematic evaluation of algorithm performance.\n Ensure code quality, computational efficiency, reproducibility, testing, and technical documentation.\n Collaborate with algorithm engineers, software engineers, data engineers, and clinical scientists.\n Requirements \n Required Skills and Qualifications \n A completed Master's degree or PhD in a quantitative discipline (e.g. machine learning, statistics, mathematics, computer science, engineering, physics, biomedical engineering).\n At least 3 years work experience post-doctorate or at least 5 years post-master's degree in a relevant position, preferably in industry.\n Advanced Python for scientific computing, data processing, visualisation, and machine learning, with strong software engineering practice: modular architecture, object-oriented programming, Git, unit and integration testing, technical documentation.\n Strong knowledge of machine learning, deep learning, signal processing, and time-series analysis, with hands-on experience in libraries such as PyTorch, TensorFlow, scikit-learn, XGBoost.\n Experience designing, developing, and maintaining reproducible, scalable data processing and machine learning pipelines.\n Statistical modelling and inference (quantifying uncertainty, accounting for variability, engineering features, interpreting experimental results), and the ability to formulate scientific and engineering challenges as mathematical problems with robust computational solut",
-      "posted": "2026-12-17",
-      "source": "Arbeitnow",
-      "score": 55,
-      "matched": [
-        "evaluation",
-        "machine learning",
-        "deep learning",
-        "pytorch",
-        "python",
-        "research",
-        "robustness"
-      ],
-      "status": "prepared",
-      "apply_url": "https://apply.workable.com/hilobyaktiia/j/07F4673182/"
-    },
-    {
-      "title": "Machine Learning Engineer (m/f/d)",
-      "company": "Hilobyaktiia",
-      "location": "Germany (remote)",
-      "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-germany-122102",
-      "description": "About Hilo by Aktiia \n High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of their health.\n We're a venture-backed scale-up with $96M raised from investors in Europe and the US. Rooted in 18 years of research at the Swiss Center for Electronics and Microtechnology (CSEM), our device is the world's only medically accurate, cuffless, continuous blood pressure monitor for daily use, clinically validated and CE Marked as a Class IIa medical device, now available in 12 countries. In July 2026, we launched in the US.\n We're a remote-first company headquartered in Neuchâtel, Switzerland, united by our passion for impact and innovation. Applicants must already hold a valid visa or work permit for their country of residence, as Hilo is not able to provide visa sponsorship. \n\n Role overview \n We are looking for a Machine Learning Engineer to join the Algorithm Team at Hilo and contribute to the development of next-generation algorithms for continuous, non-invasive cardiovascular monitoring.\n The successful candidate will work at the intersection of machine learning, biomedical signal processing, and statistical modelling. The role involves designing scalable data processing and machine learning pipelines, supporting on the advancement of robust algorithms, and translating scientific research into reliable solutions for real-world healthcare applications.\n We are looking for someone with strong scientific curiosity, analytical thinking, and software development skills who is comfortable working with complex physiological data and solving challenging engineering problems.\n\n Core responsibilities \n Design, implement, and maintain end-to-end data processing and machine learning pipelines.\n Translate scientific research and experimental findings into reliable, maintainable, and production-ready solutions.\n Own the testing, deployment, and monitoring of algorithms in production environments.\n Design, develop, train, optimise, and validate machine learning and statistical models for biomedical and physiological applications.\n Develop signal processing, feature extraction, and signal quality assessment methods for physiological time-series data.\n Investigate new scientific and algorithmic approaches to improve model accuracy, robustness, reliability, and generalisation across diverse populations.\n Perform exploratory data analysis, statistical analysis, and systematic evaluation of algorithm performance.\n Ensure code quality, computational efficiency, reproducibility, testing, and technical documentation.\n Collaborate with algorithm engineers, software engineers, data engineers, and clinical scientists.\n Requirements \n Required Skills and Qualifications \n A completed Master's degree or PhD in a quantitative discipline (e.g. machine learning, statistics, mathematics, computer science, engineering, physics, biomedical engineering).\n At least 3 years work experience post-doctorate or at least 5 years post-master's degree in a relevant position, preferably in industry.\n Advanced Python for scientific computing, data processing, visualisation, and machine learning, with strong software engineering practice: modular architecture, object-oriented programming, Git, unit and integration testing, technical documentation.\n Strong knowledge of machine learning, deep learning, signal processing, and time-series analysis, with hands-on experience in libraries such as PyTorch, TensorFlow, scikit-learn, XGBoost.\n Experience designing, developing, and maintaining reproducible, scalable data processing and machine learning pipelines.\n Statistical modelling and inference (quantifying uncertainty, accounting for variability, engineering features, interpreting experimental results), and the ability to formulate scientific and engineering challenges as mathematical problems with robust computational solut",
-      "posted": "2026-12-17",
-      "source": "Arbeitnow",
-      "score": 55,
-      "matched": [
-        "evaluation",
-        "machine learning",
-        "deep learning",
-        "pytorch",
-        "python",
-        "research",
-        "robustness"
-      ],
-      "status": "prepared",
-      "apply_url": "https://apply.workable.com/hilobyaktiia/j/07F4673182/"
-    },
-    {
-      "title": "Experienced Machine Learning Engineer - Netherlands 🇳🇱 (Dutch speaking)",
-      "company": "Doctrine",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/experienced-machine-learning-engineer-netherlands-dutch-speaking-paris-349457",
-      "description": "Our Mission ⚖️ \n\n At Doctrine, we're building Europe's leading legal AI platform.\n\n Our belief? Law shouldn't be slowed down by repetitive tasks. It should be augmented by a specialised AI, designed to understand, analyse and produce legal reasoning at the highest standard.\n\n Our ambition? To help legal professionals work with greater reliability, efficiency and peace of mind, through a single, comprehensive and secure platform.\n\n Today, 27,000 legal professionals across five countries (France, Italy, Germany, Spain and Luxembourg) trust us to do just that.\n\n Our growth is guided by a clear approach: a global vision, grounded in a deep understanding of local specificities.\n\n Behind this ambition, a team of around 250 people, united around one goal: supporting lawyers and legal professionals at every stage of their work, from research to drafting.\n\n And we're just getting started.\n\n Context\n\n Following rapid and profitable growth in France, Doctrine has expanded to Italy and Germany, then acquired Maïté, a Spanish legaltech company, at the start of 2026. \n\n  We are now opening the Netherlands. As a Machine Learning Engineer on the Dutch squad, you will improve our legal AI for Dutch legal professionals, working on the models and pipelines that process Dutch legal documents.\n\n Please note: the position is based in Paris, in our offices in the 18th arrondissement.\n\n You can find details about our full stack on GitHub .\n\n Good to know: prior professional experience in the legal field is not required. However, being eager to commit and build expertise in understanding legal documents is essential.\n\n Missions\n\n Build NLP models for search and recommendation over legal documents, with a focus on Dutch.\n\n Run and maintain these models in production.\n\n Design conversational agents for lawyers.\n\n Work with engineers and product colleagues.\n\n Share best practices and help shape our engineering strategy.\n\n Profile\n\n You have a strong machine learning background, both classical and deep learning, ideally with some LLM experience.\n\n You have worked with search engines such as Elasticsearch.\n\n You are solid in Python and algorithm design.\n\n You are fluent in English and Dutch.\n\n You are interested in AI research and in bringing new findings into production.\n\n What's in it for you ☀️ \n\n 🏡 A flexible remote work policy - up to 3 days of remote work per week\n\n 🌴 A flexible leave policy\n\n 🌱 Real internal mobility opportunities\n\n 🏄‍♂️ Regular team events \n\n 📚 A genuine focus on individual and collective learning, with a €750 annual budget for any training related to your role, plus team-wide and company-wide training sessions\n\n 🍱🚲🏋️‍♀️ Monthly allowance that you can use for sports, wellness activities, subscriptions, and more.\n\n 🍏 Brand new Apple equipment\n\n Our values 🤝 \n\n At Doctrine, our 4 values guide us every day as we work to move things forward.\n\n Challenge the status quo: we champion bold ideas that drive change across an entire industry.\n\n Liberty and responsibility: we encourage autonomy, individual impact and ownership.\n\n Knowledge is power: information is at the heart of Doctrine's mission, and we constantly strive to grow.\n\n Release early, release often and listen to your customers: we believe in the power of iteration and in constantly listening to our market, our customers and their challenges.\n\n   Our hiring process 🚀 \n\n A 30-min intro call with one of our Talent Acquisition Managers to understand your career goals and walk you through what we're building at Doctrine.\n\n A 1-hour conversation with your future manager to dive into the role, team scope and answer all your questions.\n\n One or two technical assessments to evaluate your skills in practice.\n\n An office visit including: lunch with 3 people from different teams to give you a feel for your future colleagues; a values conversation to share our vision; and a meeting with the VP of your department.\n\n (The process can be adapted to fit your personal and professional constraints",
-      "posted": "2026-12-17",
-      "source": "Arbeitnow",
-      "score": 51,
-      "matched": [
-        "nlp",
-        "llm",
-        "machine learning",
-        "deep learning",
-        "python",
-        "research"
-      ],
-      "status": "prepared",
-      "apply_url": "https://jobs.lever.co/doctrine/e48968d0-b736-4d2c-8f51-bdfa831bcfa6/apply"
-    },
-    {
       "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",
       "company": "grafanalabs",
       "location": "",
@@ -103,44 +41,7 @@
         "python"
       ],
       "status": "prepared",
-      "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004"
-    },
-    {
-      "title": "Senior Machine Learning Engineer",
-      "company": "Finom",
-      "location": "",
-      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-machine-learning-engineer-220832",
-      "description": "<div class=\"content-intro\"><div><strong>About Finom</strong><br><br>Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking functions, accounting, financial management, and invoicing into a seamless, mobile-first platform.</div>\n<div>&nbsp;</div>\n<div>We recently closed a <strong>€115 million Series C equity round</strong> (around $133 million), bringing our total funding to approximately $346 million. This significant investment follows a $105 million growth funding round from General Catalyst, a long-term backer since 2021 known for supporting companies like Airbnb, HubSpot, KAYAK, and Stripe.</div>\n<div>&nbsp;</div>\n<div>Finom's platform goes beyond traditional banking, offering invoicing and a growing suite of features, including AI-enabled accounting, aiming to simplify financial management for entrepreneurs. We're actively expanding our reach across key EU markets like Germany, France, the Netherlands, Italy, and Spain.</div>\n<div>&nbsp;</div>\n<div>At Finom, we’re not just redefining the entrepreneurial experience — we’re empowering our employees to make a real difference. Your work matters, and your impact extends far beyond product metrics. We nurture innovation and an inspiring work environment where bold ideas thrive, prioritizing thorough research, swift implementation of solutions, and ensuring that every effort we make benefits our users, employees, partners, and our business as a whole.</div>\n<div>&nbsp;</div>\n<div>Maintaining our start-up spirit, we prioritize thorough research, swift implementation of solutions, and ensuring that every effort we make benefits our users, employees, partners, and, of course, our business.<br><br><hr></div></div><div class=\"mt1_5\">\n<div class=\"bg-gray-50 text-gray-700 p2 border rounded\">\n<div class=\"text-body regular\">\n<div><strong>About Finom</strong></div>\n<div>&nbsp;</div>\n<div>Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking functions, accounting, financial management, and invoicing into a seamless, mobile-first platform.</div>\n<div>&nbsp;</div>\n<div>We recently closed a <strong>€115 million Series C equity round</strong> (around $133 million), bringing our total funding to approximately $346 million. This significant investment follows a $105 million growth funding round from General Catalyst, a long-term backer since 2021 known for supporting companies like Airbnb, HubSpot, KAYAK, and Stripe.</div>\n<div>&nbsp;</div>\n<div>Finom's platform goes beyond traditional banking, offering invoicing and a growing suite of features, including AI-enabled accounting, aiming to simplify financial management for entrepreneurs. We're actively expanding our reach across key EU markets like Germany, France, the Netherlands, Italy, and Spain.</div>\n<div>&nbsp;</div>\n<div>&nbsp;</div>\n<div>At Finom, we're transforming how small and medium businesses across Europe manage their money - and financial crime prevention sits right at the heart of that promise. As a Senior Machine Learning Engineer, you'll take over DRS: a production ML product that scores our whole client base daily and drives our quarantine, alert suppression, and soon our credit decisions. This is genuine end-to-end ownership on a small team - you'll deploy, serve, monitor, and improve the system rather than inherit a finished one. If you're the kind of engineer who quietly keeps production models honest and wants their decisions to actually reach live traffic, this is your seat.</div>\n<div>&nbsp;</div>\n<div>What You Will Be Doing:</div>\n<div>&nbsp;</div>\n<div>\n<ul>\n<li>Full-stack ML model development (binary classification and regression) for the d",
-      "posted": "2026-12-16",
-      "source": "Arbeitnow",
-      "score": 43,
-      "matched": [
-        "evaluation",
-        "machine learning",
-        "python",
-        "research"
-      ],
-      "status": "prepared",
-      "apply_url": "https://job-boards.eu.greenhouse.io/finom/jobs/5078979101"
-    },
-    {
-      "title": "Senior Machine Learning Engineer, AI Platform",
-      "company": "Smartly",
-      "location": "Berliini, Berliini, Saksa",
-      "url": "https://www.arbeitnow.com/jobs/companies/smartly/senior-machine-learning-engineer-ai-platform-berliini-208339",
-      "description": "We are looking for a Senior Machine Learning Engineer to join the AI Platform Team at Smartly! Our team works on helping marketers make the most of their ad creatives (images, video, text) and campaigns (product and performance data). We build and experiment with AI-based solutions across the media and creative workflows.You will have the opportunity to take ownership of and work on high impact projects.\n\n Join us in building high impact ML-based solutions to help our customers to build better and more effective advertising experiences for their consumers. If you're a growth minded individual who has a passion for ML and the marketing space, this team is for you!\n\n As a Senior Machine Learning Engineer, you'll: \n\n Build ML-based software systems that enable our users to craft great advertising experiences and campaigns \n\n Work with a large span of datasets from image to video to audio to text to structured performance data.\n\n Contribute to and strengthen Smartly's MLOps + data platform. You'll work alongside our stellar senior machine learning engineers, data scientists, and software engineers to enable us to productionize AI/ML applications more robustly and efficiently.\n\n Be a core contributor of our team and our ways of working to build high impact products. You'll actively be involved in work planning, retrospectives, and overall team improvement.\n\n Impact the daily life of the staff of the hundreds of advertisers using Smartly \n\n Work with our stakeholders - be them product, engineering, infrastructure - to ensure we meet customers where they are. As with most ML-related roles, being able to translate business/product needs to viable solutions is a must.\n\n Apply and enhance your soft skills through working closely with your colleagues and our customers. Doing knowledge shares, running productive meetings, and pair programming/debugging are just some ways we grow our soft skills.\n\n Keep up to date with the latest ML innovations, especially in areas such as generative AI, computer vision, natural language processing and explainability.\n\n What we are looking for: \n\n 5+ years of experience developing and deploying production-quality software\n\n 2+ years of experience delivering software services powered by machine learning\n\n 2+ years of experience working with cloud infrastructure such as AWS or GCP\n\n Fluent in Python; experience with C++ or Java is a plus\n\n Hands-on experience with modern ML frameworks (e.g., PyTorch, TensorFlow)\n\n Knowledge of MLOps concepts and tools (e.g., MLflow, Kubeflow)\n\n Experience in feature engineering, model evaluation, diagnostics, and monitoring\n\n Strong foundation in linear algebra, statistics, and calculus\n\n Experience building scalable data pipelines for ML-based data processing\n\n Experience developing and maintaining services under SLA\n\n Analytical mindset with a problem-solving approach\n\n Passion for solving customer challenges quickly while making thoughtful architectural decisions\n\n Adaptability and resilience when facing new or ambiguous challenges\n\n Strong written and verbal communication skills in English\n\n M.Sc. in a relevant field is preferred\n\n Ability and willingness to work in a hybrid capacity from our office 3 days a week\n\n What We Offer You\n\n At Smartly, we offer a place where you can advance your career. Here, you'll find:\n\n An Inclusive Global Culture: Join a team of over 750 Smartlies, representing more than 60 nationalities across 24 locations in 13 countries. We cultivate a culture built on trust, transparency, and open feedback, where diverse perspectives are valued and encouraged. \n\n Global Impact: Contribute to a company making a global impact, directly influencing our customers' success and business growth.\n\n Focus on Wellbeing: We prioritize your health with healthcare packages, mental health services, and a commitment to work-life balance through paid holidays and family leave.\n\n Comprehensive Rewards: Benefit from equity options, performance-based rewards, competitiv",
-      "posted": "2026-12-17",
-      "source": "Arbeitnow",
-      "score": 39,
-      "matched": [
-        "natural language processing",
-        "evaluation",
-        "machine learning",
-        "pytorch",
-        "python"
-      ],
-      "status": "new",
-      "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6020669004?gh_src=niaa6j794us"
+      "apply_url": "https://job-boards.greenhouse.io/grafanalabs?error=true"
     },
     {
       "title": "Machine Learning Engineer for AI Engines",
