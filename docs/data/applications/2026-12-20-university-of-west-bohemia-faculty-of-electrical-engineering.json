@@ -1,0 +1,55 @@
+{
+  "job": {
+    "title": "Researcher in Large Language Models (LLM) and Knowledge Systems",
+    "company": "University of West Bohemia, Faculty of Electrical Engineering",
+    "location": "Plzeň, Czechia",
+    "deadline": "23 Dec 2026, 23:59 (Europe/Prague)",
+    "language": "en"
+  },
+  "fit": {
+    "score": 55,
+    "verdict": "maybe",
+    "strengths": [
+      "Evaluating AI output quality and reducing hallucinations is his core research (LLM-as-a-judge paper at HCI-E 2026, PhD on evaluation metrics)",
+      "Hands-on LLM work: hybrid extractive plus LLM summarization (ASYU 2024) and the LLM-powered Zorbalama platform",
+      "About three years of industry software engineering before academia"
+    ],
+    "gaps": [
+      "No Docker, CI, REST API or SQL backend work shown in the CV",
+      "No RAG system or knowledge-graph project explicitly listed",
+      "Listing is tagged postdoc level; he has no PhD yet (R1+ is also mentioned)",
+      "Domain is hydrogen, energy and regulatory compliance, far from his NLP topics",
+      "Not EU funded; relocation from Türkiye needed"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am applying for the Researcher position in Large Language Models and Knowledge Systems. One line in your listing stood out to me: evaluating the quality of AI output and reducing hallucinations. That is the centre of my research, and I would like to use it in a system that people rely on for technical and regulatory work.\n\nI am a PhD candidate in Computer Engineering at Mersin University. My thesis develops hybrid automatic evaluation metrics for text summarization, and with Manuel Suarez-Roman I wrote a paper on LLM-as-a-judge evaluation, accepted at HCI-E 2026. I also built a hybrid summarization pipeline that combines extractive methods with LLMs (ASYU 2024), and I co-founded Zorbalama, an LLM-powered reporting platform. So I have built LLM applications end to end and spent a lot of time checking where their answers go wrong.\n\nBefore academia I worked as a software engineer and IT engineer for about three years, mostly on web development and system support. Since 2019 I have taught programming, databases and web development, and I managed SmartLab Technology Center at Toros University.\n\nI want to be clear about two points. My Docker and CI experience is limited, and I have not worked on hydrogen or energy regulation before. I pick up tools quickly, and the question of whether a model's answer can be trusted is the same in any domain.\n\nI would be glad to discuss how I could contribute from January.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "PhD candidate in Computer Engineering working on LLM evaluation and hallucination, with hands-on LLM system building and prior software engineering experience.",
+  "answers": {
+    "why_this_role": "The role combines LLM and RAG systems with a clear need to check output quality and reduce hallucinations. That is exactly what my research is about, and here it would be applied to real engineering and regulatory documents.",
+    "why_this_organisation": "The Faculty of Electrical Engineering at UWB connects AI research with concrete engineering projects such as the National Hydrogen Mobility Center. I want my evaluation work to be used in practice, not only in papers.",
+    "relevant_experience": "LLM-as-a-judge evaluation paper (HCI-E 2026), a hybrid extractive plus LLM summarization pipeline (ASYU 2024), the LLM-powered Zorbalama platform, a PhD on automatic evaluation metrics, and about three years as a software and IT engineer.",
+    "research_interests": "LLM evaluation, hallucination detection and mitigation, trustworthy and explainable AI, and reliable LLM-based knowledge systems.",
+    "additional_information": "Based in Türkiye and ready to relocate to Plzeň. Two academic referees are available on request."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "email",
+    "email": "asedleck@rek.zcu.cz",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter",
+      "degree_certificate"
+    ]
+  },
+  "email": {
+    "subject": "Application: Researcher in Large Language Models (LLM) and Knowledge Systems",
+    "body": "Dear Sir or Madam,\n\nI would like to apply for the Researcher position in Large Language Models and Knowledge Systems at the Faculty of Electrical Engineering.\n\nI am a PhD candidate in Computer Engineering. My research is on evaluating LLM output and reducing hallucinations, and I have built LLM-based systems in research and in a startup. Before academia I worked about three years as a software and IT engineer.\n\nAs requested, I have attached my CV with an overview of my professional experience, copies of my degree certificates, and a short cover letter. I am ready to relocate to Plzeň.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-20-university-of-west-bohemia-faculty-of-electrical-engineering",
+  "url": "https://www.academicjobs.com/university-jobs/researcher-in-large-language-models-llm-and-knowledge-systems-plzen-mesto-plzensky-kraj/1000453",
+  "created": "2026-12-20T14:21+00:00",
+  "model": "claude-chat",
+  "style_flags": [],
+  "status": "ready"
+}
