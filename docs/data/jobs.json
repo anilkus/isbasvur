@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T10:45+00:00",
-  "count": 3,
+  "updated": "2026-12-20T10:49+00:00",
+  "count": 4,
   "errors": [],
   "jobs": [
     {
@@ -25,6 +25,26 @@
       "apply_url": "https://apply.workable.com/hilobyaktiia/j/07F4673182/"
     },
     {
+      "title": "Senior Software Engineer - AI/ML",
+      "company": "mitratech",
+      "location": "",
+      "url": "https://www.arbeitnow.com/jobs/companies/mitratech/senior-software-engineer-ai-ml-7227",
+      "description": "<p>At Mitratech, we are a team of technocrats focused on building world-class products that simplify operations in the Legal, Risk, Compliance, and HR functions. We are a close-knit, globally dispersed team that thrives in an ecosystem that supports individual excellence and takes pride in its diverse and inclusive work culture centered around great people practices, learning opportunities, and having fun! Our culture is the ideal blend of entrepreneurial spirit and enterprise investment, enabling the chance to move at a rapid pace with some of the most complex, leading-edge technologies available.</p>\n<p>For over 35 years, the experts at Mitratech have been focused on solving complex needs. Today, we serve 20,000 client companies of all sizes globally, representing 30% of the Fortune 500 and over 500,000 users in over 160 countries.</p>\n<p>As we continue to grow, we’re always looking for resourceful, enthusiastic, and fresh perspectives. Join our global team and see what makes Mitratech a truly exceptional place to work!</p>\n<p>Given our continued growth, we always have room for more intellect, energy, and enthusiasm - join our global team and see why it's so special to be a part of Mitratech!</p>\n<p><strong>Job Overview&nbsp;</strong></p>\n<p>We are seeking a highly skilled Senior Software Engineer specialising in Generative AI and Large Language Models, with a strong focus on agentic systems, Retrieval-Augmented Generation, and AI evaluations, to join our dynamic team. The ideal candidate will play a pivotal role in architecting and delivering production-grade AI solutions that meet complex business objectives effectively. This position requires a blend of expertise in modern AI technologies and software engineering, along with a passion for staying at the forefront of advancements.</p>\n<p><strong>Essential Duties &amp; Responsibilities</strong>:</p>\n<ul>\n<li>Design, build, and operate multi-agent workflows and tool-enabled agents, implementing orchestration logic, state management, safety guardrails, and fallback strategies for resilient production pipelines.</li>\n<li>Architect and maintain end-to-end RAG systems, covering document ingestion, chunking, embedding, vector retrieval, reranking, and answer synthesis with a focus on quality, attribution, and latency.</li>\n<li>Evaluate and integrate LLMs and GenAI services across cost, performance, and privacy dimensions, selecting the right mix of managed and in-house models.</li>\n<li>Develop, version, and optimise prompting strategies; implement automated prompt testing and regression tracking to maintain output quality and reliability.</li>\n<li>Define and own evaluation frameworks for generative outputs, including automated metrics, LLM-as-judge approaches, human evaluation protocols, hallucination detection, and drift monitoring.</li>\n<li>Apply classical NLP techniques where appropriate and maintain awareness of data distribution shifts that could impact model behaviour in production.</li>\n<li>Build and operate scalable, secure AI infrastructure on AWS (Bedrock, SageMaker, Lambda, OpenSearch), following well-architected principles and infrastructure-as-code practices.</li>\n<li>Own the full deployment lifecycle: CI/CD for models and agents, testing strategies, observability, and rollback procedures.</li>\n<li>Ensure data quality through rigorous validation and augmentation, and proactively source datasets for training, fine-tuning, and evaluation.</li>\n</ul>\n<p><strong>Requirements &amp; Skills:</strong></p>\n<ul>\n<li><strong>Agent Orchestration:</strong> Production experience designing multi-agent systems with tool use, memory/state management, and fault-tolerant routing. Familiarity with LangChain, LangGraph, AutoGen, or custom orchestrators.</li>\n<li><strong>RAG &amp; Retrieval:</strong> Hands-on experience building RAG pipelines end-to-end: chunking, embedding models, vector databases, retrieval tuning, and answer synthesis at production scale.</li>\n<li><strong>Evaluations:<",
+      "posted": "2026-12-19",
+      "source": "Arbeitnow",
+      "score": 46,
+      "matched": [
+        "nlp",
+        "llm",
+        "evaluation",
+        "hallucination",
+        "machine learning",
+        "python"
+      ],
+      "status": "prepared",
+      "apply_url": "https://job-boards.greenhouse.io/mitratech/jobs/8038251"
+    },
+    {
       "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",
       "company": "grafanalabs",
       "location": "",
@@ -44,21 +64,21 @@
       "apply_url": "https://job-boards.greenhouse.io/grafanalabs?error=true"
     },
     {
-      "title": "Machine Learning Engineer for AI Engines",
-      "company": "Qonto",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/qonto/machine-learning-engineer-for-ai-engines-paris-498538",
-      "description": "[OUR MISSION AND CUSTOMERS] We are creating the freedom for SMEs to succeed by delivering Europe's leading finance workspace with banking at its core, augmented by financial tools. We are proud to be rated 4.7 on Trustpilot, based on 60,000 reviews. Our culture puts customer satisfaction at the core of what we do (more about our culture here ). \n   [OUR JOURNEY] Founded in 2016 and launched in 2017 by Alexandre and Steve , Qonto has grown to 1,700 Qontoers serving over 750,000 customers across 8 European countries. We have been profitable since 2023, and we are just getting started.\n   [OUR BELIEFS] We hire for skills and potential. With 80+ nationalities, 45% women, and 56% of women in our leadership team, diversity isn't a program; It's who we are. We've built a discrimination-free hiring process because the best teams are built on merit.\n   [AI AT QONTO] AI is deeply embedded in how we work ( here ) - Every Qontoer gets unlimited access to the best AI tools. We want people who experiment without waiting for permission, push AI beyond the obvious, know when to trust it, and when to question it.\n Join AI Engines, the team building the AI behind Qonto for 750,000 businesses. You’ll help automate financial workflows, from reading and matching documents to categorising spending and supporting accounting.\n\n ➡️ What you'll do \n Own models end to end: frame the customer problem with your PM, explore the data, pick the right approach (classical ML, fine-tuned model or LLM), then train, deploy and monitor it in production.\n\n Move customer metrics: our north star is the automation rate, the share of work done with no human touch. You measure your models on it, per segment, not only offline.\n\n Ship with rigour: validation on future data, monitoring, drift detection, rollback. Customer-facing AI in finance can't fail silently.\n\n Build with agents: we work agentic-first. You use and build agents to move faster without lowering quality.\n\n Talk to customers: every engineer meets customers each quarter, to see the problems behind the metrics.\n\n ➡️ What we're looking for \n Production ML experience: 3+ years shipping ML in production, including at least one customer-facing model you built end to end. Your job title can be ML Engineer, Data Scientist or similar.\n\n Sound validation: you test on unseen data, compare against a baseline and understand the limitations of your metrics.\n\n Strong Python and MLOps: you write clean, tested code and have hands-on experience with MLflow, SageMaker, Kubeflow or similar tools for training, tracking, deployment and monitoring.\n\n Classical ML and GenAI: you’ve used both and know when each is appropriate.\n\n Agentic engineering: you use agents every day and know where they fail.\n\n Clear communication: you collaborate with PMs, backend and data engineers, and speak fluent English.\n\n Nice to have: document understanding, transformer fine-tuning, real-time systems, fintech or accounting experience.\n\n ➡️ What we can offer you \n Customer-facing impact: build AI used by hundreds of thousands of businesses and see its adoption and impact beyond offline scores.\n\n A team at the core of the product: join 16 ML and data engineers across Document Intelligence and Financial Intelligence, building shared engines for product teams.\n\n A real stack: Python, FastAPI, AWS (SageMaker, Bedrock), MLflow, Airflow, Kafka, Kubernetes, Snowflake, PostgreSQL, Prometheus, ArgoCD, GitHub and Claude Code, with room to test new tools.\n\n Room to grow: a clear individual-contributor track towards Staff and a tailor-made career path.\n\n Flexibility and support: full remote or hybrid working, meal vouchers, transport reimbursement, health insurance depending on country, mental health and wellness initiatives, parenthood and childcare benefits, and monthly team events.\n\n ➡️ Your future manager \n Depending on the team, your future manager will be Marianne Ducournau or Benjamin Wolter .\n Marianne Ducournau, Head of AI Engines, Financial Intelligence",
-      "posted": "2026-12-17",
+      "title": "NLP / Generative AI Engineer (English and French)",
+      "company": "Intetics 2",
+      "location": "France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-nlp-generative-ai-engineer-english-and-french-france-150455",
+      "description": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an NLP / Generative AI Engineer to join our team and provide exceptional customer support.\n\n Project Description\n The specialist will develop language-based AI solutions that provide useful, reliable and well-evaluated responses.\n\n Responsibilities\n • Build applications using language models and retrieval-augmented generation (RAG).\n • Implement vector search and conversational systems.\n • Design evaluation approaches for LLM response quality and reliability.\n • Integrate language-model components and monitor their behaviour.\n • Document technical decisions and evaluation results.\n Requirements \n What you bring\n • Confirmed: 3+ years of relevant experience; Senior: 7+ years.\n • Practical experience with language models, RAG and vector search.\n • Experience developing conversational systems.\n • Ability to evaluate the quality and reliability of LLM-generated responses.\n • Working proficiency in both English and French is mandatory, with demonstrated experience communicating professionally in both languages. Language certificates are not required.\n • Ability and willingness to travel on request (mandatory), and availability to overlap at least partially with 09:00–17:00 Paris time.\n Benefits \n Engagement and working arrangements\n • Potential assignments under a four-year framework agreement with an international organisation. Individual assignments are commissioned separately; start date and workload are not guaranteed.\n • Predominantly remote; candidates may be based in any country. Travel to Paris and other client locations on request is mandatory. The client’s planning model estimates approximately 88% remote and 12% on-site; actual travel frequency and duration are not yet known.\n • Typical client working hours: Monday to Friday, 09:00–17:00 Paris time. Partial overlap is required.\n • Start dates are agreed individually. Typical preliminary studies last 2–4 weeks, model development 6–12 weeks, and complex systems 3–6 months.\n\n How to apply\n\n Submit your CV in English with relevant project examples, your current country, language levels, availability and expected rates in USD per 8-hour working day for remote and Paris-based work.\n Find more English Speaking Jobs in France on Arbeitnow",
+      "posted": "2026-12-19",
       "source": "Arbeitnow",
-      "score": 37,
+      "score": 42,
       "matched": [
+        "nlp",
         "llm",
-        "machine learning",
-        "python"
+        "evaluation"
       ],
-      "status": "new",
-      "apply_url": "https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809/application"
+      "status": "prepared",
+      "apply_url": "https://apply.workable.com/intetics-2/j/8E53CD034E/"
     }
   ]
 }

@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Senior Software Engineer - AI/ML",
+    "company": "mitratech",
+    "location": "",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 68,
+    "verdict": "apply",
+    "strengths": [
+      "Experience designing and evaluating LLM-as-a-judge metrics for Turkish summarization",
+      "Hands-on work with RAG-style pipelines and vector retrieval in research projects",
+      "Leadership in AI-focused labs and startups showing end-to-end system delivery"
+    ],
+    "gaps": [
+      "No documented production work with AWS Bedrock, SageMaker or Lambda",
+      "No explicit use of LangChain or similar agent orchestration libraries"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last few years building AI systems that combine language models with classic NLP. In my PhD work I created hybrid evaluation metrics that use LLMs as judges for Turkish text summarisation, a concrete example of the kind of automated evaluation framework you describe. At the same time I have built end-to-end pipelines that ingest documents, generate embeddings, retrieve relevant chunks and synthesize answers, mirroring a production RAG workflow.\n\nWhile leading the SmartLab Technology Center I turned research prototypes into usable tools, coordinating data quality checks, versioning prompts and monitoring model drift. This mirrors the full-lifecycle responsibilities of designing, deploying and maintaining AI services. My recent participation in COST projects on AI-driven medical imaging and dental age estimation gave me experience with secure, privacy-aware data handling and collaborative engineering across institutions.\n\nI have not yet worked with AWS Bedrock or LangChain in a commercial setting, but I have quickly adopted new cloud services in academic projects and I am sure I can bridge that gap. I look forward to bringing my blend of research rigor and practical system building to Mitratech's AI platform.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop AI systems that combine LLMs with classic NLP, building end-to-end pipelines and evaluation frameworks. My leadership in research labs shows I can take prototypes to production.",
+  "answers": {
+    "why_this_role": "The role matches my experience designing evaluation metrics with LLMs and building RAG pipelines, both of which I have done in my PhD and research projects.",
+    "why_this_organisation": "I appreciate Mitratech's focus on real-world AI solutions and its collaborative, globally dispersed team, which matches my work coordinating international research networks.",
+    "relevant_experience": "My PhD work created hybrid metrics that use LLMs as judges, and I built document ingestion and retrieval pipelines for medical AI projects, covering many steps of a production RAG system.",
+    "research_interests": "I am interested in trustworthy AI, explainable NLP and the practical deployment of large language models for domain-specific tasks such as medical summarisation.",
+    "additional_information": "I have led AI labs, co-founded a startup, and mentored students in AI, demonstrating both technical depth and leadership."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Senior Software Engineer - AI/ML",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Senior Software Engineer - AI/ML position. I look forward to discussing how my experience with LLM evaluation and RAG pipelines can contribute to Mitratech.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-20-mitratech-senior-software-engineer-ai-ml",
+  "url": "https://www.arbeitnow.com/jobs/companies/mitratech/senior-software-engineer-ai-ml-7227",
+  "apply_url": "https://job-boards.greenhouse.io/mitratech/jobs/8038251",
+  "created": "2026-12-20T10:49+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

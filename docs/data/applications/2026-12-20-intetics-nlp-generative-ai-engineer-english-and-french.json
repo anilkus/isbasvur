@@ -1,0 +1,50 @@
+{
+  "job": {
+    "title": "NLP / Generative AI Engineer (English and French)",
+    "company": "Intetics",
+    "location": "France (remote)",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 65,
+    "verdict": "maybe",
+    "strengths": [
+      "Hands-on research on LLM evaluation and summarization",
+      "Experience building AI systems for medical and Turkish text domains"
+    ],
+    "gaps": [
+      "No documented proficiency in French"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer with a PhD focus on trustworthy NLP and automatic summarization. In my recent work I designed evaluation metrics for LLM-generated summaries of Turkish medical texts and presented them at international workshops. This experience directly matches your need to assess response quality and reliability of language models.\n\nAt Toros University I co-founded SmartLab Technology Center, where I led projects that integrated LLMs with domain-specific data pipelines. I built prototype retrieval-augmented generation systems and documented the technical choices for reproducibility. My background in building end-to-end AI solutions, from data preparation to deployment, prepares me to develop the conversational applications you describe.\n\nI have worked in multilingual academic settings, taught courses in English, and communicated research results to international audiences. While my CV does not list French language certificates, I have basic knowledge of the language and am prepared to improve it quickly to meet the role's requirements.\n\nI am comfortable traveling when needed and can match my work hours to Paris time. I look forward to discussing how my expertise in trustworthy AI and practical system building can contribute to your projects.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop trustworthy NLP systems, from LLM evaluation to retrieval-augmented generation, and have led AI projects in academic and startup settings. My hands-on experience with summarization and AI reliability matches your need for reliable language-model solutions.",
+  "answers": {
+    "why_this_role": "",
+    "why_this_organisation": "",
+    "relevant_experience": "",
+    "research_interests": "",
+    "additional_information": ""
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for NLP / Generative AI Engineer",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the NLP / Generative AI Engineer position. I have included details on my relevant projects, language skills, and availability.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-20-intetics-nlp-generative-ai-engineer-english-and-french",
+  "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-nlp-generative-ai-engineer-english-and-french-france-150455",
+  "apply_url": "https://apply.workable.com/intetics-2/j/8E53CD034E/",
+  "created": "2026-12-20T10:49+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
