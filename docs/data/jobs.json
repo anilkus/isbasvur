@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T10:49+00:00",
-  "count": 4,
+  "updated": "2026-12-21T12:57+00:00",
+  "count": 3,
   "errors": [],
   "jobs": [
     {
@@ -43,25 +43,6 @@
       ],
       "status": "prepared",
       "apply_url": "https://job-boards.greenhouse.io/mitratech/jobs/8038251"
-    },
-    {
-      "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",
-      "company": "grafanalabs",
-      "location": "",
-      "url": "https://www.arbeitnow.com/jobs/companies/grafanalabs/staff-machine-learning-engineer-ai-models-grafana-ai-ml-germany-remote-350041",
-      "description": "<div class=\"content-intro\"><p>Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at <u><span><a href=\"http://grafana.com\" target=\"_blank\">grafana.com</a></span></u> and follow us on <u><span><a href=\"https://www.linkedin.com/company/grafana-labs/\" target=\"_blank\">LinkedIn</a></span></u> and <u><span><a href=\"https://twitter.com/grafana\" target=\"_blank\">X</a></span></u><u>.</u></p>\n<p>We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do.</p>\n<p>You may not meet every requirement, and that’s okay. If this role excites you, we’d love you to raise your hand for what could be a truly career-defining opportunity.</p></div><p><strong>This is a remote opportunity and we would be interested in applicants from Germany.&nbsp;</strong></p>\n<h2>Staff Machine Learning Engineer - AI Models&nbsp;</h2>\n<p><strong>The Opportunity:&nbsp;</strong></p>\n<p>At Grafana, we build observability tools that help users understand, respond to, and improve their systems – regardless of scale, complexity, or tech stack. The Grafana AI team plays a key role in this mission. We’re building specialized models, including Grafana O11y Qwen and Gavel, to help agents work with observability data and help teams evaluate whether those agents did what users asked.<br><br>What makes our team different is how we work: we operate with a high degree of autonomy and ownership, both as individuals and as a team. Engineers are empowered to make decisions, move quickly, and validate ideas early – while being supported by a deeply collaborative culture that values curiosity, feedback, and cross-functional partnership.<br><br>We’re looking for a Staff Machine Learning Engineer with hands-on experience training and fine-tuning models, strong engineering skills, and a passion for experimentation. You’ll work across training data, model development, evaluation, and deployment, partnering with our AI product and engineering teams to turn experiments into useful models. Our focus is adapting capable models to specific problems our products and users face. You’ll help shape this work as we invest in models for our products and open-weight releases for our community.</p>\n<p>Curious about what it's like to build AI at Grafana? Learn more about the team's philosophy, culture, and approach <a href=\"https://medium.com/grafana-labs/how-we-build-ai-at-grafana-labs-small-steps-that-add-up-to-actually-useful-ai-2dcd7b2b3184\">here</a>.</p>\n<p><strong>What You’ll Be Doing:</strong></p>\n<ul>\n<li><strong>Train and fine-tune models:</strong> Develop specialized models for observability tasks and agent evaluation. Select base models, run training experiments, and improve capabilities such as tool use, telemetry querying, dashboard creation, and incident investigation.</li>\n<li><strong>Build better training data:</strong> Develop pipelines to generate, curate, and validate synthetic datasets, including multi-step agent sessions with tool calls and results. Use model failures to id",
-      "posted": "2026-12-18",
-      "source": "Arbeitnow",
-      "score": 45,
-      "matched": [
-        "evaluation",
-        "machine learning",
-        "pytorch",
-        "hugging face",
-        "python"
-      ],
-      "status": "prepared",
-      "apply_url": "https://job-boards.greenhouse.io/grafanalabs?error=true"
     },
     {
       "title": "NLP / Generative AI Engineer (English and French)",
