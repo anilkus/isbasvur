@@ -1,5 +1,49 @@
 [
   {
+    "id": "2026-12-23-vesoma-ai-research-engineer-applied-ai",
+    "url": "https://www.arbeitnow.com/jobs/companies/vesoma/ai-research-engineer-applied-ai-garching-bei-munchen-366623",
+    "title": "AI Research Engineer - Applied AI",
+    "company": "Vesoma",
+    "score": 68,
+    "verdict": "maybe",
+    "created": "2026-12-23T12:19+00:00",
+    "status": "ready",
+    "method": "form"
+  },
+  {
+    "id": "2026-12-23-intetics-data-scientist-part-time",
+    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-part-time-french-english-france-496534",
+    "title": "Data Scientist (Part-Time)",
+    "company": "Intetics",
+    "score": 70,
+    "verdict": "maybe",
+    "created": "2026-12-23T12:18+00:00",
+    "status": "ready",
+    "method": "unknown"
+  },
+  {
+    "id": "2026-12-23-intetics-machine-learning-engineer-part-time",
+    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-machine-learning-engineer-part-time-french-english-france-154718",
+    "title": "Machine Learning Engineer (Part-Time)",
+    "company": "Intetics",
+    "score": 70,
+    "verdict": "apply",
+    "created": "2026-12-23T12:18+00:00",
+    "status": "ready",
+    "method": "unknown"
+  },
+  {
+    "id": "2026-12-23-assemblyai-senior-research-engineer-evaluations",
+    "url": "https://www.arbeitnow.com/jobs/companies/assemblyai/senior-research-engineer-evaluations-germany-3748",
+    "title": "Senior Research Engineer, Evaluations",
+    "company": "AssemblyAI",
+    "score": 70,
+    "verdict": "maybe",
+    "created": "2026-12-23T12:17+00:00",
+    "status": "ready",
+    "method": "unknown"
+  },
+  {
     "id": "2026-12-20-university-of-west-bohemia-faculty-of-electrical-engineering",
     "url": "https://www.academicjobs.com/university-jobs/researcher-in-large-language-models-llm-and-knowledge-systems-plzen-mesto-plzensky-kraj/1000453",
     "title": "Researcher in Large Language Models (LLM) and Knowledge Systems",

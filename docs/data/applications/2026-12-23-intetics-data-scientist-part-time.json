@@ -1,0 +1,50 @@
+{
+  "job": {
+    "title": "Data Scientist (Part-Time)",
+    "company": "Intetics",
+    "location": "Remote, France",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 70,
+    "verdict": "maybe",
+    "strengths": [
+      "Python data science projects, statistical modeling, machine learning experience",
+      "Strong SQL and data preprocessing skills"
+    ],
+    "gaps": [
+      "Professional proficiency in French"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer with a PhD focus on natural language processing and trustworthy AI. In my recent research I built machine-learning pipelines that clean, transform, and model large text corpora, and I evaluated model robustness using statistical tests and cross-validation. At Toros University I led a department while managing several data-driven projects, including a utility-model for smart refrigerators that required extensive feature engineering and SQL data handling.\n\nMy work on hybrid summarization metrics involved exploratory data analysis, custom feature creation, and rigorous model validation, all documented with version control and reproducible notebooks. I have presented these results at international workshops, demonstrating my ability to explain technical findings to both specialist and broader audiences.\n\nI enjoy independent problem solving and can adapt quickly to new domains, which fits the flexible, assignment-based nature of this role. While I am fluent in English, I am currently improving my French and can communicate effectively in a bilingual environment.\n\nI look forward to contributing my data-science expertise to your client's projects and delivering reliable, actionable insights.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "Computer engineer and lecturer with strong Python, SQL, and ML experience, proven in research and industry projects, seeking part-time data science assignments.",
+  "answers": {
+    "why_this_role": "The role offers flexible, project-based work that matches my experience building and evaluating machine-learning models for real-world problems while allowing me to continue my academic duties.",
+    "why_this_organisation": "Intetics connects specialists with international clients, providing the kind of diverse data challenges I enjoy tackling across sectors.",
+    "relevant_experience": "I developed end-to-end NLP pipelines for Turkish summarization, handling data cleaning, feature engineering, model training, and rigorous validation. I also led a smart-refrigerator utility-model project that required complex SQL queries and statistical analysis.",
+    "research_interests": "My research focuses on explainable AI, trustworthy machine learning, and applying NLP to medical texts, all of which involve the statistical and experimental methods required for this role.",
+    "additional_information": "I have completed a CISPA-ELLIS Summer School on Trustworthy AI and regularly use reproducible research tools such as Git and experiment tracking platforms."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Data Scientist (Part-Time)",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Data Scientist (Part-Time) position. I have highlighted my Python, SQL, and machine learning experience, as well as my research background.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-23-intetics-data-scientist-part-time",
+  "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-part-time-french-english-france-496534",
+  "apply_url": "https://apply.workable.com/intetics-2/j/A4BE258A07/",
+  "created": "2026-12-23T12:18+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

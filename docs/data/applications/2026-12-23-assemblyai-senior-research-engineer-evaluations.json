@@ -1,0 +1,51 @@
+{
+  "job": {
+    "title": "Senior Research Engineer, Evaluations",
+    "company": "AssemblyAI",
+    "location": "Germany",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 70,
+    "verdict": "maybe",
+    "strengths": [
+      "Hands-on evaluation of NLP and AI models, including human-centered metrics and confidence intervals",
+      "Strong Python experience and building evaluation pipelines for research projects",
+      "Leadership in academic research, coordinating projects and presenting results"
+    ],
+    "gaps": [
+      "No direct experience with speech or audio generation evaluation such as TTS or duplex models"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI have spent the last several years designing and running evaluation frameworks for AI systems in the health and language domains. In my PhD work I built human-centered metrics for Turkish text summarisation and compared them against automatic scores, always reporting confidence intervals and highlighting when differences were not statistically significant. This mirrors the paired-comparison and tie-reporting approach you describe for TTS and duplex models.\n\nMy research projects at COST and at university labs required me to write Python pipelines that processed large data streams, integrate with APIs, and generate reproducible benchmark reports. I also led a team that created an evaluation set for clinical AI, turning user-pain points into measurable targets and explaining the results to both technical and non-technical stakeholders.\n\nBeyond the technical work, I have coordinated international research activities and mentored students, which has sharpened my ability to communicate complex evaluation results clearly. I look forward to bringing this experience to AssemblyAI and help build robust, trusted evaluation tools for your voice models.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I design and run rigorous evaluation pipelines for AI models, turning user pain points into measurable targets. My recent work on human-centered metrics for NLP and strong Python skills align with AssemblyAI's need for trusted TTS and duplex evaluations.",
+  "answers": {
+    "why_this_role": "I enjoy turning complex model outputs into clear, actionable metrics. Your focus on building trusted evaluation suites for voice AI matches my experience creating human-centered evaluation frameworks for language models.",
+    "why_this_organisation": "AssemblyAI's scale and emphasis on meritocracy appeal to me. Working on real-world voice applications at the level you describe would let my evaluation work have immediate impact.",
+    "relevant_experience": "I built human-centered evaluation metrics for Turkish summarisation, ran paired comparisons with confidence intervals, and created pipelines in Python that processed large datasets. I also led evaluation efforts for clinical AI, translating user needs into benchmark sets.",
+    "research_interests": "My research centers on trustworthy AI, explainable evaluation methods, and applying NLP techniques to medical and language preservation problems. Extending these ideas to speech evaluation is a natural next step.",
+    "additional_information": "I have presented my work at international workshops and have experience coordinating multi-institution projects, which prepares me for cross-team collaboration."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Senior Research Engineer, Evaluations",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Senior Research Engineer, Evaluations position. I look forward to discussing how my experience in AI evaluation can contribute to AssemblyAI.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-23-assemblyai-senior-research-engineer-evaluations",
+  "url": "https://www.arbeitnow.com/jobs/companies/assemblyai/senior-research-engineer-evaluations-germany-3748",
+  "apply_url": "https://job-boards.greenhouse.io/assemblyai/jobs/4765046005?gh_src=p3nlmzbo5us",
+  "created": "2026-12-23T12:17+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

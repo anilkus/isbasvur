@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "AI Research Engineer - Applied AI",
+    "company": "Vesoma",
+    "location": "Munich, Germany",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 68,
+    "verdict": "maybe",
+    "strengths": [
+      "hands-on AI projects in medical and trust-focused domains",
+      "experience turning research prototypes into usable tools and managing pilots",
+      "project leadership in academic and startup settings"
+    ],
+    "gaps": [
+      "no direct experience with robot manipulation or reinforcement learning",
+      "no background in industrial automation"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer who has spent the last few years building AI systems that are explainable and ready for real use. In my PhD work I created hybrid evaluation metrics for Turkish summarisation, a task that required turning novel ideas into reliable software pipelines. At Toros University I led the SmartLab Technology Center, where I turned research prototypes into products, coordinated pilots with external partners, and managed the full data-to-deployment loop.\n\nMy recent publications on trustworthy AI for clinical systems and on LLM-based evaluation show that I can diagnose why a model fails and improve it with better data and training, a skill that matches your need to harden learning-based methods for the shop floor. I have also coordinated international projects under COST, handling data privacy and integration across teams, which prepares me to work closely with hardware and controls groups.\n\nWhile I have not yet programmed robot manipulators, I bring a strong record of moving AI from lab results to field trials, and I look forward to applying that experience to embodied AI in manufacturing.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I turn AI research into reliable tools, leading pilots and data loops in medical and trust-focused projects. My experience building and hardening prototypes fits the move from lab to factory that Vesoma needs.",
+  "answers": {
+    "why_this_role": "The role asks for turning learning methods into robust field solutions. My work on trustworthy AI required diagnosing failures, improving data pipelines, and delivering pilot deployments, which aligns directly with that goal.",
+    "why_this_organisation": "Vesoma's focus on trustworthy embodied AI matches my research on explainable and reliable AI systems for real-world use.",
+    "relevant_experience": "Led SmartLab Technology Center, converting research prototypes into products and running pilots with external partners; published on human-centered evaluation of clinical AI, showing ability to harden models for deployment.",
+    "research_interests": "I am interested in trustworthy AI, evaluation metrics, and bridging the gap between research and production, especially in safety-critical settings.",
+    "additional_information": ""
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "form",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for AI Research Engineer - Applied AI",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the AI Research Engineer position. I look forward to discussing how my experience in turning AI research into reliable field solutions can contribute to Vesoma.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-23-vesoma-ai-research-engineer-applied-ai",
+  "url": "https://www.arbeitnow.com/jobs/companies/vesoma/ai-research-engineer-applied-ai-garching-bei-munchen-366623",
+  "apply_url": "https://jobs.ashbyhq.com/vesoma/b69cad67-cf04-4104-9e18-9934d1130ab6/application",
+  "created": "2026-12-23T12:19+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

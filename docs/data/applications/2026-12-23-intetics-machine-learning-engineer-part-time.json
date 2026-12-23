@@ -1,0 +1,51 @@
+{
+  "job": {
+    "title": "Machine Learning Engineer (Part-Time)",
+    "company": "Intetics",
+    "location": "Remote, France",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 70,
+    "verdict": "apply",
+    "strengths": [
+      "NLP and trustworthy AI research with hands-on model development",
+      "Python programming and experience with ML frameworks such as PyTorch and scikit-learn",
+      "Proven ability to lead projects from feasibility studies to prototype deployment"
+    ],
+    "gaps": [
+      "No documented professional proficiency in French"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and lecturer with a strong background in natural language processing and trustworthy AI. In my PhD work I built hybrid evaluation metrics for Turkish summarisation, training and fine-tuning large language models and validating them on medical texts. This required end-to-end pipelines: data preparation, model training with PyTorch, performance testing and deployment of a web-service API for researchers to use.\n\nAt Toros University I led the SmartLab Technology Center, where I turned research prototypes into production tools, including an LLM-based disinformation detector and a smart-refrigerator monitoring system. Both projects involved designing the full architecture, writing Python code, integrating APIs and ensuring scalability.\n\nMy experience coordinating international academic projects and teaching AI courses shows I can explain technical choices to diverse stakeholders and produce clear documentation. I am comfortable working remotely, matching my schedule with European business hours, and I can travel to Paris when needed.\n\nI look forward to contributing my practical ML expertise and research mindset to your client's AI initiatives.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "I develop end-to-end machine learning solutions, from research prototypes to production APIs. My PhD work on hybrid summarisation metrics and my leadership of SmartLab's AI projects gave me hands-on experience with Python, PyTorch, model fine-tuning and deployment. I can design robust AI architectures, write clear technical documentation, and work remotely while matching European business hours.",
+  "answers": {
+    "why_this_role": "The role matches my experience building AI prototypes, evaluating model performance and deploying them as services. I enjoy turning research ideas into practical tools that improve decision-making, which is exactly what the project requires.",
+    "why_this_organisation": "The client's focus on data-driven decision-making across a global organization matches my work on trustworthy AI for clinical and medical domains. I am motivated to help such an organization benefit from reliable AI solutions.",
+    "relevant_experience": "I led the development of an LLM-based disinformation detector and a hybrid summarisation system, both involving Python, PyTorch, API integration and production testing. I also managed AI components of a smart-refrigerator utility model, covering data handling, model training and deployment.",
+    "research_interests": "My research centres on explainable and trustworthy AI, especially for health-related text data. I aim to create models that are both accurate and transparent, supporting real-world applications.",
+    "additional_information": "I have taught AI and programming courses since 2019, coordinating international academic activities and Erasmus programs. I am fluent in English and have basic knowledge of French, which I am actively improving."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Machine Learning Engineer (Part-Time)",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Machine Learning Engineer (Part-Time) role. I have highlighted my experience in end-to-end ML development, Python programming and AI architecture design.\n\nThank you for considering my application.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-23-intetics-machine-learning-engineer-part-time",
+  "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-machine-learning-engineer-part-time-french-english-france-154718",
+  "apply_url": "https://apply.workable.com/intetics-2/j/A65D52549A/",
+  "created": "2026-12-23T12:18+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
