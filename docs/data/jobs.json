@@ -1,49 +1,8 @@
 {
-  "updated": "2026-12-24T12:25+00:00",
-  "count": 6,
+  "updated": "2026-12-25T12:11+00:00",
+  "count": 2,
   "errors": [],
   "jobs": [
-    {
-      "title": "Machine Learning Engineer (m/f/d)",
-      "company": "Hilobyaktiia",
-      "location": "Switzerland (remote)",
-      "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
-      "description": "About Hilo by Aktiia \n High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of their health.\n We're a venture-backed scale-up with $96M raised from investors in Europe and the US. Rooted in 18 years of research at the Swiss Center for Electronics and Microtechnology (CSEM), our device is the world's only medically accurate, cuffless, continuous blood pressure monitor for daily use, clinically validated and CE Marked as a Class IIa medical device, now available in 12 countries. In July 2026, we launched in the US.\n We're a remote-first company headquartered in Neuchâtel, Switzerland, united by our passion for impact and innovation. Applicants must already hold a valid visa or work permit for their country of residence, as Hilo is not able to provide visa sponsorship. \n\n Role overview \n We are looking for a Machine Learning Engineer to join the Algorithm Team at Hilo and contribute to the development of next-generation algorithms for continuous, non-invasive cardiovascular monitoring.\n The successful candidate will work at the intersection of machine learning, biomedical signal processing, and statistical modelling. The role involves designing scalable data processing and machine learning pipelines, supporting on the advancement of robust algorithms, and translating scientific research into reliable solutions for real-world healthcare applications.\n We are looking for someone with strong scientific curiosity, analytical thinking, and software development skills who is comfortable working with complex physiological data and solving challenging engineering problems.\n\n Core responsibilities \n Design, implement, and maintain end-to-end data processing and machine learning pipelines.\n Translate scientific research and experimental findings into reliable, maintainable, and production-ready solutions.\n Own the testing, deployment, and monitoring of algorithms in production environments.\n Design, develop, train, optimise, and validate machine learning and statistical models for biomedical and physiological applications.\n Develop signal processing, feature extraction, and signal quality assessment methods for physiological time-series data.\n Investigate new scientific and algorithmic approaches to improve model accuracy, robustness, reliability, and generalisation across diverse populations.\n Perform exploratory data analysis, statistical analysis, and systematic evaluation of algorithm performance.\n Ensure code quality, computational efficiency, reproducibility, testing, and technical documentation.\n Collaborate with algorithm engineers, software engineers, data engineers, and clinical scientists.\n Requirements \n Required Skills and Qualifications \n A completed Master's degree or PhD in a quantitative discipline (e.g. machine learning, statistics, mathematics, computer science, engineering, physics, biomedical engineering).\n At least 3 years work experience post-doctorate or at least 5 years post-master's degree in a relevant position, preferably in industry.\n Advanced Python for scientific computing, data processing, visualisation, and machine learning, with strong software engineering practice: modular architecture, object-oriented programming, Git, unit and integration testing, technical documentation.\n Strong knowledge of machine learning, deep learning, signal processing, and time-series analysis, with hands-on experience in libraries such as PyTorch, TensorFlow, scikit-learn, XGBoost.\n Experience designing, developing, and maintaining reproducible, scalable data processing and machine learning pipelines.\n Statistical modelling and inference (quantifying uncertainty, accounting for variability, engineering features, interpreting experimental results), and the ability to formulate scientific and engineering challenges as mathematical problems with robust computational solut",
-      "posted": "2026-12-18",
-      "source": "Arbeitnow",
-      "score": 55,
-      "matched": [
-        "evaluation",
-        "machine learning",
-        "deep learning",
-        "pytorch",
-        "python",
-        "research",
-        "robustness"
-      ],
-      "status": "prepared",
-      "apply_url": "https://apply.workable.com/hilobyaktiia/j/07F4673182/"
-    },
-    {
-      "title": "Senior Research Engineer, Evaluations",
-      "company": "AssemblyAI",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/assemblyai/senior-research-engineer-evaluations-germany-3748",
-      "description": "Why AssemblyAI \n\n AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice applications. We have a lab, and we also power our own models in our own proprietary inference environment. Our models serve 500M+ inference calls monthly, and process nearly 2 million hours of audio daily. The Voice AI space is at an inflection point; we're looking for the best talent we can find to join a rapidly scaling team that's defining the future of the industry.\n\n We are one of the most capital-efficient AI companies on the planet - and are rapidly approaching $1M ARR per employee. We sit among the top 5 most revenue-dense teams within the fastest-growing AI companies today. We have thousands of customers building with us including the top startups and world-renowned enterprises, and are serving at tremendous scale: we process nearly 2 million hours of audio daily and handle more than 15 million API calls every day. This is a rare growth-stage opportunity where the business is proven, the revenue is durable, and the growth trajectory is steep and getting steeper. We have a super flat culture and expect our employees to be deeply intimate with the details at all levels.\n\n If you've ever felt buried under layers of bureaucracy, starved of real ownership, or frustrated watching your work disappear into a slow-moving org, AssemblyAI is built differently. The company operates as a true meritocracy, with no heavy planning or approval processes and no gatekeeping on the tools or information you need. For anyone who genuinely cares about voice AI, not as a trend to chase, but as a technology to build, this is the place where the most interesting problems at the most interesting scale are being solved by a team small enough that you'll actually know everyone's name.\n About the Role \n\n Our text to speech and Duplex speech-to-speech models are getting better fast, and measuring them is hard. No single number tells you whether a voice sounds right or a conversation feels natural. Listening tests are slow and noisy, and public benchmarks for full-duplex conversation are only starting to appear.\n\n You'll own evaluation for both. You'll sit inside the TTS and Duplex research teams, in their planning and checkpoint reviews, and give them fast, trusted answers to one question: is this model actually better, and by how much? The teams own training and what ships. You own the measurement, and your benchmarks become the targets they climb. You'll report to our Evals Lead and help shape a small, early Evaluations team.\n\n What You'll Do \n\n Build the scorecard: bring TTS into our standard evaluation suite and stand up the first Duplex evals, across quality, time to first audio, turn-taking and barge-in.\n\n Compare every checkpoint: run paired comparisons against the last checkpoint and against other TTS and speech-to-speech providers, with confidence intervals that say when a win is real and when it's a tie.\n\n Measure what people hear: design listening tests that hold up, and check automatic metrics for intelligibility, naturalness, speaker similarity and pronunciation against human judgement. Drop the ones that don't track it.\n\n Turn customer pain into targets: build eval sets from how customers use voice agents (contact centers, healthcare, names and numbers, interruptions, noisy lines), run the evals behind each launch, and explain the numbers to customers alongside our Evals Lead.\n\n What You'll Need \n\n Have evaluated speech or audio generation hands on (TTS, voice agents or spoken dialogue), including listening tests and how they go wrong\n\n Work fluently with paired comparisons, confidence intervals and rater agreement, and would rather report a tie than a win the data can't support\n\n Write strong Python and PyTorch, and build pipelines that run at scale against live APIs\n\n Go looking for failure modes and turn them into benchmarks a team can iterate on\n\n Can explain an eval and its caveats to a researcher, a product manager or a c",
-      "posted": "2026-12-22",
-      "source": "Arbeitnow",
-      "score": 46,
-      "matched": [
-        "llm",
-        "evaluation",
-        "multilingual",
-        "pytorch",
-        "python",
-        "research"
-      ],
-      "status": "prepared",
-      "apply_url": "https://job-boards.greenhouse.io/assemblyai/jobs/4765046005?gh_src=p3nlmzbo5us"
-    },
     {
       "title": "Machine Learning Engineer (Part-Time | French & English)",
       "company": "Intetics 2",
@@ -84,47 +43,6 @@
       ],
       "status": "prepared",
       "apply_url": "https://apply.workable.com/intetics-2/j/A4BE258A07/"
-    },
-    {
-      "title": "AI Research Engineer - Applied AI",
-      "company": "Vesoma",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/vesoma/ai-research-engineer-applied-ai-garching-bei-munchen-366623",
-      "description": "About us\n We are building a global leader in physical AI, anchored in Europe’s strongest robotics heritage. Founded by entrepreneurs with backgrounds in scaling digital products and advanced robotics, the team is bolstered by senior leadership from top-tier AI research labs and industrial tech companies.\n Driven by a mission to create versatile and trustworthy embodied AI for physical labor, we fuse deep engineering mastery in AI and mechatronics with a rapid-execution culture. We are addressing the labor shortage by closing the gap to production-grade deployment. This means building the trusted alternative: robots that are safe, secure, and engineered to automotive standards of scale and durability.\n We are well-capitalized and now assembling our team.\n Our Locations: Vesoma has two main locations: Munich, Germany and Limassol, Cyprus. This pan-European setup represents our core ambition of building a European technology leader, gives us a great talent base and a strong corporate structure.\n Your mission \n As an AI Research Engineer in our newly formed Applied AI team, you join us at a critical moment and make robot learning hold up in production: you harden self-learning methods until they run robustly in pilot projects on the production lines of German manufacturers. Applied AI is where our robots leave the lab: the team supports AI research by turning newly developed methods into capabilities that prove their value on a customer's production line. You help turn early concepts into working prototypes, find out where they break under real conditions, and close that gap, in our lab and on the shop floor. We welcome researchers and engineers from robot learning and machine learning; experience with AI projects in industry and a background in industrial automation are highly valued. The bar is a robot that still does its job at the end of the shift, by the customer's own measurement.\n Key responsibilities \n Hardening for the field: Take learning-based methods for manipulation and whole-body control (reinforcement learning, imitation learning and learning from interaction) from first results in the lab to a system that holds up on a real production task, shift after shift.\n\n Robustness: Find out why a policy fails under real conditions, such as part variation, lighting, timing or wear, and remove the cause with better data, training and methods, not with a patch for one case.\n\n Pilots in manufacturing: Bring the system into pilot projects with German industrial customers: work in our lab and at the customer's plant, and get the robot through factory and site acceptance against the agreed performance and reliability targets.\n\n Prototyping: Turn research ideas and new papers into working prototypes quickly, in simulation and on physical robots, wherever a use case needs a capability we do not have yet.\n\n Evaluation in the field: Build evaluation that predicts performance on the line: strong baselines, ablations and long runs that measure success rate, cycle time and interventions, so decisions rest on evidence rather than impressions.\n\n Learning on site: Help build the data and training loop that lets a deployed robot keep improving from experience, and test every update thoroughly so the customer sees only progress.\n\n Research and product link: Partner with AI research and the hardware, controls and platform teams: return hard findings from the field to research, make sure what is learned in simulation transfers to the robot, and hand over field-tested components to product.\n\n Your profile \n We seek builders ready to move beyond demos to real-world deployment: people who value precision and reliability as much as innovation.\n Background: A PhD, or an MSc plus 3+ years of research and development experience, in machine learning or robotics, ideally with a track record in robot learning. Publications at top venues such as CoRL, RSS, ICRA, NeurIPS or ICML are a plus.\n\n Learning methods: Hands-on experience with reinforcement learnin",
-      "posted": "2026-12-22",
-      "source": "Arbeitnow",
-      "score": 40,
-      "matched": [
-        "evaluation",
-        "machine learning",
-        "deep learning",
-        "pytorch",
-        "python",
-        "research",
-        "robustness"
-      ],
-      "status": "prepared",
-      "apply_url": "https://jobs.ashbyhq.com/vesoma/b69cad67-cf04-4104-9e18-9934d1130ab6/application"
-    },
-    {
-      "title": "Senior Research Engineer, Performance",
-      "company": "AssemblyAI",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/assemblyai/senior-research-engineer-performance-germany-25702",
-      "description": "Why AssemblyAI \n\n AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice applications. We have a lab, and we also power our own models in our own proprietary inference environment. Our models serve 500M+ inference calls monthly, and process nearly 2 million hours of audio daily. The Voice AI space is at an inflection point; we're looking for the best talent we can find to join a rapidly scaling team that's defining the future of the industry.\n\n We are one of the most capital-efficient AI companies on the planet - and are rapidly approaching $1M ARR per employee. We sit among the top 5 most revenue-dense teams within the fastest-growing AI companies today. We have thousands of customers building with us including the top startups and world-renowned enterprises, and are serving at tremendous scale: we process nearly 2 million hours of audio daily and handle more than 15 million API calls every day. This is a rare growth-stage opportunity where the business is proven, the revenue is durable, and the growth trajectory is steep and getting steeper. We have a super flat culture and expect our employees to be deeply intimate with the details at all levels.\n\n If you've ever felt buried under layers of bureaucracy, starved of real ownership, or frustrated watching your work disappear into a slow-moving org, AssemblyAI is built differently. The company operates as a true meritocracy, with no heavy planning or approval processes and no gatekeeping on the tools or information you need. For anyone who genuinely cares about voice AI, not as a trend to chase, but as a technology to build, this is the place where the most interesting problems at the most interesting scale are being solved by a team small enough that you'll actually know everyone's name.\n About the Role \n\n You'll join the Research team as the engineer who makes our models cheap and fast to train and serve. Our speech and text models run on several generations of NVIDIA data-centre GPUs, and each model behaves differently on each card. Your job is to find what limits a system on a given GPU, remove it, and prove on our evaluation suite that accuracy held. The work is making the models we have faster and cheaper, not building new ones. The goal we hold ourselves to is an order-of-magnitude cut in cost to serve.\n\n The ideal candidate is a systems engineer and an ML engineer in one person. You can read a profiler trace, a serving engine's scheduler and the host code that feeds it. You can also change the model itself: quantise it, distil it, or train a smaller component that makes decoding cheaper. You measure before you change anything, change one thing at a time, and distrust a gain you can't explain.\n\n What You'll Do \n\n Cut the cost of serving, across products. Profile models under production load and name the one constraint that limits each; lower precision where it pays; build faster decoding paths; tune the serving engine for each GPU type.\n\n Fix the system around the model. Follow a request from the socket to the GPU and back, raise the number of concurrent streams per GPU at a fixed latency, and cut cold-start time.\n\n Change the model when the system isn't enough. Train the changes that make inference cheaper: distillation, pruning, quantisation-aware training and components for faster decoding.\n\n Speed up training and data pipelines, from input pipelines to individual operators.\n\n Make performance something every team can do. Build automated tooling, much of it run by coding agents, and work with researchers from a model's first design review\n\n What You'll Bring \n\n GPU inference at depth: CUDA, PyTorch internals, and a serving engine such as vLLM or TensorRT from the inside\n\n Systems engineering: you've debugged a service where the GPU sat idle because the host couldn't feed it\n\n Model-level depth: you've quantised and calibrated transformers, and distilled, pruned or fine-tuned them yourself\n\n Discipline in measurement: a noise floor be",
-      "posted": "2026-12-22",
-      "source": "Arbeitnow",
-      "score": 36,
-      "matched": [
-        "llm",
-        "evaluation",
-        "pytorch",
-        "transformers",
-        "python",
-        "research"
-      ],
-      "status": "new",
-      "apply_url": "https://job-boards.greenhouse.io/assemblyai/jobs/4765044005?gh_src=rb1q269g5us"
     }
   ]
 }
