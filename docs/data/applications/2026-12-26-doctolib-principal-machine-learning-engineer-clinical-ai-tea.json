@@ -1,0 +1,53 @@
+{
+  "job": {
+    "title": "Principal Machine Learning Engineer - Clinical AI teams",
+    "company": "Doctolib",
+    "location": "Paris",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 68,
+    "verdict": "maybe",
+    "strengths": [
+      "PhD research on clinical NLP and trustworthy AI",
+      "Publications on evaluation metrics for medical AI systems",
+      "Leadership experience as department head and project manager"
+    ],
+    "gaps": [
+      "Less than 10 years of ML/AI experience",
+      "No documented production deployment on AWS or GCP",
+      "No explicit work with EU healthcare regulations"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and PhD candidate who has spent the last few years building NLP tools for medical texts. My thesis created hybrid evaluation metrics for Turkish summarisation, and I presented a human-centred evaluation framework for clinical AI at the ELSA workshop in Heidelberg. Those projects required designing metrics, running large-scale experiments, and ensuring reproducibility, all skills that match the evaluation framework Doctolib needs.\n\nAt Toros University I led the Computer Technologies department and co-founded the SmartLab Technology Center. In that role I coordinated multi-disciplinary teams, set technical standards, and guided senior engineers on architecture decisions. I also managed a COST research network on AI-driven dental age estimation, where I defined data-management and privacy workflows across several institutions.\n\nMy recent work on explainable AI for detecting disinformation in Turkish news and on trustworthy NLP for clinical applications demonstrates a strong grasp of both model development and the regulatory concerns of healthcare data. I have published several papers on these topics and have experience presenting to both academic and industry audiences.\n\nI will bring my research background, leadership experience, and practical AI engineering skills to Doctolib's Clinical AI teams.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "Researcher in clinical NLP with leadership experience, ready to shape AI standards at Doctolib.",
+  "answers": {
+    "why_this_role": "The role focuses on building cross-team ML architecture and rigorous evaluation, which matches my work on hybrid evaluation metrics for medical summarisation and my experience defining standards in research networks.",
+    "why_this_organisation": "Doctolib's commitment to ethical AI in healthcare matches my focus on trustworthy, explainable models for clinical use.",
+    "relevant_experience": "I led a department and a technology centre, coordinated international AI projects, and published on evaluation of clinical AI systems. I also co-founded a startup delivering AI-driven solutions.",
+    "research_interests": "My interests lie in trustworthy clinical NLP, model evaluation, and integrating AI safely into healthcare workflows.",
+    "additional_information": "I have experience mentoring diverse teams and presenting research to both academic and industry audiences."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "unknown",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Principal Machine Learning Engineer - Clinical AI teams",
+    "body": "Dear Hiring Committee,\n\nPlease find attached my CV and cover letter for the Principal Machine Learning Engineer position. I look forward to discussing how my background in clinical NLP and AI leadership can contribute to Doctolib.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-26-doctolib-principal-machine-learning-engineer-clinical-ai-tea",
+  "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/principal-machine-learning-engineer-clinical-ai-teams-levallois-perret-44877",
+  "apply_url": "https://jobs.ashbyhq.com/doctolib/84db7696-195b-4bfd-a154-95e094aac056/application",
+  "created": "2026-12-26T11:40+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}

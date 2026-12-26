@@ -1,0 +1,52 @@
+{
+  "job": {
+    "title": "Staff AI Engineer - Python",
+    "company": "Doctolib",
+    "location": "Nantes",
+    "deadline": "",
+    "language": "en"
+  },
+  "fit": {
+    "score": 78,
+    "verdict": "apply",
+    "strengths": [
+      "Extensive experience with Python and AI research",
+      "Hands-on work on trustworthy AI for clinical texts",
+      "Leadership in academic projects and product-like prototypes"
+    ],
+    "gaps": [
+      "No documented production-grade agentic LLM system shipped",
+      "Limited explicit experience with CI/CD pipelines in a commercial setting"
+    ]
+  },
+  "cover_letter": "Dear Hiring Committee,\n\nI am a computer engineer and PhD candidate who has spent the last several years building AI tools for health and language tasks. In my MSc project I created an automatic summarisation system for medical papers using deep learning, and my recent work evaluates LLM-based metrics for Turkish clinical text. Both projects required designing evaluation pipelines, writing Python code for model training and inference, and testing on real-world datasets.\n\nAt Toros University I led a department while managing the SmartLab Technology Center, where we turned research prototypes into usable software. I co-founded a startup that delivered an LLM-powered platform for anonymous workplace reporting, handling the full stack from model integration to user-facing APIs. These experiences taught me to ship AI features, monitor performance, and iterate based on production feedback.\n\nI have taught Python and AI courses since 2019, mentoring students in best-practice coding, automated testing and version control. My recent participation in the CISPA-ELLIS Trustworthy AI summer school sharpened my focus on safety guardrails and observability, which matches Doctolib's emphasis on secure, privacy-by-design systems.\n\nI look forward to bringing my research background and practical engineering skills to help build reliable, patient-centric AI products at Doctolib.\n\nBest regards,\nAnıl Kuş",
+  "short_pitch": "AI researcher and Python developer with a track record in medical NLP, trustworthy AI, and turning prototypes into usable tools. Experienced leader, educator, and startup co-founder ready to build production-grade LLM systems for healthcare.",
+  "answers": {
+    "why_this_role": "The role combines building production AI systems with a focus on healthcare, exactly where my research on trustworthy clinical NLP and my hands-on prototype work intersect.",
+    "why_this_organisation": "Doctolib's commitment to ethical AI and real-world impact matches my own goal of making AI both explainable and useful for patients and clinicians.",
+    "relevant_experience": "I designed and evaluated LLM-based metrics for Turkish clinical texts, built a summarisation pipeline for medical papers, and led a startup that delivered an LLM-powered reporting platform, all using Python and rigorous testing.",
+    "research_interests": "My current interests are trustworthy AI for medicine, evaluation of large language models in low-resource languages, and building safety mechanisms for AI systems in clinical settings.",
+    "additional_information": "I have taught Python and AI courses since 2019, mentored Kaggle participants, and contributed to EU COST projects on AI for health, giving me a broad perspective on collaborative, cross-disciplinary development."
+  },
+  "custom_questions": [],
+  "application": {
+    "method": "form",
+    "email": "",
+    "reference_code": "",
+    "required_documents": [
+      "cv",
+      "cover_letter"
+    ]
+  },
+  "email": {
+    "subject": "Application for Staff AI Engineer - Python",
+    "body": "Hello,\n\nPlease find attached my CV and cover letter for the Staff AI Engineer - Python position. I have highlighted my experience in Python, medical AI research, and building trustworthy AI systems.\n\nThank you for considering my application.\n\nBest regards,\nAnıl Kuş"
+  },
+  "id": "2026-12-26-doctolib-staff-ai-engineer-python",
+  "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/staff-ai-engineer-python-nantes-125226",
+  "apply_url": "https://jobs.ashbyhq.com/doctolib/8e2a31fb-9446-48c6-b41b-7ee6ed6f3e70/application",
+  "created": "2026-12-26T11:40+00:00",
+  "model": "openai/gpt-oss-120b",
+  "style_flags": [],
+  "status": "ready"
+}
